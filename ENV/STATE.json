@@ -25,7 +25,9 @@
    "Talapin SI conditions",
    "VNCl existence",
    "V analog of Talapin CVD",
-   "patent US4693805A / Berg-Nyberg Fig 4a claims"
+   "Berg-Nyberg Fig 4a claims (US4693805A is a different thing, see round1_external_agents.patent_US4693805A)",
+   "salt composition of V2NTx etch (SI)",
+   "solid VCl2/VCl3/VCl4 dHf (not in NIST)"
   ],
   "dft_setup": {
    "code": "QE 7.6 (conda-forge)",
@@ -127,6 +129,39 @@
    "DFT+U for V, phonons of V2NCl2",
    "verify dHf solid VCl2/VCl3",
    "read Inbox/refDoc PDFs (MXene synthesis review, Lewis-acid etching, MAX review)"
-  ]
+  ],
+  "round1_external_agents": {
+   "ledger": "KB/VERIFIED.md (trust tiers A/B/C); replies in Inbox/replies/<agent>/",
+   "V2NTx_verified": "ACS Nano 19(38) 34438 (2025) DOI 10.1021/acsnano.5c14516: O2-assisted molten-salt etching of V2GaN, 550 C, 5 C/min, 30 min, Ar 400 mL/min; terminations O/OH; Ga removal ~84% (V2NTx); salt composition NOT confirmed in main text (see SI)",
+   "Ti2NCl2_verified": "Wang et al Science 379,1242 (2023): Ti foil+TiCl4+N2 above 600 C (accepted manuscript); STATE earlier said >640 (source unknown); Ti2CCl2 kinetic vs TiCx; growth-buckle-detach: gamma_eff=gamma-alpha*mdot, mdot_c=gamma/alpha",
+   "thermo_JANAF_kJ_mol": {
+    "VN": -217.15,
+    "TiN": -337.65,
+    "TiCl2_s": -515.47,
+    "AlN": -317.98,
+    "N_gas": 472.68,
+    "VCl2": "NOT in NIST; -452 (STATE) and -460 (Z) both from memory"
+   },
+   "DFT_vs_exp_eV": {
+    "VN": {
+     "exp": -2.251,
+     "dft": -2.132
+    },
+    "TiN": {
+     "exp": -3.499,
+     "dft": -3.675
+    },
+    "caveat": "298K enthalpy vs 0K energy; references unspecified"
+   },
+   "substrate_Al_risk": "Al+VN->AlN+V dH298 = -100.8 kJ/mol (-1.04 eV): nitrogen goes to AlN; Al melts 660 C",
+   "V_N_Cl_phases": "no layered VNCl/V2NCl2 found (Crossref/PubMed negative; OQMD V2NCl2 not calculated); layered nitride chlorides known for Ti, Zr, Hf only; molecular V(V) Cl3VNCl exist",
+   "V2AlN": "disputed: not in standard 211 lists; Venkateshalu LiF-HCl etch left MAX-like XRD; V2GaN is the only working V-nitride MAX precursor",
+   "patent_US4693805A": "Quazi/BOE pulsed RF sputtering of dielectric targets; NOT the Berg-Nyberg oscillation regime -> attribution in not_verified is doubtful",
+   "ring_counter_model_qwen": "Goodwin chain: Hopf needs loop gain G>sec(pi/N)^N at tau=0; p>1 necessary for any tau; N=5 p_c 2.89 (tau=0) -> 1.68 (tau=2/b); numerics reproduce threshold in 7/7 runs",
+   "KMC_conflict": "brief says barrier gap 0.27-0.62 eV: Qwen read it as E_ok=0.27,E_bad=0.62 (gap 0.35) and found R 170..2850 and coherence 3..50 mutually incompatible; clarify the meaning of the range before reuse",
+   "untrusted_pending": [
+    "Gemini R-05/R-06/R-09 (domain-only sources)"
+   ]
+  }
  }
 }
