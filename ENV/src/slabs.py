@@ -124,4 +124,6 @@ def main():
     json.dump(res, open(os.path.join(A.out, label + '.json'), 'w'), indent=1)
     os.replace(f'{label}.out', os.path.join(A.out, label + '.out')); os.replace(f'{label}.in', os.path.join(A.out, label + '.in'))
     print(json.dumps(res))
+    if res['E_Ry'] is None:
+        print('NO ENERGY: pw.x failed, see', label + '.out'); sys.exit(1)
 if __name__ == '__main__': main()

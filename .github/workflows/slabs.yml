@@ -29,7 +29,8 @@ jobs:
           OMP_NUM_THREADS: "1"
         run: |
           export PSP_DIR=$GITHUB_WORKSPACE/ENV/pseudo
-          export PW_CMD="mpirun -np 4 pw.x -nk 4"
+          NP=$(nproc); echo "cores: $NP"
+          export PW_CMD="mpirun -np $NP --map-by :OVERSUBSCRIBE pw.x -nk $NP"
           mkdir -p work && cd work
           python ../ENV/src/slabs.py --sub ${{ matrix.sub }} --kind ${{ matrix.kind }} --out ../results
       - uses: actions/upload-artifact@v4
@@ -52,6 +53,7 @@ jobs:
           path: results
       - name: collect and commit
         run: |
+          rm -rf OUTPUT/slabs/raw
           python3 ENV/src/collect.py results OUTPUT/slabs
           mkdir -p OUTPUT/slabs/raw && cp -r results/* OUTPUT/slabs/raw/ || true
           git config user.name "github-actions"
