@@ -1,0 +1,151 @@
+{
+ "V_MN": {
+  "stage": "final",
+  "done": true,
+  "chunks": 1,
+  "E_Ry": -242.42874795,
+  "mag": null,
+  "note": "relaxed+final at k=10x10x10"
+ },
+ "V_MCl2": {
+  "stage": "relax",
+  "done": true,
+  "chunks": 4,
+  "time": 503.73925709724426,
+  "cell": [
+   3.6484,
+   3.6484,
+   6.4972,
+   90.0,
+   90.0,
+   120.0
+  ],
+  "note": "abandoned (soft FM Mott-type reference; replaced by M+Cl2 reference)"
+ },
+ "X_Cl2": {
+  "stage": "final",
+  "done": true,
+  "chunks": 1,
+  "time": 149.55201649665833,
+  "cell": [
+   12.0,
+   12.0,
+   12.0,
+   90.0,
+   90.0,
+   90.0
+  ],
+  "E_Ry": -158.65393455,
+  "mag": null
+ },
+ "V_M": {
+  "stage": "final",
+  "done": true,
+  "chunks": 1,
+  "time": 22.554643630981445,
+  "cell": [
+   2.5725,
+   2.5725,
+   2.5725,
+   109.4712,
+   109.4712,
+   109.4712
+  ],
+  "E_Ry": -214.05535671,
+  "mag": null
+ },
+ "Ti_M": {
+  "stage": "final",
+  "done": true,
+  "chunks": 1,
+  "time": 80.12629437446594,
+  "cell": [
+   2.8821,
+   2.8821,
+   4.6223,
+   90.0,
+   90.0,
+   120.0
+  ],
+  "E_Ry": -367.44433988,
+  "mag": null
+ },
+ "Ti_MN": {
+  "stage": "final",
+  "done": true,
+  "chunks": 1,
+  "time": 37.533454179763794,
+  "cell": [
+   2.9838,
+   2.9838,
+   2.9838,
+   60.0,
+   60.0,
+   60.0
+  ],
+  "E_Ry": -212.20898269,
+  "mag": null
+ },
+ "V_M2NCl2_A": {
+  "stage": "final",
+  "done": true,
+  "chunks": 2,
+  "time": 339.78622174263,
+  "cell": [
+   2.9681,
+   2.9681,
+   9.0978,
+   90.0,
+   90.0,
+   120.0
+  ],
+  "E_Ry": -615.32681698,
+  "mag": null
+ },
+ "V_M2NCl2_B": {
+  "stage": "final",
+  "done": true,
+  "chunks": 1,
+  "time": 223.04250407218933,
+  "cell": [
+   3.1664,
+   3.1664,
+   8.135,
+   90.0,
+   90.0,
+   120.0
+  ],
+  "E_Ry": -615.39780477,
+  "mag": null
+ },
+ "Ti_M2NCl2_B": {
+  "stage": "final",
+  "done": true,
+  "chunks": 1,
+  "time": 234.92534160614014,
+  "cell": [
+   3.2124,
+   3.2124,
+   8.4768,
+   90.0,
+   90.0,
+   120.0
+  ],
+  "E_Ry": -554.95168348,
+  "mag": null
+ },
+ "Ti_M2NCl2_A": {
+  "stage": "final",
+  "done": false,
+  "chunks": 1,
+  "time": 237.3130223751068,
+  "cell": [
+   3.0858,
+   3.0858,
+   9.1815,
+   90.0,
+   90.0,
+   120.0
+  ]
+ }
+}

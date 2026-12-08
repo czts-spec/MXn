@@ -1,0 +1,43 @@
+{
+ "V": {
+  "dEf_RS_eV": -2.132
+ },
+ "Ti": {
+  "dEf_RS_eV": -3.675
+ },
+ "Al": {
+  "dEf_RS_eV": -2.682,
+  "dEmix_B2_eV_per_fu": 0.004,
+  "B2V_magnetization": null
+ },
+ "Zr": {
+  "dEf_RS_eV": -3.709,
+  "dEmix_B2_eV_per_fu": 0.52,
+  "B2V_magnetization": null
+ },
+ "Ni": {
+  "dEf_RS_eV": 1.125,
+  "dEmix_B2_eV_per_fu": 0.037,
+  "B2V_magnetization": 1.4
+ },
+ "Cu": {
+  "dEf_RS_eV": 1.937,
+  "dEmix_B2_eV_per_fu": 0.597,
+  "B2V_magnetization": null
+ },
+ "Fe": {
+  "dEf_RS_eV": 0.34,
+  "dEmix_B2_eV_per_fu": -0.324,
+  "B2V_magnetization": 0.65
+ },
+ "Mo": {
+  "dEf_RS_eV": -0.16,
+  "dEmix_B2_eV_per_fu": -0.323,
+  "B2V_magnetization": null
+ },
+ "Ru": {
+  "dEf_RS_eV": 1.732,
+  "dEmix_B2_eV_per_fu": -0.562,
+  "B2V_magnetization": null
+ }
+}

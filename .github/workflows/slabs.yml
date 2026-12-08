@@ -1,0 +1,62 @@
+name: slabs
+on:
+  workflow_dispatch:
+jobs:
+  compute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        sub: [Al, Cu, Ru]
+        kind: [sub, film, comb_v1, comb_v2, sub2, nad_fcc, nad_hcp]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: mamba-org/setup-micromamba@v2
+        with:
+          environment-name: qe
+          create-args: >-
+            qe
+            ase
+            numpy
+          cache-environment: true
+          init-shell: bash
+      - name: run QE slab job
+        shell: bash -el {0}
+        env:
+          OMPI_MCA_btl_vader_single_copy_mechanism: none
+          OMPI_MCA_rmaps_base_oversubscribe: "1"
+          OMP_NUM_THREADS: "1"
+        run: |
+          export PSP_DIR=$GITHUB_WORKSPACE/ENV/pseudo
+          export PW_CMD="mpirun -np 4 pw.x -nk 4"
+          mkdir -p work && cd work
+          python ../ENV/src/slabs.py --sub ${{ matrix.sub }} --kind ${{ matrix.kind }} --out ../results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: res-${{ matrix.sub }}-${{ matrix.kind }}
+          path: results/
+  collect:
+    needs: compute
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: res-*
+          merge-multiple: true
+          path: results
+      - name: collect and commit
+        run: |
+          python3 ENV/src/collect.py results OUTPUT/slabs
+          mkdir -p OUTPUT/slabs/raw && cp -r results/* OUTPUT/slabs/raw/ || true
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add OUTPUT
+          git commit -m "slabs: results of run ${{ github.run_id }}" || echo "nothing to commit"
+          git pull --rebase || true
+          git push

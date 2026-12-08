@@ -1,0 +1,4 @@
+{"_note":"Total energies in Ry, PBE+D3, 45/360 Ry cutoffs, same PAW set. Molecules in 12 A cubic box, Gamma.",
+ "N2":-56.43342444,"N_atom_quartet":-27.83600219,"Cl2":-158.65393455,"F2":-118.41499305,"O2_triplet":-83.03764948,"Br2":-408.72449943,"I2_9A":-757.79724615,
+ "V_bcc_1at":-214.05535671,"VN_rocksalt_2at":-242.42874795,"V2N_ML_bare_a3.10":-456.29492119,"V2NCl2_ML_a3.10":-615.38147396,"V2NF2_ML_a3.10":-575.40701104,"V2NO2_ML_a3.10":-539.93977848,
+ "Ry_to_eV":13.605693}

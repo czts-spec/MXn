@@ -1,0 +1,4 @@
+tmp_*/
+*.save/
+__pycache__/
+*.pyc

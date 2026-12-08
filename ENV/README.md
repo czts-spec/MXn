@@ -1,0 +1,36 @@
+# ENV: start here (this folder is FOR CLAUDE; results for the human go to ../OUTPUT)
+
+## Project in one paragraph
+Goal: clean bottom-up growth of a vanadium-nitride MXene (V2N-type, V-N-V sandwiches + terminations) as a film on a substrate; no intercalation;
+constant-composition precursor feed; layer sequence written by a *surface state machine* (ring counter of ~5-6 clocks: V, N, V, spacer phases, optional etch),
+not by external modulation. Spacer/termination = Cl, O, F, A-element (open question, decided by computational screening). Catalysis is allowed in precursors
+and in the spacer layer (catalyst poisoned by nitride = switch). Substrate is a design variable (Al, alloys, doped, Ni or other metal sublayer).
+Full machine-readable state: `STATE.json`. Human-facing results: `../OUTPUT/README.md`. Reference PDFs: `../Inbox/refDoc/`.
+
+## Start procedure (do this first in any new chat)
+1. Ask the user for the GitHub token in the chat (do NOT store it in memory, files or commits). Clone with a header, never put the token in a URL or in `.git/config`:
+   `AUTH=$(printf 'USERNAME:%s' "$TOKEN" | base64 -w0); git -c http.extraheader="AUTHORIZATION: basic $AUTH" clone https://github.com/czts-spec/MXn.git`
+   The repo is PUBLIC: never commit secrets. If a token was pasted in a chat, advise the user to revoke it and use a fine-grained token (repo contents + actions, this repo only).
+2. `bash ENV/bootstrap.sh && source ENV/env.sh` (ASE + micromamba + QE 7.x; ~3-5 min). Pseudopotentials are already in `ENV/pseudo` (PAW pslibrary 1.0.0 generated with ld1.x).
+3. Read `ENV/STATE.json` (state, results, rejected hypotheses, next steps), then `OUTPUT/README.md`.
+4. Heavy compute: **GitHub Actions** (public repo, 4 vCPU / 16 GB per job, up to 20 parallel jobs, 6 h/job) instead of the sandbox (1 core, ~3.9 GB, 300 s per tool call).
+   Dispatch: `curl -X POST -H "Authorization: Bearer $TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/czts-spec/MXn/actions/workflows/slabs.yml/dispatches -d '{"ref":"main"}'`
+   Poll: `GET /repos/czts-spec/MXn/actions/runs?per_page=5`; results are committed by the `collect` job into `OUTPUT/slabs/`.
+   Add new workflows under `.github/workflows/`, new drivers under `ENV/src/`.
+5. Subagents: the chat runtime used so far had none. If the runtime offers them (e.g. Claude Code), use them for parallel literature checks and parallel DFT-analysis tasks.
+
+## Working rules (user preferences)
+- Reply in Russian (user mixes Russian + English technical terms), terse, action-oriented, no filler.
+- Develop/run scripts through the code tool; show source, execution logs, final results and list of saved files.
+- On any tool error/unavailability: report it immediately, estimate current chat context length (tokens/characters), emit a full JSON "MACHINE TRUTH" (physical models, parameters, status, rejected hypotheses) and instructions for transferring context to a new chat.
+- Verify claims against sources (web search / fetch); mark what is memory-based or unverified. Do not rush; the user wants the machine understood before computation.
+- Save deliverables for the user into `OUTPUT/` (and to /mnt/user-data/outputs if available).
+
+## Gotchas learned the hard way
+- apt `quantum-espresso` 6.7 crashes (buffer overflow) at pseudopotential read: use conda-forge `qe` (7.6).
+- Do not name a script `queue.py` (shadows the stdlib module, breaks scipy import).
+- Background processes die when a tool call returns; tool calls are limited (300 s): chunk long jobs (`max_seconds` in QE) or use Actions.
+- Long data lines in ld1.x UPF files break old QE readers: `bootstrap`/pseudo files are already re-wrapped.
+- I2 in a 12 A box exceeded 3.9 GB RAM (OOM) at 45/360 Ry: use 9 A box. Molecules: Gamma only, smearing needs tot_magnetization for triplets.
+- All energies use PBE+D3 and 45/360 Ry (slightly below suggested cutoffs for F, Br, Ru): compare only numbers computed with identical settings.
+- V-based screening has no Hubbard U yet; Fe/Ni treated ferromagnetic; B2 V-M mixing proxy is unreliable for Al, Zr, Ni (real intermetallics differ).

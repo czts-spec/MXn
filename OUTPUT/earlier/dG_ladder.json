@@ -1,0 +1,35 @@
+{
+ "muN_ref_Ry": -28.37339123999999,
+ "A_2V+N->V2N_ML_bare_eV": 2.574,
+ "steps": {
+  "Cl": {
+   "B_termination_eV": -5.886,
+   "cumulative_eV": -3.312
+  },
+  "F": {
+   "B_termination_eV": -9.484,
+   "cumulative_eV": -6.911
+  },
+  "O": {
+   "B_termination_eV": -8.261,
+   "cumulative_eV": -5.688
+  }
+ },
+ "bulk_stacked_V2NCl2_cumulative_eV": -3.534,
+ "stacking_gain_Cl_eV": -0.222,
+ "check_two_V_surfaces_eV_at_2.6J/m2": 2.7,
+ "refs_Ry": {
+  "N2": -56.43342444,
+  "N_atom_quartet": -27.83600219
+ },
+ "VN_formation_eV": -2.132,
+ "TiN_formation_eV": -3.675,
+ "N2_atomization_eV": 10.36,
+ "N_atom_above_halfN2_eV": 5.18,
+ "ladder_with_N2_source": {
+  "A_eV": 0.442,
+  "Cl_cumulative": -5.44,
+  "F_cumulative": -9.04,
+  "O_cumulative": -7.82
+ }
+}

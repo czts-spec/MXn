@@ -1,0 +1,4 @@
+{"_note":"PBE+D3 relaxed bulk lattices (QE 7.6, PAW pslibrary 1.0.0, 45/360 Ry). a_hex = in-plane lattice of the close-packed surface net (fcc: nearest-neighbour distance = a_cubic/sqrt2).",
+ "Al":{"struct":"fcc","a_hex":2.839,"a_cubic":4.015},
+ "Cu":{"struct":"fcc","a_hex":2.520,"a_cubic":3.564},
+ "Ru":{"struct":"hcp","a_hex":2.697,"c":4.268}}

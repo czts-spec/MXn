@@ -1,0 +1,30 @@
+{
+ "dE_MXene_vs_MN_M_Cl2_eV": {
+  "V": -3.534,
+  "Ti": -4.988
+ },
+ "siteB_minus_A_eV": {
+  "V": -0.966,
+  "Ti_relax_stage": -0.727
+ },
+ "dHf_MCl2_eV": {
+  "Ti_JANAF": -5.342,
+  "V_memory_unverified": -4.685
+ },
+ "dE_vs_MN_plus_MCl2_eV": {
+  "Ti": 0.355,
+  "V_if_dHf_correct": 1.15
+ },
+ "V_minus_Ti_eV": 0.796,
+ "FM_vs_NM_V2NCl2_B_meV": -2.4,
+ "relaxed_cells_A": {
+  "V2NCl2_B": [
+   3.1664,
+   8.135
+  ],
+  "Ti2NCl2_B": [
+   3.2124,
+   8.4768
+  ]
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "MACHINE_TRUTH": {
+  "updated": "2026-12-08",
+  "goal": "Clean bottom-up V-N based MXene film on substrate; constant-composition feeds; surface state machine writes layer sequence",
+  "machine_model": {
+   "type": "ring counter 5-6 clocks (V,N,V,spacer phases,optional etch); memory = sub-surface electronic state; central object = sticking/transition matrix from DFT energies AND barriers",
+   "coherence": "eps per step; coherent cycles ~1/(6 eps); selectivity R 170..2850 (3..50 cycles) = barrier gap 0.27-0.62 eV at 600-900 K",
+   "caveats": [
+    "V on V adsorption is strong: self-limitation is kinetic",
+    "gas flow Q = pumped + gettered; metal mode ~99.7% gettered in model hits",
+    "slow element must be delayed restoring: no stable state => oscillation (40/40 checked)"
+   ],
+   "analogy": "Krebs cycle = architecture analogy only (selective steps, irreversible diodes, feedback inhibition, volatile waste); closer analog is fatty-acid synthesis spiral (accumulating output); time sequence is unrolled into stacking order"
+  },
+  "literature_verified": {
+   "V2NTx": "ACS Nano 2025 top-down from V2GaN, molten fluoride 550C; V2AlN route disputed",
+   "ammoniation_V2C": "600C mixed trigonal V2N + cubic VN",
+   "aqueous_HF": "fails for nitrides",
+   "Talapin_Science_2023": "Ti2NCl2 CVD: Ti foil + TiCl4 + N2 >640C, vertical carpets, kinetic vs rock-salt, growth-buckle-detach cycle",
+   "TiCl2_dHf": "-515.469 kJ/mol (JANAF)",
+   "PMC10145856": "review of Berg/RSD models; no spontaneous periodic runaway found in the part read"
+  },
+  "not_verified": [
+   "solid VCl2 dHf (memory -452 kJ/mol)",
+   "Talapin SI conditions",
+   "VNCl existence",
+   "V analog of Talapin CVD",
+   "patent US4693805A / Berg-Nyberg Fig 4a claims"
+  ],
+  "dft_setup": {
+   "code": "QE 7.6 (conda-forge)",
+   "functional": "PBE+D3",
+   "cutoff": "45/360 Ry",
+   "pseudos": "pslibrary 1.0.0 PAW via ld1.x in ENV/pseudo (N from Ubuntu package psl 1.0.0)",
+   "sandbox": "1 core, 3.9 GB"
+  },
+  "results_eV": {
+   "bulk_dE_vs_MN+M+Cl2": {
+    "V": -3.534,
+    "Ti": -4.988
+   },
+   "site_B_over_A": {
+    "V": -0.966
+   },
+   "vs_MN+MCl2": {
+    "Ti": 0.355,
+    "V_if_dHf(VCl2)=-452": 1.15,
+    "note": "V unverified"
+   },
+   "VN_formation": -2.132,
+   "TiN_formation": -3.675,
+   "N2_atomization": 10.36,
+   "N_atom_above_halfN2": 5.18,
+   "ladder_N2_source": {
+    "A_VNV_bare_ML": 0.442,
+    "Cl": -5.44,
+    "O": -7.82,
+    "F": -9.04
+   },
+   "termination_binding_per_atom": {
+    "F": -4.742,
+    "O": -4.131,
+    "Cl": -2.943
+   },
+   "bare_ML_cost_equals_two_V_surfaces": "2.57 eV vs 2.7 eV from 2.6 J/m2 (memory)"
+  },
+  "substrate_tier1": {
+   "dEf_rocksalt_MN_eV": {
+    "V": -2.13,
+    "Ti": -3.67,
+    "Zr": -3.71,
+    "Al": -2.68,
+    "Mo": -0.16,
+    "Fe": 0.34,
+    "Ni": 1.13,
+    "Ru": 1.73,
+    "Cu": 1.94
+   },
+   "dEmix_B2_V-M_eV_per_fu": {
+    "Al": 0.0,
+    "Zr": 0.52,
+    "Ni": 0.04,
+    "Cu": 0.6,
+    "Fe": -0.32,
+    "Mo": -0.32,
+    "Ru": -0.56,
+    "note": "B2 not ground state for Al/Zr/Ni; unreliable"
+   },
+   "lattice_mismatch_V2N_3.10": {
+    "Al": "+8.2%",
+    "Ti": "+5.1%",
+    "Zr": "-4.0%",
+    "Pt": "+11.8%",
+    "Ru": "+14.8%",
+    "Ni": "+24.5%",
+    "Cu": "+21.4%",
+    "Co": "+23.5%"
+   },
+   "decision": "composite substrate: neutral base (Cu or inert barrier) + functional layer (V source / Ru,Fe,Mo catalyst / Al protected); Tier 2 = slabs Al(111), Cu(111), Ru(0001)"
+  },
+  "tier2_slabs": {
+   "status": "workflow .github/workflows/slabs.yml dispatched; results -> OUTPUT/slabs/",
+   "design": "4-layer slabs (bottom 2 fixed), film V-N-V strained to substrate, 2 stackings, N adsorption fcc/hcp on 2x2, dipole correction",
+   "lattices_PBE+D3_A": {
+    "Al_a_hex": 2.839,
+    "Cu_a_hex": 2.52,
+    "Ru_a_hex": 2.697,
+    "Ru_c": 4.268
+   }
+  },
+  "rejected": [
+   "V-Ga route (user rejects)",
+   "V2AlN established",
+   "aqueous HF for nitrides",
+   "VCl2 as reference",
+   "apt QE 6.7",
+   "GPU/FP64 for 5-20 atom cells",
+   "bistability alone => oscillation",
+   "Q/S>>1 as inflow exceeds pumping"
+  ],
+  "next_steps": [
+   "read Tier-2 slab results (adhesion, N adsorption)",
+   "Cl-terminated slabs on best substrate",
+   "adatom V/N energies on terminated surfaces + NEB barriers (selectivity gap 0.3-0.6 eV)",
+   "chemical potentials (T,p,plasma; Ar/N2 flow ratio sets N2 flux, RF power sets dissociation)",
+   "Br,I,S, A-elements (Al,Ga,Si) terminations",
+   "DFT+U for V, phonons of V2NCl2",
+   "verify dHf solid VCl2/VCl3",
+   "read Inbox/refDoc PDFs (MXene synthesis review, Lewis-acid etching, MAX review)"
+  ]
+ }
+}
