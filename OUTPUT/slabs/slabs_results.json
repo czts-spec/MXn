@@ -2,7 +2,7 @@
  "Al": {
   "converged": {
    "sub": false,
-   "film": false,
+   "film": true,
    "comb_v1": false,
    "comb_v2": false,
    "sub2": false,
@@ -13,7 +13,7 @@
  "Cu": {
   "converged": {
    "sub": false,
-   "film": false,
+   "film": true,
    "comb_v1": false,
    "comb_v2": false,
    "sub2": false,
@@ -24,7 +24,7 @@
  "Ru": {
   "converged": {
    "sub": false,
-   "film": false,
+   "film": true,
    "comb_v1": false,
    "comb_v2": false,
    "sub2": false,
