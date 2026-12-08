@@ -1,0 +1,23 @@
+name: kb
+on:
+  push:
+    paths: ['Inbox/refDoc/**', 'KB/cards/**', 'KB/tools/**']
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -q poppler-utils
+      - name: every PDF has a card and vice versa
+        run: python3 KB/tools/kb.py check
+      - name: rebuild index.json (metadata only, no text)
+        run: |
+          python3 KB/tools/kb.py build
+          git config user.name github-actions && git config user.email actions@github.com
+          git add KB/index.json
+          git commit -m "kb: index.json" || echo "no change"
+          git pull --rebase || true
+          git push || true

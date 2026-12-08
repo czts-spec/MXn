@@ -13,11 +13,12 @@ Full machine-readable state: `STATE.json`. Human-facing results: `../OUTPUT/READ
    The repo is PUBLIC: never commit secrets. If a token was pasted in a chat, advise the user to revoke it and use a fine-grained token (repo contents + actions, this repo only).
 2. `bash ENV/bootstrap.sh && source ENV/env.sh` (ASE + micromamba + QE 7.x; ~3-5 min). Pseudopotentials are already in `ENV/pseudo` (PAW pslibrary 1.0.0 generated with ld1.x).
 3. Read `ENV/STATE.json` (state, results, rejected hypotheses, next steps), then `OUTPUT/README.md`.
+3b. **Knowledge base:** `KB/README.md` → `KB/GAPS.md` (what the project lacks) → `KB/INDEX.md` (37 PDFs + 3 links, ranked). Verify quotes with `python3 KB/tools/kb.py build && kb.py find "regex" -d <id>`. Missing sources/prompts for external agents (Qwen4, Gemini, Z, Perplexity): `SEND/`; their replies go to `Inbox/replies/`.
 4. Heavy compute: **GitHub Actions** (public repo, 4 vCPU / 16 GB per job, up to 20 parallel jobs, 6 h/job) instead of the sandbox (1 core, ~3.9 GB, 300 s per tool call).
    Dispatch: `curl -X POST -H "Authorization: Bearer $TOKEN" -H "Accept: application/vnd.github+json" https://api.github.com/repos/czts-spec/MXn/actions/workflows/slabs.yml/dispatches -d '{"ref":"main"}'`
    Poll: `GET /repos/czts-spec/MXn/actions/runs?per_page=5`; results are committed by the `collect` job into `OUTPUT/slabs/`.
    Add new workflows under `.github/workflows/`, new drivers under `ENV/src/`.
-5. Subagents: the chat runtime used so far had none. If the runtime offers them (e.g. Claude Code), use them for parallel literature checks and parallel DFT-analysis tasks.
+5. Subagents: the claude.ai chat runtime has none (checked 2026-12-08). Parallelism = GitHub Actions matrix (`.github/workflows/`) + `ProcessPoolExecutor`; external agents via `SEND/`. If the runtime offers them (e.g. Claude Code), use them for parallel literature checks and parallel DFT-analysis tasks.
 
 ## Working rules (user preferences)
 - Reply in Russian (user mixes Russian + English technical terms), terse, action-oriented, no filler.

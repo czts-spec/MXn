@@ -2,3 +2,6 @@ tmp_*/
 *.save/
 __pycache__/
 *.pyc
+
+# KB full-text cache (copyrighted, rebuilt by KB/tools/kb.py build)
+KB/.cache/
