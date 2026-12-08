@@ -1,0 +1,12 @@
+{
+ "sub": "Al",
+ "kind": "film",
+ "E_Ry": null,
+ "n_scf": 0,
+ "done": false,
+ "converged": false,
+ "time_s": 0,
+ "natoms": 3,
+ "area_A2": 6.980096338495676,
+ "read_error": ""
+}

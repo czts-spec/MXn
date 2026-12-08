@@ -1,0 +1,63 @@
+&CONTROL
+   calculation      = 'relax'
+   nstep            = 80
+   tprnfor          = .true.
+   outdir           = './tmp_Ru_comb_v2'
+   prefix           = 'Ru_comb_v2'
+   max_seconds      = 18000
+   etot_conv_thr    = 1e-05
+   forc_conv_thr    = 0.002
+   pseudo_dir       = '/home/runner/work/MXn/MXn/ENV/pseudo'
+   tefield          = .true.
+   dipfield         = .true.
+/
+&SYSTEM
+   ecutwfc          = 45
+   ecutrho          = 360
+   occupations      = 'smearing'
+   degauss          = 0.02
+   smearing         = 'mv'
+   edir             = 3
+   emaxpos          = np.float64(0.717)
+   eopreg           = 0.05
+   eamp             = 0.0
+   vdw_corr         = 'dft-d3'
+   ntyp             = 3
+   nat              = 7
+   ibrav            = 0
+/
+&ELECTRONS
+   electron_maxstep = 200
+   conv_thr         = 1e-06
+   mixing_beta      = 0.3
+/
+&IONS
+/
+&CELL
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+Ru 101.07 Ru.pbe-spn-kjpaw_psl.1.0.0.UPF
+V 50.9415 V.pbe-spnl-kjpaw_psl.1.0.0.UPF
+N 14.007 N.pbe-n-kjpaw_psl.1.0.0.UPF
+
+K_POINTS automatic
+10 10 1  0 0 0
+
+CELL_PARAMETERS angstrom
+2.69700000000000 0.00000000000000 0.00000000000000
+1.34850000000000 2.33567051400663 0.00000000000000
+0.00000000000000 0.00000000000000 28.30200000000000
+
+ATOMIC_POSITIONS angstrom
+Ru -0.0000000000 1.5571136760 2.0000000000   0 0 0
+Ru 0.0000000000 0.0000000000 4.1340000000   0 0 0
+Ru -0.0000000000 1.5571136760 6.2680000000  
+Ru 0.0000000000 0.0000000000 8.4020000000  
+V 2.6970000000 1.5571136760 10.3020000000  
+N 1.3485000000 0.7785568380 11.3020000000  
+V 0.0000000000 0.0000000000 12.3020000000  
+

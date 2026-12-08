@@ -1,0 +1,58 @@
+&CONTROL
+   calculation      = 'relax'
+   nstep            = 80
+   tprnfor          = .true.
+   outdir           = './tmp_Cu_sub'
+   prefix           = 'Cu_sub'
+   max_seconds      = 18000
+   etot_conv_thr    = 1e-05
+   forc_conv_thr    = 0.002
+   pseudo_dir       = '/home/runner/work/MXn/MXn/ENV/pseudo'
+   tefield          = .true.
+   dipfield         = .true.
+/
+&SYSTEM
+   ecutwfc          = 45
+   ecutrho          = 360
+   occupations      = 'smearing'
+   degauss          = 0.02
+   smearing         = 'mv'
+   edir             = 3
+   emaxpos          = np.float64(0.669)
+   eopreg           = 0.05
+   eamp             = 0.0
+   vdw_corr         = 'dft-d3'
+   ntyp             = 1
+   nat              = 4
+   ibrav            = 0
+/
+&ELECTRONS
+   electron_maxstep = 200
+   conv_thr         = 1e-06
+   mixing_beta      = 0.3
+/
+&IONS
+/
+&CELL
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+Cu 63.546 Cu.pbe-dn-kjpaw_psl.1.0.0.UPF
+
+K_POINTS automatic
+10 10 1  0 0 0
+
+CELL_PARAMETERS angstrom
+2.52012856814886 0.00000000000000 0.00000000000000
+1.26006428407443 2.18249536081981 0.00000000000000
+0.00000000000000 0.00000000000000 24.17302907817548
+
+ATOMIC_POSITIONS angstrom
+Cu 0.0000000000 0.0000000000 2.0000000000   0 0 0
+Cu 1.2600642841 0.7274984536 4.0576763594   0 0 0
+Cu 0.0000000000 1.4549969072 6.1153527188  
+Cu 0.0000000000 0.0000000000 8.1730290782  
+

@@ -1,0 +1,63 @@
+&CONTROL
+   calculation      = 'relax'
+   nstep            = 80
+   tprnfor          = .true.
+   outdir           = './tmp_Al_comb_v2'
+   prefix           = 'Al_comb_v2'
+   max_seconds      = 18000
+   etot_conv_thr    = 1e-05
+   forc_conv_thr    = 0.002
+   pseudo_dir       = '/home/runner/work/MXn/MXn/ENV/pseudo'
+   tefield          = .true.
+   dipfield         = .true.
+/
+&SYSTEM
+   ecutwfc          = 45
+   ecutrho          = 360
+   occupations      = 'smearing'
+   degauss          = 0.02
+   smearing         = 'mv'
+   edir             = 3
+   emaxpos          = np.float64(0.723)
+   eopreg           = 0.05
+   eamp             = 0.0
+   vdw_corr         = 'dft-d3'
+   ntyp             = 3
+   nat              = 7
+   ibrav            = 0
+/
+&ELECTRONS
+   electron_maxstep = 200
+   conv_thr         = 1e-06
+   mixing_beta      = 0.3
+/
+&IONS
+/
+&CELL
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+Al 26.9815385 Al.pbe-n-kjpaw_psl.1.0.0.UPF
+V 50.9415 V.pbe-spnl-kjpaw_psl.1.0.0.UPF
+N 14.007 N.pbe-n-kjpaw_psl.1.0.0.UPF
+
+K_POINTS automatic
+10 10 1  0 0 0
+
+CELL_PARAMETERS angstrom
+2.83903372646399 0.00000000000000 0.00000000000000
+1.41951686323199 2.45867532931861 0.00000000000000
+0.00000000000000 0.00000000000000 28.85418399238904
+
+ATOMIC_POSITIONS angstrom
+Al 0.0000000000 0.0000000000 2.0000000000   0 0 0
+Al 1.4195168632 0.8195584431 4.3180613308   0 0 0
+Al 0.0000000000 1.6391168862 6.6361226616  
+Al 0.0000000000 0.0000000000 8.9541839924  
+V 2.8390337265 1.6391168862 10.8541839924  
+N 1.4195168632 0.8195584431 11.8541839924  
+V 0.0000000000 0.0000000000 12.8541839924  
+

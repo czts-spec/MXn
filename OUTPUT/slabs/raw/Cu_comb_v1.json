@@ -1,0 +1,12 @@
+{
+ "sub": "Cu",
+ "kind": "comb_v1",
+ "E_Ry": null,
+ "n_scf": 0,
+ "done": false,
+ "converged": false,
+ "time_s": 0,
+ "natoms": 7,
+ "area_A2": 5.500168908654352,
+ "read_error": ""
+}

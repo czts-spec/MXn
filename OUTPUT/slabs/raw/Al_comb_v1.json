@@ -1,0 +1,12 @@
+{
+ "sub": "Al",
+ "kind": "comb_v1",
+ "E_Ry": null,
+ "n_scf": 0,
+ "done": false,
+ "converged": false,
+ "time_s": 0,
+ "natoms": 7,
+ "area_A2": 6.9802621823605,
+ "read_error": ""
+}

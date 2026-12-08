@@ -1,0 +1,35 @@
+{
+ "Al": {
+  "converged": {
+   "sub": false,
+   "film": false,
+   "comb_v1": false,
+   "comb_v2": false,
+   "sub2": false,
+   "nad_fcc": false,
+   "nad_hcp": false
+  }
+ },
+ "Cu": {
+  "converged": {
+   "sub": false,
+   "film": false,
+   "comb_v1": false,
+   "comb_v2": false,
+   "sub2": false,
+   "nad_fcc": false,
+   "nad_hcp": false
+  }
+ },
+ "Ru": {
+  "converged": {
+   "sub": false,
+   "film": false,
+   "comb_v1": false,
+   "comb_v2": false,
+   "sub2": false,
+   "nad_fcc": false,
+   "nad_hcp": false
+  }
+ }
+}

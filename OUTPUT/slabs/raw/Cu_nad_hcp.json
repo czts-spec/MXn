@@ -1,0 +1,12 @@
+{
+ "sub": "Cu",
+ "kind": "nad_hcp",
+ "E_Ry": null,
+ "n_scf": 0,
+ "done": false,
+ "converged": false,
+ "time_s": 0,
+ "natoms": 17,
+ "area_A2": 22.00067563461741,
+ "read_error": ""
+}
