@@ -18,7 +18,7 @@
    degauss          = 0.02
    smearing         = 'mv'
    edir             = 3
-   emaxpos          = np.float64(0.672)
+   emaxpos          = 0.672
    eopreg           = 0.05
    eamp             = 0.0
    vdw_corr         = 'dft-d3'

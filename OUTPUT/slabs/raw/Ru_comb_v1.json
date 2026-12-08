@@ -1,12 +1,11 @@
 {
  "sub": "Ru",
  "kind": "comb_v1",
- "E_Ry": null,
- "n_scf": 0,
- "done": false,
- "converged": false,
- "time_s": 2,
+ "E_Ry": -2183.14044716,
+ "n_scf": 15,
+ "done": true,
+ "converged": true,
+ "time_s": 9177,
  "natoms": 7,
- "area_A2": 6.299303376275883,
- "read_error": ""
+ "area_A2": 6.299303376275883
 }

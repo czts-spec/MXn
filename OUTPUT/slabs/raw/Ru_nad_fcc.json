@@ -1,12 +1,11 @@
 {
  "sub": "Ru",
  "kind": "nad_fcc",
- "E_Ry": null,
- "n_scf": 0,
- "done": false,
- "converged": false,
- "time_s": 2,
+ "E_Ry": -6934.75056262,
+ "n_scf": 13,
+ "done": true,
+ "converged": true,
+ "time_s": 13768,
  "natoms": 17,
- "area_A2": 25.197213505103534,
- "read_error": ""
+ "area_A2": 25.197213505103534
 }

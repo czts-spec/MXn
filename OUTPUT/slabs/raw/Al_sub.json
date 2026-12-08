@@ -1,12 +1,11 @@
 {
  "sub": "Al",
  "kind": "sub",
- "E_Ry": null,
- "n_scf": 0,
- "done": false,
- "converged": false,
- "time_s": 2,
+ "E_Ry": -157.99034325,
+ "n_scf": 13,
+ "done": true,
+ "converged": true,
+ "time_s": 376,
  "natoms": 4,
- "area_A2": 6.9802621823605,
- "read_error": ""
+ "area_A2": 6.9802621823605
 }

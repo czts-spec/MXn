@@ -1,7 +1,5 @@
-[1796733472.059688] [runnervm5g69j:2411 :0]      ucp_worker.c:1492 UCX  ERROR uct_iface_open(ud_verbs/mana_0:1) failed: Address not valid
-[runnervm5g69j:02411] pml_ucx.c:319  Error: Failed to create UCP worker
 
-     Program PWSCF v.7.6 starts on  8Dec2026 at 12:37:52 
+     Program PWSCF v.7.6 starts on  8Dec2026 at 12:42:22 
 
      This program is part of the open-source Quantum ESPRESSO suite
      for quantum simulation of materials; please cite
@@ -17,7 +15,7 @@
      Threads/MPI process:                     1
 
      MPI processes distributed on     1 nodes
-     12475 MiB available memory on the printing compute node when the environment starts
+     12615 MiB available memory on the printing compute node when the environment starts
 
      Reading input from Al_film.in
 Warning: card &CELL ignored
@@ -183,7 +181,7 @@ Warning: card &RISM ignored
 
      total cpu time spent up to now is        1.8 secs
 
-     per-process dynamical memory:    90.2 Mb
+     per-process dynamical memory:    78.5 Mb
 
      Self-consistent Calculation
 
@@ -204,7 +202,7 @@ Warning: card &RISM ignored
 
      negative rho (up, down):  9.803E-04 0.000E+00
 
-     total cpu time spent up to now is        4.3 secs
+     total cpu time spent up to now is        4.2 secs
 
      total energy              =    -456.27856839 Ry
      estimated scf accuracy    <       0.13524502 Ry
@@ -215,7 +213,7 @@ Warning: card &RISM ignored
 
      negative rho (up, down):  1.534E-03 0.000E+00
 
-     total cpu time spent up to now is        5.5 secs
+     total cpu time spent up to now is        5.4 secs
 
      total energy              =    -456.30881457 Ry
      estimated scf accuracy    <       0.01869311 Ry
@@ -226,7 +224,7 @@ Warning: card &RISM ignored
 
      negative rho (up, down):  3.294E-03 0.000E+00
 
-     total cpu time spent up to now is        6.8 secs
+     total cpu time spent up to now is        6.7 secs
 
      total energy              =    -456.30962039 Ry
      estimated scf accuracy    <       0.00604364 Ry
@@ -237,7 +235,7 @@ Warning: card &RISM ignored
 
      negative rho (up, down):  3.128E-03 0.000E+00
 
-     total cpu time spent up to now is        8.1 secs
+     total cpu time spent up to now is        8.0 secs
 
      total energy              =    -456.31014920 Ry
      estimated scf accuracy    <       0.00321314 Ry
@@ -248,7 +246,7 @@ Warning: card &RISM ignored
 
      negative rho (up, down):  2.740E-03 0.000E+00
 
-     total cpu time spent up to now is        9.4 secs
+     total cpu time spent up to now is        9.3 secs
 
      total energy              =    -456.31145018 Ry
      estimated scf accuracy    <       0.00246803 Ry
@@ -259,7 +257,7 @@ Warning: card &RISM ignored
 
      negative rho (up, down):  2.856E-03 0.000E+00
 
-     total cpu time spent up to now is       10.6 secs
+     total cpu time spent up to now is       10.4 secs
 
      total energy              =    -456.31132127 Ry
      estimated scf accuracy    <       0.00095989 Ry
@@ -270,7 +268,7 @@ Warning: card &RISM ignored
 
      negative rho (up, down):  2.919E-03 0.000E+00
 
-     total cpu time spent up to now is       11.8 secs
+     total cpu time spent up to now is       11.6 secs
 
      total energy              =    -456.31153212 Ry
      estimated scf accuracy    <       0.00002793 Ry
@@ -281,7 +279,7 @@ Warning: card &RISM ignored
 
      negative rho (up, down):  2.959E-03 0.000E+00
 
-     total cpu time spent up to now is       13.2 secs
+     total cpu time spent up to now is       13.1 secs
 
      total energy              =    -456.31160289 Ry
      estimated scf accuracy    <       0.00002177 Ry
@@ -292,7 +290,7 @@ Warning: card &RISM ignored
 
      negative rho (up, down):  3.085E-03 0.000E+00
 
-     total cpu time spent up to now is       14.3 secs
+     total cpu time spent up to now is       14.2 secs
 
      total energy              =    -456.31160579 Ry
      estimated scf accuracy    <       0.00001152 Ry
@@ -303,7 +301,7 @@ Warning: card &RISM ignored
 
      negative rho (up, down):  3.217E-03 0.000E+00
 
-     total cpu time spent up to now is       15.6 secs
+     total cpu time spent up to now is       15.4 secs
 
      total energy              =    -456.31159009 Ry
      estimated scf accuracy    <       0.00001195 Ry
@@ -314,7 +312,7 @@ Warning: card &RISM ignored
 
      negative rho (up, down):  3.339E-03 0.000E+00
 
-     total cpu time spent up to now is       16.7 secs
+     total cpu time spent up to now is       16.6 secs
 
      End of self-consistent calculation
 
@@ -458,9 +456,9 @@ V                1.4195000000        0.8195487071        9.0356147730
 
      negative rho (up, down):  3.520E-03 0.000E+00
 
-     total cpu time spent up to now is       17.8 secs
+     total cpu time spent up to now is       17.6 secs
 
-     per-process dynamical memory:   115.9 Mb
+     per-process dynamical memory:   103.3 Mb
 
      Self-consistent Calculation
 
@@ -470,7 +468,7 @@ V                1.4195000000        0.8195487071        9.0356147730
 
      negative rho (up, down):  2.866E-03 0.000E+00
 
-     total cpu time spent up to now is       20.7 secs
+     total cpu time spent up to now is       20.5 secs
 
      total energy              =    -456.31469299 Ry
      estimated scf accuracy    <       0.00609990 Ry
@@ -481,7 +479,7 @@ V                1.4195000000        0.8195487071        9.0356147730
 
      negative rho (up, down):  2.892E-03 0.000E+00
 
-     total cpu time spent up to now is       21.9 secs
+     total cpu time spent up to now is       21.7 secs
 
      total energy              =    -456.31686128 Ry
      estimated scf accuracy    <       0.00208639 Ry
@@ -492,9 +490,9 @@ V                1.4195000000        0.8195487071        9.0356147730
 
      negative rho (up, down):  2.902E-03 0.000E+00
 
-     total cpu time spent up to now is       23.1 secs
+     total cpu time spent up to now is       22.9 secs
 
-     total energy              =    -456.31769481 Ry
+     total energy              =    -456.31769480 Ry
      estimated scf accuracy    <       0.00017728 Ry
 
      iteration #  4     ecut=    45.00 Ry     beta= 0.30
@@ -503,7 +501,7 @@ V                1.4195000000        0.8195487071        9.0356147730
 
      negative rho (up, down):  3.430E-03 0.000E+00
 
-     total cpu time spent up to now is       24.3 secs
+     total cpu time spent up to now is       24.2 secs
 
      total energy              =    -456.31801391 Ry
      estimated scf accuracy    <       0.00005245 Ry
@@ -514,7 +512,7 @@ V                1.4195000000        0.8195487071        9.0356147730
 
      negative rho (up, down):  3.565E-03 0.000E+00
 
-     total cpu time spent up to now is       25.6 secs
+     total cpu time spent up to now is       25.4 secs
 
      total energy              =    -456.31811581 Ry
      estimated scf accuracy    <       0.00000721 Ry
@@ -525,7 +523,7 @@ V                1.4195000000        0.8195487071        9.0356147730
 
      negative rho (up, down):  3.667E-03 0.000E+00
 
-     total cpu time spent up to now is       26.9 secs
+     total cpu time spent up to now is       26.8 secs
 
      total energy              =    -456.31816826 Ry
      estimated scf accuracy    <       0.00000539 Ry
@@ -536,7 +534,7 @@ V                1.4195000000        0.8195487071        9.0356147730
 
      negative rho (up, down):  3.752E-03 0.000E+00
 
-     total cpu time spent up to now is       28.4 secs
+     total cpu time spent up to now is       28.0 secs
 
      total energy              =    -456.31819887 Ry
      estimated scf accuracy    <       0.00000174 Ry
@@ -547,7 +545,7 @@ V                1.4195000000        0.8195487071        9.0356147730
 
      negative rho (up, down):  4.014E-03 0.000E+00
 
-     total cpu time spent up to now is       29.7 secs
+     total cpu time spent up to now is       29.4 secs
 
      End of self-consistent calculation
 
@@ -657,7 +655,7 @@ V                1.4195000000        0.8195487071        9.0356147730
 
      Forces acting on atoms (cartesian axes, Ry/au):
 
-     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    1 type  1   force =     0.00000000   -0.00000000    0.00000000
      atom    2 type  2   force =     0.00000000    0.00000000   -0.03227414
      atom    3 type  2   force =     0.00000000    0.00000000    0.03227414
 
@@ -679,7 +677,7 @@ V                1.4195000000        0.8195487071        9.0356147730
 
 
 ATOMIC_POSITIONS (angstrom)
-N                0.0000000000        0.0000000000        8.0000000000
+N                0.0000000000       -0.0000000000        8.0000000000
 V                0.0000000000        1.6390974142        6.9315704789
 V                1.4195000000        0.8195487071        9.0684295211
 
@@ -693,9 +691,9 @@ V                1.4195000000        0.8195487071        9.0684295211
 
      negative rho (up, down):  3.975E-03 0.000E+00
 
-     total cpu time spent up to now is       30.7 secs
+     total cpu time spent up to now is       30.4 secs
 
-     per-process dynamical memory:   115.9 Mb
+     per-process dynamical memory:   103.3 Mb
 
      Self-consistent Calculation
 
@@ -705,7 +703,7 @@ V                1.4195000000        0.8195487071        9.0684295211
 
      negative rho (up, down):  3.368E-03 0.000E+00
 
-     total cpu time spent up to now is       33.6 secs
+     total cpu time spent up to now is       33.4 secs
 
      total energy              =    -456.31732584 Ry
      estimated scf accuracy    <       0.00479109 Ry
@@ -716,7 +714,7 @@ V                1.4195000000        0.8195487071        9.0684295211
 
      negative rho (up, down):  3.415E-03 0.000E+00
 
-     total cpu time spent up to now is       34.8 secs
+     total cpu time spent up to now is       34.5 secs
 
      total energy              =    -456.31912993 Ry
      estimated scf accuracy    <       0.00173329 Ry
@@ -727,7 +725,7 @@ V                1.4195000000        0.8195487071        9.0684295211
 
      negative rho (up, down):  3.441E-03 0.000E+00
 
-     total cpu time spent up to now is       36.0 secs
+     total cpu time spent up to now is       35.7 secs
 
      total energy              =    -456.31985884 Ry
      estimated scf accuracy    <       0.00014981 Ry
@@ -738,7 +736,7 @@ V                1.4195000000        0.8195487071        9.0684295211
 
      negative rho (up, down):  3.952E-03 0.000E+00
 
-     total cpu time spent up to now is       37.3 secs
+     total cpu time spent up to now is       37.0 secs
 
      total energy              =    -456.32014442 Ry
      estimated scf accuracy    <       0.00004348 Ry
@@ -749,7 +747,7 @@ V                1.4195000000        0.8195487071        9.0684295211
 
      negative rho (up, down):  4.119E-03 0.000E+00
 
-     total cpu time spent up to now is       38.5 secs
+     total cpu time spent up to now is       38.2 secs
 
      total energy              =    -456.32023258 Ry
      estimated scf accuracy    <       0.00000576 Ry
@@ -760,7 +758,7 @@ V                1.4195000000        0.8195487071        9.0684295211
 
      negative rho (up, down):  4.223E-03 0.000E+00
 
-     total cpu time spent up to now is       39.8 secs
+     total cpu time spent up to now is       39.6 secs
 
      total energy              =    -456.32028028 Ry
      estimated scf accuracy    <       0.00000455 Ry
@@ -771,7 +769,7 @@ V                1.4195000000        0.8195487071        9.0684295211
 
      negative rho (up, down):  4.312E-03 0.000E+00
 
-     total cpu time spent up to now is       41.0 secs
+     total cpu time spent up to now is       40.8 secs
 
      total energy              =    -456.32030798 Ry
      estimated scf accuracy    <       0.00000134 Ry
@@ -782,7 +780,7 @@ V                1.4195000000        0.8195487071        9.0684295211
 
      negative rho (up, down):  4.369E-03 0.000E+00
 
-     total cpu time spent up to now is       42.3 secs
+     total cpu time spent up to now is       42.2 secs
 
      total energy              =    -456.32033074 Ry
      estimated scf accuracy    <       0.00000034 Ry
@@ -793,7 +791,7 @@ V                1.4195000000        0.8195487071        9.0684295211
 
      negative rho (up, down):  4.440E-03 0.000E+00
 
-     total cpu time spent up to now is       43.6 secs
+     total cpu time spent up to now is       43.5 secs
 
      total energy              =    -456.32033835 Ry
      estimated scf accuracy    <       0.00000025 Ry
@@ -804,7 +802,7 @@ V                1.4195000000        0.8195487071        9.0684295211
 
      negative rho (up, down):  4.627E-03 0.000E+00
 
-     total cpu time spent up to now is       44.8 secs
+     total cpu time spent up to now is       44.7 secs
 
      End of self-consistent calculation
 
@@ -914,9 +912,9 @@ V                1.4195000000        0.8195487071        9.0684295211
 
      Forces acting on atoms (cartesian axes, Ry/au):
 
-     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
-     atom    2 type  2   force =     0.00000000    0.00000000   -0.00319413
-     atom    3 type  2   force =     0.00000000   -0.00000000    0.00319413
+     atom    1 type  1   force =     0.00000000   -0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000   -0.00000000   -0.00319413
+     atom    3 type  2   force =     0.00000000    0.00000000    0.00319413
 
      Total force =     0.004517     Total SCF correction =     0.001665
      SCF correction compared to forces is large: reduce conv_thr to get better values
@@ -931,14 +929,14 @@ V                1.4195000000        0.8195487071        9.0684295211
 
      CASE: energy            _new < energy            _old
 
-     new trust radius        =       0.0068112482 bohr
+     new trust radius        =       0.0068112481 bohr
      new conv_thr            =       0.0000000160 Ry
 
 
 ATOMIC_POSITIONS (angstrom)
-N                0.0000000000        0.0000000000        8.0000000000
-V                0.0000000000        1.6390974142        6.9279661215
-V                1.4195000000        0.8195487071        9.0720338785
+N                0.0000000000       -0.0000000000        8.0000000000
+V                0.0000000000        1.6390974142        6.9279661216
+V                1.4195000000        0.8195487071        9.0720338784
 
 
 
@@ -950,9 +948,9 @@ V                1.4195000000        0.8195487071        9.0720338785
 
      negative rho (up, down):  4.535E-03 0.000E+00
 
-     total cpu time spent up to now is       45.8 secs
+     total cpu time spent up to now is       45.7 secs
 
-     per-process dynamical memory:   115.9 Mb
+     per-process dynamical memory:   103.3 Mb
 
      Self-consistent Calculation
 
@@ -995,7 +993,7 @@ V                1.4195000000        0.8195487071        9.0720338785
 
      negative rho (up, down):  4.653E-03 0.000E+00
 
-     total cpu time spent up to now is       51.0 secs
+     total cpu time spent up to now is       51.1 secs
 
      total energy              =    -456.32036868 Ry
      estimated scf accuracy    <       0.00000040 Ry
@@ -1006,7 +1004,7 @@ V                1.4195000000        0.8195487071        9.0720338785
 
      negative rho (up, down):  4.665E-03 0.000E+00
 
-     total cpu time spent up to now is       52.3 secs
+     total cpu time spent up to now is       52.4 secs
 
      total energy              =    -456.32036996 Ry
      estimated scf accuracy    <       0.00000010 Ry
@@ -1028,7 +1026,7 @@ V                1.4195000000        0.8195487071        9.0720338785
 
      negative rho (up, down):  4.679E-03 0.000E+00
 
-     total cpu time spent up to now is       54.7 secs
+     total cpu time spent up to now is       54.8 secs
 
      total energy              =    -456.32037083 Ry
      estimated scf accuracy    <       0.00000002 Ry
@@ -1039,7 +1037,7 @@ V                1.4195000000        0.8195487071        9.0720338785
 
      negative rho (up, down):  4.694E-03 0.000E+00
 
-     total cpu time spent up to now is       56.0 secs
+     total cpu time spent up to now is       56.1 secs
 
      End of self-consistent calculation
 
@@ -1136,10 +1134,10 @@ V                1.4195000000        0.8195487071        9.0720338785
      internal energy E=F+TS    =    -456.32218214 Ry
 
      The total energy is F=E-TS. E is the sum of the following terms:
-     one-electron contribution =   -1532.42710742 Ry
-     hartree contribution      =     766.50953983 Ry
+     one-electron contribution =   -1532.42710747 Ry
+     hartree contribution      =     766.50953985 Ry
      xc contribution           =     -46.45173496 Ry
-     ewald contribution        =     503.74232245 Ry
+     ewald contribution        =     503.74232247 Ry
      DFT-D3 Dispersion         =      -0.03764391 Ry
      one-center paw contrib.   =    -147.65755813 Ry
 
@@ -1149,9 +1147,9 @@ V                1.4195000000        0.8195487071        9.0720338785
 
      Forces acting on atoms (cartesian axes, Ry/au):
 
-     atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
+     atom    1 type  1   force =     0.00000000   -0.00000000    0.00000000
      atom    2 type  2   force =     0.00000000   -0.00000000    0.00005734
-     atom    3 type  2   force =     0.00000000    0.00000000   -0.00005734
+     atom    3 type  2   force =    -0.00000000    0.00000000   -0.00005734
 
      Total force =     0.000081     Total SCF correction =     0.000290
      SCF correction compared to forces is large: reduce conv_thr to get better values
@@ -1162,16 +1160,16 @@ V                1.4195000000        0.8195487071        9.0720338785
      number of bfgs steps    =   3
 
      energy             old  =    -456.3203525725 Ry
-     energy             new  =    -456.3203713523 Ry
+     energy             new  =    -456.3203713522 Ry
 
      CASE: energy            _new < energy            _old
 
-     new trust radius        =       0.0001201172 bohr
+     new trust radius        =       0.0001201171 bohr
      new conv_thr            =       0.0000000100 Ry
 
 
 ATOMIC_POSITIONS (angstrom)
-N                0.0000000000        0.0000000000        8.0000000000
+N                0.0000000000       -0.0000000000        8.0000000000
 V                0.0000000000        1.6390974142        6.9280296848
 V                1.4195000000        0.8195487071        9.0719703152
 
@@ -1187,7 +1185,7 @@ V                1.4195000000        0.8195487071        9.0719703152
 
      total cpu time spent up to now is       57.1 secs
 
-     per-process dynamical memory:   115.9 Mb
+     per-process dynamical memory:   103.3 Mb
 
      Self-consistent Calculation
 
@@ -1205,7 +1203,7 @@ V                1.4195000000        0.8195487071        9.0719703152
 
      total cpu time spent up to now is       59.4 secs
 
-     total energy              =    -456.32037135 Ry
+     total energy              =    -456.32037134 Ry
      estimated scf accuracy    <       0.00000012 Ry
 
      iteration #  2     ecut=    45.00 Ry     beta= 0.30
@@ -1214,7 +1212,7 @@ V                1.4195000000        0.8195487071        9.0719703152
 
      negative rho (up, down):  4.696E-03 0.000E+00
 
-     total cpu time spent up to now is       60.6 secs
+     total cpu time spent up to now is       60.7 secs
 
      End of self-consistent calculation
 
@@ -1311,10 +1309,10 @@ V                1.4195000000        0.8195487071        9.0719703152
      internal energy E=F+TS    =    -456.32218340 Ry
 
      The total energy is F=E-TS. E is the sum of the following terms:
-     one-electron contribution =   -1532.46535516 Ry
-     hartree contribution      =     766.52748773 Ry
+     one-electron contribution =   -1532.46535517 Ry
+     hartree contribution      =     766.52748774 Ry
      xc contribution           =     -46.45175499 Ry
-     ewald contribution        =     503.76264057 Ry
+     ewald contribution        =     503.76264058 Ry
      DFT-D3 Dispersion         =      -0.03764412 Ry
      one-center paw contrib.   =    -147.65755743 Ry
 
@@ -1325,8 +1323,8 @@ V                1.4195000000        0.8195487071        9.0719703152
      Forces acting on atoms (cartesian axes, Ry/au):
 
      atom    1 type  1   force =     0.00000000    0.00000000    0.00000000
-     atom    2 type  2   force =    -0.00000000   -0.00000000   -0.00008481
-     atom    3 type  2   force =     0.00000000    0.00000000    0.00008481
+     atom    2 type  2   force =     0.00000000    0.00000000   -0.00008481
+     atom    3 type  2   force =     0.00000000   -0.00000000    0.00008481
 
      Total force =     0.000120     Total SCF correction =     0.000755
      SCF correction compared to forces is large: reduce conv_thr to get better values
@@ -1338,13 +1336,13 @@ V                1.4195000000        0.8195487071        9.0719703152
 
      End of BFGS Geometry Optimization
 
-     Final energy             =    -456.3203713760 Ry
+     Final energy             =    -456.3203713759 Ry
 
      File ./tmp_Al_film/Al_film.bfgs deleted, as requested
 Begin final coordinates
 
 ATOMIC_POSITIONS (angstrom)
-N                0.0000000000        0.0000000000        8.0000000000
+N                0.0000000000       -0.0000000000        8.0000000000
 V                0.0000000000        1.6390974142        6.9280296848
 V                1.4195000000        0.8195487071        9.0719703152
 End final coordinates
@@ -1354,54 +1352,54 @@ End final coordinates
      Writing all to output data dir ./tmp_Al_film/Al_film.save/ :
      XML data file, charge density, pseudopotentials, collected wavefunctions
 
-     init_run     :      1.55s CPU      1.69s WALL (       1 calls)
-     electrons    :     47.29s CPU     54.74s WALL (       5 calls)
-     update_pot   :      0.88s CPU      0.94s WALL (       4 calls)
-     forces       :      1.49s CPU      2.01s WALL (       5 calls)
-     force_dftd3  :      0.26s CPU      0.26s WALL (       5 calls)
+     init_run     :      1.53s CPU      1.68s WALL (       1 calls)
+     electrons    :     47.10s CPU     54.75s WALL (       5 calls)
+     update_pot   :      0.89s CPU      0.96s WALL (       4 calls)
+     forces       :      1.48s CPU      1.99s WALL (       5 calls)
+     force_dftd3  :      0.27s CPU      0.27s WALL (       5 calls)
 
      Called by init_run:
-     wfcinit      :      0.34s CPU      0.34s WALL (       1 calls)
+     wfcinit      :      0.32s CPU      0.33s WALL (       1 calls)
      potinit      :      0.41s CPU      0.44s WALL (       1 calls)
-     hinit0       :      0.67s CPU      0.67s WALL (       1 calls)
+     hinit0       :      0.67s CPU      0.68s WALL (       1 calls)
 
      Called by electrons:
-     c_bands      :     24.47s CPU     24.69s WALL (      41 calls)
-     sum_band     :      9.07s CPU     12.70s WALL (      41 calls)
-     v_of_rho     :      1.90s CPU      1.98s WALL (      45 calls)
-     newd         :      5.12s CPU      9.09s WALL (      45 calls)
-     PAW_pot      :      8.61s CPU      8.65s WALL (      49 calls)
-     mix_rho      :      0.14s CPU      0.14s WALL (      41 calls)
+     c_bands      :     24.61s CPU     24.83s WALL (      41 calls)
+     sum_band     :      8.76s CPU     12.47s WALL (      41 calls)
+     v_of_rho     :      1.82s CPU      1.91s WALL (      45 calls)
+     newd         :      5.15s CPU      9.27s WALL (      45 calls)
+     PAW_pot      :      8.70s CPU      8.74s WALL (      49 calls)
+     mix_rho      :      0.12s CPU      0.13s WALL (      41 calls)
      energy_dftd3 :      0.20s CPU      0.20s WALL (       5 calls)
 
      Called by c_bands:
-     init_us_2    :      0.83s CPU      0.84s WALL (    1288 calls)
-     cegterg      :     23.10s CPU     23.31s WALL (     574 calls)
+     init_us_2    :      0.81s CPU      0.83s WALL (    1288 calls)
+     cegterg      :     23.24s CPU     23.44s WALL (     574 calls)
 
      Called by *egterg:
-     cdiaghg      :      0.71s CPU      0.72s WALL (    3031 calls)
-     h_psi        :     18.40s CPU     18.57s WALL (    3115 calls)
-     s_psi        :      0.68s CPU      0.69s WALL (    3115 calls)
+     cdiaghg      :      0.72s CPU      0.72s WALL (    3031 calls)
+     h_psi        :     18.60s CPU     18.77s WALL (    3115 calls)
+     s_psi        :      0.66s CPU      0.67s WALL (    3115 calls)
      g_psi        :      0.36s CPU      0.36s WALL (    2527 calls)
 
      Called by h_psi:
-     h_psi:calbec :      0.94s CPU      0.95s WALL (    3115 calls)
-     vloc_psi     :     16.60s CPU     16.76s WALL (    3115 calls)
-     add_vuspsi   :      0.76s CPU      0.77s WALL (    3115 calls)
+     h_psi:calbec :      0.89s CPU      0.89s WALL (    3115 calls)
+     vloc_psi     :     16.89s CPU     17.05s WALL (    3115 calls)
+     add_vuspsi   :      0.73s CPU      0.73s WALL (    3115 calls)
 
      General routines
-     calbec       :      1.28s CPU      1.30s WALL (    4025 calls)
-     fft          :      1.00s CPU      1.00s WALL (     635 calls)
+     calbec       :      1.21s CPU      1.22s WALL (    4025 calls)
+     fft          :      0.98s CPU      0.99s WALL (     635 calls)
      ffts         :      0.19s CPU      0.19s WALL (      86 calls)
-     fftw         :     17.22s CPU     17.37s WALL (   82726 calls)
+     fftw         :     17.40s CPU     17.57s WALL (   82726 calls)
      interpolate  :      0.23s CPU      0.23s WALL (      45 calls)
 
      Parallel routines
 
-     PWSCF        :     52.54s CPU   1m 1.06s WALL
+     PWSCF        :     52.34s CPU   1m 1.10s WALL
 
 
-   This run was terminated on:  12:38:53   8Dec2026            
+   This run was terminated on:  12:43:23   8Dec2026            
 
 =------------------------------------------------------------------------------=
    JOB DONE.

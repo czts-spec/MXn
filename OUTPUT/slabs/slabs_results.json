@@ -1,35 +1,79 @@
 {
  "Al": {
   "converged": {
-   "sub": false,
+   "sub": true,
    "film": true,
-   "comb_v1": false,
-   "comb_v2": false,
-   "sub2": false,
-   "nad_fcc": false,
-   "nad_hcp": false
+   "comb_v1": true,
+   "comb_v2": true,
+   "sub2": true,
+   "nad_fcc": true,
+   "nad_hcp": true
+  },
+  "W_adh_comb_v1": {
+   "eV_per_cell": 2.108,
+   "J_per_m2": 4.84
+  },
+  "W_adh_comb_v2": {
+   "eV_per_cell": 2.053,
+   "J_per_m2": 4.71
+  },
+  "E_ads_N_fcc": {
+   "vs_half_N2_eV": -1.295,
+   "vs_N_atom_eV": -6.475
+  },
+  "E_ads_N_hcp": {
+   "vs_half_N2_eV": -1.055,
+   "vs_N_atom_eV": -6.235
   }
  },
  "Cu": {
   "converged": {
-   "sub": false,
+   "sub": true,
    "film": true,
-   "comb_v1": false,
-   "comb_v2": false,
-   "sub2": false,
-   "nad_fcc": false,
-   "nad_hcp": false
+   "comb_v1": true,
+   "comb_v2": true,
+   "sub2": true,
+   "nad_fcc": true,
+   "nad_hcp": true
+  },
+  "W_adh_comb_v1": {
+   "eV_per_cell": 1.779,
+   "J_per_m2": 5.18
+  },
+  "W_adh_comb_v2": {
+   "eV_per_cell": 1.766,
+   "J_per_m2": 5.14
+  },
+  "E_ads_N_fcc": {
+   "vs_half_N2_eV": 1.165,
+   "vs_N_atom_eV": -4.015
+  },
+  "E_ads_N_hcp": {
+   "vs_half_N2_eV": 1.281,
+   "vs_N_atom_eV": -3.898
   }
  },
  "Ru": {
   "converged": {
-   "sub": false,
+   "sub": true,
    "film": true,
-   "comb_v1": false,
-   "comb_v2": false,
-   "sub2": false,
-   "nad_fcc": false,
-   "nad_hcp": false
+   "comb_v1": true,
+   "comb_v2": null,
+   "sub2": true,
+   "nad_fcc": true,
+   "nad_hcp": true
+  },
+  "W_adh_comb_v1": {
+   "eV_per_cell": 2.925,
+   "J_per_m2": 7.44
+  },
+  "E_ads_N_fcc": {
+   "vs_half_N2_eV": -0.359,
+   "vs_N_atom_eV": -5.539
+  },
+  "E_ads_N_hcp": {
+   "vs_half_N2_eV": -0.977,
+   "vs_N_atom_eV": -6.157
   }
  }
 }
