@@ -1,0 +1,138 @@
+Jump to content
+
+National Institute of Standards and Technology
+NIST Chemistry WebBook, SRD 69
+Home
+Search
+Name
+Formula
+IUPAC identifier
+CAS number
+More options
+NIST Data
+SRD Program
+Science Data Portal
+Material Data Division
+About
+FAQ
+Credits
+More documentation
+titanium nitride
+Formula: NTi
+Molecular weight: 61.874
+IUPAC Standard InChI: InChI=1S/N.Ti 
+Copy
+IUPAC Standard InChIKey: NRTOMJZYCJJWKI-UHFFFAOYSA-N 
+Copy
+CAS Registry Number: 25583-20-4
+Chemical structure: 
+This structure is also available as a 2d Mol file or as a computed 3d SD file
+View 3d structure (requires JavaScript / HTML 5)
+Other names: Titanium mononitride
+Permanent link for this species. Use this link for bookmarking this species for future reference.
+Information on this page:
+Condensed phase thermochemistry data
+References
+Notes
+Other data available:
+Gas phase ion energetics data
+Constants of diatomic molecules
+Data at other public NIST sites:
+X-ray Photoelectron Spectroscopy Database, version 5.0
+X-ray Photoelectron Spectroscopy Database, version 5.0
+Options:
+Switch to calorie-based units
+Condensed phase thermochemistry data
+
+Go To: Top, References, Notes
+
+Data compilation copyright by the U.S. Secretary of Commerce on behalf of the U.S.A. All rights reserved.
+
+Quantity	Value	Units	Method	Reference	Comment
+ΔfH°liquid	-265.81	kJ/mol	Review	Chase, 1998	Data last reviewed in June, 1968
+Quantity	Value	Units	Method	Reference	Comment
+S°liquid,1 bar	52.68	J/mol*K	Review	Chase, 1998	Data last reviewed in June, 1968
+Quantity	Value	Units	Method	Reference	Comment
+ΔfH°solid	-337.65	kJ/mol	Review	Chase, 1998	Data last reviewed in June, 1968
+Quantity	Value	Units	Method	Reference	Comment
+S°solid	30.31	J/mol*K	Review	Chase, 1998	Data last reviewed in June, 1968
+Liquid Phase Heat Capacity (Shomate Equation)
+
+Cp° = A + B*t + C*t2 + D*t3 + E/t2
+H° − H°298.15= A*t + B*t2/2 + C*t3/3 + D*t4/4 − E/t + F − H
+S° = A*ln(t) + B*t + C*t2/2 + D*t3/3 − E/(2*t2) + G
+    Cp = heat capacity (J/mol*K)
+    H° = standard enthalpy (kJ/mol)
+    S° = standard entropy (J/mol*K)
+    t = temperature (K) / 1000.
+
+
+View plot Requires a JavaScript / HTML 5 canvas capable browser.
+
+View table.
+
+Temperature (K)	3220. to 4500.
+A	70.43429
+B	-4.570727
+C	1.005445
+D	-0.077511
+E	-8.247124
+F	-314.1736
+G	105.4142
+H	-265.8133
+Reference	Chase, 1998
+Comment	Data last reviewed in June, 1968
+Solid Phase Heat Capacity (Shomate Equation)
+
+Cp° = A + B*t + C*t2 + D*t3 + E/t2
+H° − H°298.15= A*t + B*t2/2 + C*t3/3 + D*t4/4 − E/t + F − H
+S° = A*ln(t) + B*t + C*t2/2 + D*t3/3 − E/(2*t2) + G
+    Cp = heat capacity (J/mol*K)
+    H° = standard enthalpy (kJ/mol)
+    S° = standard entropy (J/mol*K)
+    t = temperature (K) / 1000.
+
+
+View plot Requires a JavaScript / HTML 5 canvas capable browser.
+
+View table.
+
+Temperature (K)	298. to 3220.
+A	50.40716
+B	0.596509
+C	2.944759
+D	-0.305012
+E	-1.209679
+F	-356.7714
+G	84.20049
+H	-337.6492
+Reference	Chase, 1998
+Comment	Data last reviewed in June, 1968
+References
+
+Go To: Top, Condensed phase thermochemistry data, Notes
+
+Data compilation copyright by the U.S. Secretary of Commerce on behalf of the U.S.A. All rights reserved.
+
+Chase, 1998
+Chase, M.W., Jr., NIST-JANAF Themochemical Tables, Fourth Edition, J. Phys. Chem. Ref. Data, Monograph 9, 1998, 1-1951. [all data]
+
+Notes
+
+Go To: Top, Condensed phase thermochemistry data, References
+
+Symbols used in this document:
+
+S°liquid,1 bar	Entropy of liquid at standard conditions (1 bar)
+S°solid	Entropy of solid at standard conditions
+ΔfH°liquid	Enthalpy of formation of liquid at standard conditions
+ΔfH°solid	Enthalpy of formation of solid at standard conditions
+Data from NIST Standard Reference Database 69: NIST Chemistry WebBook
+The National Institute of Standards and Technology (NIST) uses its best efforts to deliver a high quality copy of the Database and to verify that the data contained therein have been selected on the basis of sound scientific judgment. However, NIST makes no warranties to that effect, and NIST shall not be liable for any damage that may result from errors or omissions in the Database.
+Customer support for NIST Standard Reference Data products.
+
+© 2026 by the U.S. Secretary of Commerce on behalf of the United States of America. All rights reserved.
+
+Copyright for NIST Standard Reference Data is governed by the Standard Reference Data Act.
+
+Site Privacy  Accessibility  Privacy Program  Copyrights (Note: This site is covered by copyright.)  Vulnerability Disclosure  No Fear Act Policy  FOIA  Environmental Policy  Scientific Integrity  Information Quality Standards  Commerce.gov  Science.gov  USA.gov  Vote.gov

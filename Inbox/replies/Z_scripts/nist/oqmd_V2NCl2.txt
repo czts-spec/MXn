@@ -1,0 +1,40 @@
+Home
+Materials
+Analysis
+Documentation
+API
+Download
+Search for a composition or region
+ 
+Examples:
+
+Al2O3
+LiFeO2
+Cu2MnAl
+Fe-O
+Ni-Ti-Al
+Composition: V2NCl2
+
+No Calculated Phase
+
+ΔH: -1.339 eV/atom
+
+Decompose Into: VCl3 + VN + V2N
+
+This composition appears in the Cl-N-V region of phase space. It's relative stability is shown in the Cl-N-V phase diagram (left). The relative stability of all other phases at this composition (and the combination of other stable phases, if no compound at this composition is stable) is shown in the relative stability plot (right).
+V
+VCl2
+V2N
+VCl3
+NCl31
+N
+VCl5
+VCl9
+VN
+N2Cl15
+VCl30
+VCl4
+Cl
+Contact us by e-mail.
+The data in OQMD is licensed under CC-BY 4.0
+If you are using any results from this website, please reference this work as shown here

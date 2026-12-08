@@ -1,0 +1,479 @@
+Direct synthesis and chemical vapor deposition of 2D carbide and nitride MXenes
+
+Di Wang1, Chenkun Zhou1, Alexander S. Filatov1, Wooje Cho1, Francisco Lagunas2, Mingzhan
+Wang,3 Suriyanarayanan Vaikuntanathan1, Chong Liu,3 Robert F. Klie2, Dmitri V. Talapin1,3,4*
+
+Department of Chemistry and James Franck Institute, University of Chicago, Chicago, Illinois 60637,
+
+1
+
+United States
+Department of Physics, University of Illinois Chicago, Chicago, Illinois 60607, United States
+
+2
+
+Pritzker School of Molecular Engineering, University of Chicago, Chicago, Illinois 60637, United States
+
+3
+
+Center for Nanoscale Materials, Argonne National Laboratory, Argonne, Illinois 60439, United States
+
+4
+
+*Correspondence to: dvtalapin@uchicago.edu
+
+Summary: Various MXenes can be synthesized directly by solid-state reactions and, by chemical
+vapor deposition, in the form of vertical MXene carpets optimal for efficient ion intercalation.
+
+ABSTRACT
+Two-dimensional (2D) transition metal carbides and nitrides (MXenes) are a large family of
+materials actively studied for various applications, especially in the field of energy storage. To
+date, MXenes are commonly synthesized by etching the layered ternary compounds, MAX phases.
+Here we demonstrate a direct synthetic route for scalable and atom-economic synthesis of MXenes,
+including phases that have not been synthesized from MAX phases, by the reactions of metals and
+metal halides with graphite, methane or nitrogen. These directly synthesized MXenes showed
+excellent energy storage capacity for Li-ion intercalation. The direct synthesis enables chemical
+vapor deposition (CVD) growth of MXene carpets and complex spherulite-like morphologies. The
+latter form in a process resembling the evolution of cellular membranes during endocytosis.
+
+1
+
+Main Text
+MXenes, where M stands for an early transition metal (Ti, V, Nb, Mo, etc.) and X is C or N,
+are a large family of two-dimensional (2D) transition metal carbides and nitrides. Since the
+discovery of Ti3C2Tx (T = O, OH, and F) in 2011 (1), MXenes have been commonly synthesized
+from crystalline MAX phases (A being Al, Si, Zn, etc.) by selective etching of A atoms with HFcontaining solutions (1-3) or Lewis acidic molten salts (4, 5), followed by the delamination of the
+MXene sheets (6). Interest in MXenes continues to grow due to their prospects for applications in
+energy storage (7, 8), electromagnetic interference (EMI) shielding (9, 10), transparent conductive
+layers (11), superconductivity (5), and catalysis (12). Moreover, the aforementioned T components
+in MXenes can be replaced with covalently-bonded surface groups, including organic molecules,
+either during etching of the MAX phase (4, 13), or by post-synthetic modifications of surface
+groups (5). As such, opportunities are available to combine the benefits of 2D MXenes, such as
+low metal diffusion barrier (14), excellent electrical and thermal conductivity (3), with the nearly
+endless tailorability of molecular surface groups.
+Traditional preparations of MXenes by high-temperature synthesis and chemical etching of
+MAX (15) or non-MAX (16, 17) phases require high energy consumption, show poor atom
+economy, and use large amounts of hazardous hydrofluoric acid or Lewis acidic molten salts. The
+development of direct synthetic methods would greatly facilitate practical applications of the
+rapidly developing family of functional MXenes. An ideal approach would involve a reaction of
+inexpensive precursors into MXenes bypassing intermediate MAX phases. In 2019, Druffel et al.
+reported the synthesis of Y2CF2 with MXene-like structure by the solid-state reaction between YF3,
+Y metal, and graphite (18), based on the previously reported synthesis of Y, Sc, and Zr metal
+carbide halides by Corbett et al. in 1986 (19).
+Among about a hundred known MXene structures, titanium MXenes show some of the best
+combinations of physical and chemical properties (20) relevant for a variety of applications (21).
+Here we show that Ti2CCl2 and Ti2NCl2 MXenes can be directly synthesized from Ti metal,
+titanium chlorides (TiCl3 or TiCl4), and various carbon or nitrogen sources (graphite, CH4, or N2).
+These directly synthesized MXenes (denoted as ds-MXenes) can be delaminated, and their surface
+groups can be replaced with other molecules by nucleophilic substitution or completely removed
+by reductive elimination reactions (5). Besides convenience and scalability, the direct synthesis
+2
+
+routes offer new synthetic modalities not compatible with traditional MAX etching methods. For
+example, we demonstrate chemical vapor deposition (CVD) synthesis of extended carpets of
+Ti2CCl2, Ti2NCl2, Zr2CCl2, and Zr2CBr2 MXene sheets oriented perpendicular to the substrate.
+Such orientations make MXene surfaces easily accessible for ion intercalation (7, 22) and
+(electro)chemical transformations (23, 24) by exposing edge sites with high catalytic activity (25,
+26).
+A schematic of the new ds-Ti2CCl2 synthesis by high-temperature reaction between Ti,
+graphite and TiCl4 is shown in Fig. 1A. This reaction can be carried out on a multigram scale (Fig.
+S1) and should be easily amenable to further scaling. Powder X-ray diffraction (XRD) and
+structural analysis by Rietveld refinement of the as-synthesized reaction products (Fig. 1B) show
+the presence of a Ti2CCl2 MXene phase with the lattice parameters a = 3.2284(2) Å and c =
+8.6969(1) Å, which are close to the values reported for Ti2CCl2 MXene synthesized by etching of
+Ti2AlC MAX phase with Lewis acidic molten salt (referred to as MS-MXenes) (5). Cubic TiCx (x
+= 0.5-1) was often present as a byproduct but could be efficiently removed by its precipitation
+from nonaqueous dispersions of the raw product prepared, e.g., by ultrasonic dispersion in
+propylene carbonate (PC) or by delamination of ds-Ti2CCl2 with n-butyllithium (n-BuLi) (Figs.
+1C, S2 and Supplementary Note 1).
+The formation of ds-Ti2CCl2 MXene was observed beginning at around 850ºC, and the yield
+of MXene was maximal at 950ºC (Supplementary Note 2). TiCx became the dominant reaction
+product at temperatures higher than 1000ºC. At 950ºC, the formation of Ti2CCl2 phase was
+observed after two hours, and the ratio between ds-Ti2CCl2 and TiCx products did not change
+significantly after increasing reaction time from 2 hours to 10 days at this temperature. This
+naturally raises a question as to whether MXene is the kinetic or thermodynamic product of the
+reaction described in Fig. 1A. We noticed that MXene phase did not form when we attempted to
+react TiCx with Ti and TiCl3 or TiCl4. On the other hand, a prolonged heating of purified MSTi2CCl2 at 950ºC resulted in a partial conversion into TiCx (Fig. S3B). We can conclude from these
+observations that Ti2CCl2 is a kinetically favored phase forming in competition with TiCx.
+The XRD patterns of ds-Ti2CCl2 synthesized from TiCl3 or TiCl4 are very similar
+(Supplementary Note 2), as are scanning electron microscopy (SEM) images of the products’
+morphology, represented by large MXene stacks (Figs. 1D, E, S4, S5). A high-resolution high3
+
+angle annular dark field (HAADF) scanning transmission electron microscopy (STEM) image of
+ds-Ti2CCl2 MXene oriented along the [21� 1� 0] zone axis and its corresponding electron energy loss
+
+spectroscopy (EELS) elemental maps are shown in Fig. 1F and Fig. S6, respectively. The center-
+
+to-center distance between MXene sheets calculated from HAADF images is about 0.88 nm (Fig.
+S7A), in agreement with the value of 0.87 nm measured from XRD. ds-Ti2CCl2 MXene sheets
+showed an atomic ratio of Ti to Cl very close to an ideal 1:1 stoichiometry, suggesting full coverage
+of MXene surfaces with Cl is achieved (Fig. S8). In comparison, the MXenes synthesized by the
+traditional MAX-exfoliation route often are significantly deficient in surface coverage, with a
+typical stoichiometry of Ti2CCl1.5-1.7 (5). All these structural features, together with X-ray
+photoelectron spectroscopy (XPS) (Figs. S9A, 10) and assessment of crystal quality from
+linewidths in Raman spectra (Fig. S12), confirm the structural perfection of our ds-Ti2CCl2 MXene
+product.
+As-synthesized ds-Ti2CCl2 MXene stacks can be delaminated and solution-processed as
+individual 2D monolayers (Figs. 1C, S13). For delamination, multilayer MXene is first intercalated
+with Li+ by treatment with n-BuLi in hexanes solution (Fig. S2A) (5, 27), then shaken with polar
+solvents such as N-methylformamide (NMF) to form a stable suspension of delaminated 2D sheets
+(Fig. S14). Insoluble TiCx byproducts can be selectively precipitated by a mild centrifugation at
+240 g for 15 min (Fig. S2B). In delaminated ds-Ti2CCl2, the (0001) diffraction peak shifts to a
+lower 2θ angle of 7.02º, corresponding to the enlarged d-spacing value of 12.54 Å, from the
+original 8.70 Å. A similar d-spacing expansion was found in delaminated Ti3C2Cl2 MXenes (from
+11.08 Å to 14.96 Å) (5).
+MXenes are known for excellent pseudocapacitive energy storage properties originating from
+efficient ion intercalation between 2D layers, with Ti2CTx MXenes showing some of the highest
+predicted and experimentally observed capacities among all studied MXene materials (20, 28). We
+therefore investigated the Li-ion storage properties of electrodes prepared from ds-Ti2CCl2 (see
+Supplementary Note 3 for details). Fig. S15 shows a typical cyclic voltammetry (CV) profile
+recorded at a potential scan rate of 0.5 mV s-1 within the window of electrochemical potentials
+from 0.2 to 3 V vs. Li+/Li. The specific capacitance of ds-MXene electrode was 341 F g-1, in good
+agreement with previously reported data for MS-Ti2CClx MXene prepared by MAX phase
+exfoliation synthetic route (28). The rectangular CV profile without redox peaks suggests a
+4
+
+pseudocapacitive energy storage mechanism for delaminated MXenes (29), which is further
+supported by the consistency of the rectangular CV profiles recorded with different negative cutoff potentials (Fig. 1G). A maximum capacity of 286 mAh g-1 was recorded at a specific current
+of 0.1 A g-1 within 0.1 to 3 V (Fig. S16A), which is slightly higher than previously reported data
+for the optimized performance of MS-Ti2CClx MXene (28). These electrochemical studies further
+confirm the excellent quality of ds-Ti2CCl2 MXene.
+Excellent electrochemical energy storage characteristics of MXenes stem from the
+combination of large surface-to-volume ratio and high electrical conductivity. However,
+restacking of MXene sheets can reduce the surface area easily accessible for intercalating ions,
+which is a well-known problem of 2D materials (30). Further expansion of synthetic methodology
+may allow arrangements of MXene sheets with more easily accessible surfaces and exposed
+catalytically active edge sites. As a demonstration, we introduce the direct synthesis of MXenes
+through CVD and show that CVD offers a route to completely new morphologies of MXenes.
+Although transition metal carbides and nitrides such as Mo2C, WC, and Mo2N can be grown by
+CVD (31, 32), such synthetic option has not been previously available for MXenes. We now
+succeed in growing MXenes by CVD on a Ti surface with a CH4 and TiCl4 gas mixture diluted in
+Ar (Fig. 2A). After the exposure of Ti foil to TiCl4 and CH4 vapor at 950ºC for 15 min, the assynthesized product (denoted as CVD-Ti2CCl2) was characterized by XRD (Fig.2B). According
+to the Rietveld refinement, the lattice parameters a = 3.2225(2) Å and c = 8.7658(8) Å match well
+the reported values for Ti2CCl2 MXene (5). Raman spectra (Fig.2C) also confirm the purity of
+Ti2CCl2 MXene. High resolution STEM-EELS (Fig. S17) and EDX analysis (Fig. S18) confirm
+the crystallinity and ideal stoichiometry of CVD-Ti2CCl2. The center-to-center interlayer distance
+of 0.88 nm calculated from STEM images was typical for Ti2CCl2 MXenes (Fig. S7B). SEM
+images showed a substrate fully covered with a wrinkled layer of CVD-Ti2CCl2 (Fig. 2D). A dense
+carpet of Ti2CCl2 MXene sheets grown perpendicular to the substrate would be difficult to achieve
+for traditionally-synthesized MXenes. This morphology appears particularly promising for
+efficient ion intercalation and fast charging/discharging cycles, see Supplementary Note 3 (7, 22).
+CVD growth of MXenes involves the reaction of gaseous reagents with the titanium surface,
+as in the preparation of carbon nanotubes by the root-growth mechanism (33). As the thickness of
+growing MXene carpet increases, the diffusion of gaseous reagents toward the reaction zone (Fig.
+5
+
+3A) slows down, and the growth of the MXene carpet is expected to be self-limiting. However,
+we observed emergence of a new growth mechanism that bypassed this kinetic bottleneck (Fig.
+3B). The uniform growth of MXene carpet (Fig. 2D) was followed by the formation of “bulges”
+(Fig. 3C) that further evolved into MXene “vesicles” (Fig. 3D). Next, these “vesicles” detached
+from the substrate and can be collected and imaged by SEM and TEM (Figs. 3D-F and
+Supplementary Note 4). The process repeats itself, enabling continuous synthesis of MXenes. The
+internal structure of CVD-MXene “vesicles” was composed of individual Ti2CCl2 sheets radiating
+from the center and oriented normal to the surface (Figs. 3G, H, S19). Imaging of a fragmented
+“vesicle” (Fig. 3E) and individual “vesicles” dissected with a focused ion beam (FIB, Fig. S20)
+reveal a small void at the “vesicle” centers.
+The complexity of this hierarchical organization of CVD-Ti2CCl2 “vesicles” is unusual for
+inorganic solids. In Supplementary Note 4, we discuss their possible growth mechanism, inspired
+by the non-equilibrium evolution of cell and organelle membranes. The MXene carpet formed at
+an early stage of CVD growth (Fig. 2C) can be approximated as an elastic sheet with the
+equilibrium energy defined through the surface area S, surface tension γ, local curvature, and
+bending rigidity κ. If γ, κ > 0, the sheet naturally prefers equilibrium flat geometry (34). However,
+when new material is constantly added to the sheet, the standard equilibrium description fails to
+predict its shape and stability (35). When elastic membranes are forced to grow, their evolution
+can be modeled in terms of an effective decreased surface tension, γeff = γ - αṁ , where ṁ is the rate
+at which material is added to the sheet and α is a phenomenological constant (36, 37). If the growth
+
+rate exceeds a critical threshold, ṁ c = γ⁄α, the effective surface tension takes negative values. A
+
+negative surface tension then implies that certain fluctuations of the elastic sheet grow rapidly
+resulting in an instability. Van der Waals bonded 2D MXene sheets can efficiently slide against
+
+each other, creating only a small elastic penalty for the formation of buckled and curved geometries.
+If the sheet is just loosely connected to underlying substrate, these deformations can collapse into
+spherical “vesicles” refreshing substrate for further growth, as schematically shown in Fig. 3B.
+Such evolution of MXene carpets during CVD growth conceptually resembles the dynamics of
+cell membranes during endocytosis (38). A recent theoretical work illustrated how negative surface
+tension brought about by growth could lead to a variety of non-trivial geometries similar to our
+experimentally observed MXene “vesicles” (36). Various supporting evidence was found for the
+above sequence of growth stages (see Supplementary Note 5), but further in-depth studies will be
+6
+
+needed to fully rationalize this, to the best of our knowledge, unprecedented mechanism of CVD
+growth of 2D materials.
+Direct CVD synthesis can be employed to produce MXenes that have not been previously
+prepared by the etching of MAX phases. For example, Zr2CCl2 and Zr2CBr2 MXenes were
+synthesized by exposing a Zr foil to CH4 and ZrCl4 or ZrBr4 vapor at 975ºC. These two zirconium
+MXenes appeared in the same general morphology as the titanium MXenes, adopting vertically
+aligned carpet-like structure on the surface of the Zr foil (Figs. S21).
+Arguably the most intriguing product of the direct synthesis was phase-pure nitride Ti2NCl2
+MXene formed via the reaction of Ti foil with TiCl4 and N2 above 600ºC (Figs. 2B, C, E, S22).
+To the best of our knowledge, neither this reaction nor this MXene phase have been reported
+previously, but it has been predicted for nitride MXenes to have a variety of attractive properties,
+including ferromagnetism and higher conductivity as compared to carbide MXenes (39). To date,
+only a few nitride MXenes have been synthesized, and experimental realization of chlorine
+terminated nitride MXenes have not been achieved. Our CVD method, using N2 as the nitrogen
+source, further proves the versatility of bottom-up MXene syntheses. These reactions can be
+important beyond MXenes synthesis. Given that TiCl4 plays the key role in Ti metallurgy (Kroll
+process) and in synthesis of TiO2 from titanium ores (chloride process), both being on the millions
+of tons annually, the above reactions may create interesting opportunities, e.g., for nitrogen
+fixation as a side process in conventional TiO2 synthesis.
+
+References:
+1.
+2.
+3.
+4.
+
+M. Naguib, M. Kurtoglu, V. Presser, J. Lu, J. J. Niu, M. Heon, L. Hultman, Y. Gogotsi,
+M. W. Barsoum, Two-dimensional nanocrystals produced by exfoliation of Ti3AlC2. Adv.
+Mater. 23, 4248-4253 (2011).
+J. Halim, M. R. Lukatskaya, K. M. Cook, J. Lu, C. R. Smith, L. A. Naslund, S. J. May, L.
+Hultman, Y. Gogotsi, P. Eklund, M. W. Barsoum, Transparent conductive twodimensional titanium carbide epitaxial thin films. Chem. Mater. 26, 2374-2381 (2014).
+M. Ghidiu, M. R. Lukatskaya, M. Q. Zhao, Y. Gogotsi, M. W. Barsoum, Conductive
+two-dimensional titanium carbide 'clay' with high volumetric capacitance. Nature 516,
+78-81 (2014).
+Y. B. Li, H. Shao, Z. F. Lin, J. Lu, L. Y. Liu, B. Duployer, P. O. A. Persson, P. Eklund,
+L. Hultman, M. Li, K. Chen, X. H. Zha, S. Y. Du, P. Rozier, Z. F. Chai, E. RaymundoPinero, P. L. Taberna, P. Simon, Q. Huang, A general Lewis acidic etching route for
+7
+
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+
+15.
+16.
+17.
+
+preparing MXenes with enhanced electrochemical performance in non-aqueous
+electrolyte. Nat. Mater. 19, 894-899 (2020).
+V. Kamysbayev, A. S. Filatov, H. C. Hu, X. Rui, F. Lagunas, D. Wang, R. F. Klie, D. V.
+Talapin, Covalent surface modifications and superconductivity of two-dimensional metal
+carbide MXenes. Science 369, 979-983 (2020).
+O. Mashtalir, M. Naguib, V. N. Mochalin, Y. Dall'Agnese, M. Heon, M. W. Barsoum, Y.
+Gogotsi, Intercalation and delamination of layered carbides and carbonitrides. Nat.
+Commun. 4, 1716 (2013).
+Y. Xia, T. S. Mathis, M. Q. Zhao, B. Anasori, A. Dang, Z. H. Zhou, H. Cho, Y. Gogotsi,
+S. Yang, Thickness-independent capacitance of vertically aligned liquid-crystalline
+MXenes. Nature 557, 409-412 (2018).
+M. Naguib, J. Halim, J. Lu, K. M. Cook, L. Hultman, Y. Gogotsi, M. W. Barsoum, New
+two-dimensional niobium and vanadium carbides as promising materials for Li-ion
+batteries. J. Am. Chem. Soc. 135, 15966-15969 (2013).
+A. Iqbal, F. Shahzad, K. Hantanasirisakul, M. K. Kim, J. Kwon, J. Hong, H. Kim, D.
+Kim, Y. Gogotsi, C. M. Koo, Anomalous absorption of electromagnetic waves by 2D
+transition metal carbonitride Ti3CNTx (MXene). Science 369, 446-450 (2020).
+F. Shahzad, M. Alhabeb, C. B. Hatter, B. Anasori, S. M. Hong, C. M. Koo, Y. Gogotsi,
+Electromagnetic interference shielding with 2D transition metal carbides (MXenes).
+Science 353, 1137-1140 (2016).
+K. Hantanasirisakul, M. Q. Zhao, P. Urbankowski, J. Halim, B. Anasori, S. Kota, C. E.
+Ren, M. W. Barsoum, Y. Gogotsi, Fabrication of Ti3C2Tx MXene transparent thin films
+with tunable optoelectronic properties. Adv. Electron. Mater. 2, 1600050 (2016).
+H. Zhou, Z. X. Chen, E. Kountoupi, A. Tsoukalou, P. M. Abdala, P. Florian, A. Fedorov,
+C. R. Muller, Two-dimensional molybdenum carbide 2D-Mo2C as a superior catalyst for
+CO2 hydrogenation. Nat. Commun. 12, 5510 (2021).
+M. A. Hope, A. C. Forse, K. J. Griffith, M. R. Lukatskaya, M. Ghidiu, Y. Gogotsi, C. P.
+Grey, NMR reveals the surface functionalisation of Ti3C2 MXene. Phys. Chem. Chem.
+Phys. 18, 5099-5102 (2016).
+G. R. Bhimanapati, Z. Lin, V. Meunier, Y. Jung, J. Cha, S. Das, D. Xiao, Y. Son, M. S.
+Strano, V. R. Cooper, L. B. Liang, S. G. Louie, E. Ringe, W. Zhou, S. S. Kim, R. R.
+Naik, B. G. Sumpter, H. Terrones, F. N. Xia, Y. L. Wang, J. Zhu, D. Akinwande, N.
+Alem, J. A. Schuller, R. E. Schaak, M. Terrones, J. A. Robinson, Recent Advances in
+Two-Dimensional Materials beyond Graphene. ACS Nano 9, 11509-11539 (2015).
+M. Naguib, O. Mashtalir, J. Carle, V. Presser, J. Lu, L. Hultman, Y. Gogotsi, M. W.
+Barsoum, Two-dimensional transition metal carbides. Acs Nano 6, 1322-1331 (2012).
+J. Zhou, X. H. Zha, F. Y. Chen, Q. Ye, P. Eklund, S. Y. Du, Q. Huang, A twodimensional zirconium carbide by selective etching of Al3C3 from nanolaminated
+Zr3Al3C5. Angew. Chem. Int. Ed. 55, 5008-5013 (2016).
+J. Halim, S. Kota, M. R. Lukatskaya, M. Naguib, M. Q. Zhao, E. J. Moon, J. Pitock, J.
+Nanda, S. J. May, Y. Gogotsi, M. W. Barsoum, Synthesis and characterization of 2D
+molybdenum carbide (MXene). Adv. Funct. Mater. 26, 3118-3127 (2016).
+
+8
+
+18.
+19.
+20.
+21.
+22.
+
+23.
+
+24.
+
+25.
+26.
+27.
+28.
+29.
+30.
+31.
+
+D. L. Druffel, M. G. Lanetti, J. D. Sundberg, J. T. Pawlik, M. S. Stark, C. L. Donley, L.
+M. McRae, K. M. Scott, S. C. Warren, Synthesis and electronic structure of a 3D
+crystalline stack of MXene-like sheets. Chem. Mater. 31, 9788-9796 (2019).
+S. J. Hwu, R. P. Ziebarth, S. Vonwinbush, J. E. Ford, J. D. Corbett, Synthesis and
+structure of double-metal-layered scandium, yttrium, and zirconium chloride carbides and
+nitrides, M2Cl2C and M2Cl2N. Inorg. Chem. 25, 283-287 (1986).
+B. Anasori, M. R. Lukatskaya, Y. Gogotsi, 2D metal carbides and nitrides (MXenes) for
+energy storage. Nat. Rev. Mater. 2, 16098 (2017).
+A. V. Mohammadi, J. Rosen, Y. Gogotsi, The world of two-dimensional carbides and
+nitrides (MXenes). Science 372, 1165-1178 (2021).
+X. L. Li, M. Li, Q. Yang, D. H. Wang, L. T. Ma, G. J. Liang, Z. D. Huang, B. B. Dong,
+Q. Huang, C. Y. Zhi, Vertically aligned Sn4+ preintercalated Ti2CTx MXene sphere with
+enhanced Zn ion transportation and superior cycle lifespan. Adv. Energy Mater. 10,
+2001394 (2020).
+H. Wang, Y. Wu, X. Yuan, G. Zeng, J. Zhou, X. Wang, J. W. Chew, Clay‐inspired
+MXene‐based electrochemical devices and photo‐electrocatalyst: state‐of‐the‐art
+progresses and challenges. Adv. Mater. 30, 1704561 (2018).
+C. J. Zhang, S. Pinilla, N. McEvoy, C. P. Cullen, B. Anasori, E. Long, S.-H. Park, A.
+Seral-Ascaso, A. Shmeliov, D. Krishnan, C. Morant, X. Liu, G. S. Duesberg, Y. Gogotsi,
+V. Nicolosi, Oxidation stability of colloidal two-dimensional titanium carbides
+(MXenes). Chem. Mater. 29, 4848-4856 (2017).
+Y. R. Luo, G. F. Chen, L. Ding, X. Z. Chen, L. X. Ding, H. H. Wang, Efficient
+electrocatalytic N2 fixation with MXene under ambient conditions. Joule 3, 279-289
+(2019).
+X. Yang, N. Gao, S. Zhou, J. Zhao, MXene nanoribbons as electrocatalysts for the
+hydrogen evolution reaction with fast kinetics. Phys. Chem. Chem. Phys. 20, 1939019397 (2018).
+D. Voiry, A. Goswami, R. Kappera, C. Silva, D. Kaplan, T. Fujita, M. W. Chen, T.
+Asefa, M. Chhowalla, Covalent functionalization of monolayered transition metal
+dichalcogenides by phase engineering. Nat. Chem. 7, 45-49 (2015).
+G. L. Ma, H. Shao, J. Xu, Y. Liu, Q. Huang, P. L. Taberna, P. Simon, Z. F. Lin, Li-ion
+storage properties of two-dimensional titanium-carbide synthesized via fast one-pot
+method in air atmosphere. Nat. Commun. 12, 5085 (2021).
+S. Fleischmann, Y. Zhang, X. P. Wang, P. T. Cummings, J. Z. Wu, P. Simon, Y. Gogotsi,
+V. Presser, V. Augustyn, Continuous transition from double-layer to Faradaic charge
+storage in confined electrolytes. Nat. Energy 7, 222-228 (2022).
+J. Wang, V. Malgras, Y. Sugahara, Y. Yamauchi, Electrochemical energy storage
+performance of 2D nanoarchitectured hybrid materials. Nat. Commun. 12, 3563 (2021).
+C. Xu, L. B. Wang, Z. B. Liu, L. Chen, J. K. Guo, N. Kang, X. L. Ma, H. M. Cheng, W.
+C. Ren, Large-area high-quality 2D ultrathin Mo2C superconducting crystals. Nat. Mater.
+14, 1135-1141 (2015).
+
+9
+
+32.
+33.
+34.
+35.
+36.
+37.
+38.
+39.
+
+Y. L. Hong, Z. B. Liu, L. Wang, T. Y. Zhou, W. Ma, C. Xu, S. Feng, L. Chen, M. L.
+Chen, D. M. Sun, X. Q. Chen, H. M. Cheng, W. C. Ren, Chemical vapor deposition of
+layered two-dimensional MoSi2N4 materials. Science 369, 670-674 (2020).
+J. Gavillet, A. Loiseau, C. Journet, F. Willaime, F. Ducastelle, J. C. Charlier, Rootgrowth mechanism for single-wall carbon nanotubes. Phys. Rev. Lett. 87, 275504 (2001).
+A. D. Pezzutti, H. Hernández, Buckling dynamics in crystalline membranes. J. Phys.:
+Conf. Ser. 1603, 012003 (2020).
+Z. Hua, J. R. Jones, M. Thomas, M. C. Arno, A. Souslov, T. R. Wilks, R. K. O'Reilly,
+Anisotropic polymer nanoparticles with controlled dimensions from the morphological
+transformation of isotropic seeds. Nat. Commun. 10, 5406 (2019).
+J. Binysh, T. R. Wilks, A. Souslov, Active elastocapillarity in soft solids with negative
+surface tension. Sci. Adv. 8, eabk3079 (2022).
+A. Z. Patashinski, R. Orlik, K. Paclawski, M. A. Ratner, B. A. Grzybowski, The unstable
+and expanding interface between reacting liquids: theoretical interpretation of negative
+surface tension. Soft Matter 8, 1601-1608 (2012).
+M. S. Robinson, C. Watts, M. Zerial, Membrane dynamics in endocytosis. Cell 84, 13-21
+(1996).
+H. Kumar, N. C. Frey, L. Dong, B. Anasori, Y. Gogotsi, V. B. Shenoy, Tunable
+magnetism and transport properties in nitride MXenes. ACS Nano 11, 7648-7655 (2017).
+
+Acknowledgements
+We thank Yu Han and Gangbin Yan for helpful discussions of electrochemical measurements and
+Dr. Gerard Olack for help with SEM data analysis. We are also grateful to Andrew Nelson for a
+critical reading and editing of the manuscript.
+Funding: The work on direct MXene synthesis was supported by the National Science Foundation
+
+under award number DMR-2004880, and CVD synthesis was supported by the Department of
+Defense Air Force Office of Scientific Research under grant number FA9550-18-1-0099.
+Electrochemical studies were supported by the Advanced Materials for Energy-Water Systems
+(AMEWS) Center, an Energy Frontier Research Center funded by the U.S. Department of Energy,
+Office of Science, BES. W.C. and S.S. were supported by the University of Chicago Materials
+Research Science and Engineering Center, which is funded by the National Science Foundation
+under award number DMR-2011854. S. V. acknowledges support from the National Science
+Foundation under Grant No. DMR-1848306. F.L. and R.F.K. at UIC were supported by a grant
+from the National Science Foundation (NSF-DMR 1831406). Acquisition of UIC JEOL
+ARM200CF was supported by an MRI-R2 grant from the National Science Foundation (DMR10
+
+0959470). The Gatan Continuum GIF acquisition at UIC was supported by an MRI grant from the
+National Science Foundation (DMR-1626065). The work used resources of the Center for
+Nanoscale Materials, a U.S. Department of Energy (DOE) Office of Science User Facility operated
+for the DOE Office of Science by Argonne National Laboratory under Contract No. DE-AC0206CH11357.
+Author Contributions: D.W. performed and designed the experiments, analyzed data, and cowrote the paper. C.Z. carried out Raman measurements and data analysis. A.S.F. contributed to Xray measurements and data analysis. W.C. contributed to TEM analysis of delaminated MXene
+and building the CVD system. F.L. and R.F.K. performed high resolution STEM studies and image
+analysis. M.W. and C.L. contributed to the electrochemistry measurements and data analysis. S.V.
+performed simulations and interpretation of the morphology of CVD-MXenes. D.V.T. conceived
+and designed experiments and simulations, analyzed data, co-wrote the paper, and supervised the
+project. All authors discussed the results and commented on the manuscript.
+Competing interests: None declared.
+Data and materials availability: All data needed to evaluate the conclusions in the paper are
+present in the paper or the Supplementary Materials. The samples can be provided by the authors
+upon reasonable request under a materials transfer agreement with the university. Correspondence
+and requests for materials should be addressed to D.V.T. (dvtalapin@uchicago.edu).
+
+*************
+Supporting Online Materials
+Materials and Methods
+Supplementary Notes
+Figs. S1 to S22
+*************
+
+11
+
+Figure Captions
+Figure 1. Direct synthesis and characterization of ds-Ti2CCl2 MXene. (A) Schematic diagram
+of the synthesis. (B) XRD pattern and Rietveld refinement of ds-Ti2CCl2 prepared by reacting Ti,
+graphite and TiCl4 at 950ºC. (C) XRD patterns of dispersible delaminated and sonicated dsTi2CCl2 MXenes. Inset: Colloidal solution of the delaminated ds-Ti2CCl2. (D) SEM image and (E)
+EDX elemental mapping of a ds-Ti2CCl2 stack. (F) High resolution HAADF image representing
+the layered structure of ds-Ti2CCl2. (G) CV profiles of delaminated ds-Ti2CCl2 with various
+negative cut-off potentials.
+Figure 2. CVD growth of MXenes. (A) Schematic diagram of the CVD reactions. (B) XRD
+patterns and Rietveld refinement for CVD-Ti2CCl2 and CVD-Ti2NCl2. (C) Raman spectra of
+CVD-Ti2CCl2 and CVD-Ti2NCl2 MXenes in comparison to that of a traditional MS-Ti2CCl2
+MXene, which was synthesized by etching Ti2AlC MAX phase with CdCl2 molten salt. (D) Frontal
+and cross-sectional SEM images of CVD-Ti2CCl2. (E) High resolution HAADF images and EELS
+elemental mapping of CVD-Ti2NCl2.
+Fig. 3. Morphologies of CVD-Ti2CCl2. Schematic diagram illustrating the (A) reaction zone and
+(B) proposed buckling mechanism of CVD-Ti2CCl2 through which microspheres are formed. SEM
+images show that morphology of CVD-Ti2CCl2 can be varied by tuning reaction conditions: (C)
+Microspheres growing on carpets, (D) individual microspheres, and (E) a fragmented microsphere
+showing a hollow center. (F, G, H) STEM analysis further proves that vertically aligned MXene
+sheets constitute the microspheres, while a void is left at the center.
+
+12
+
+Fig. 1. Direct synthesis and characterization of ds-Ti2CCl2 MXene. (A) Schematic diagram of
+the synthesis. (B) XRD pattern and Rietveld refinement of ds-Ti2CCl2 prepared by reacting Ti,
+graphite and TiCl4 at 950ºC. (C) XRD patterns of dispersible delaminated and sonicated dsTi2CCl2 MXenes. Inset: Colloidal solution of the delaminated ds-Ti2CCl2. (D) SEM image and (E)
+EDX elemental mapping of a ds-Ti2CCl2 stack. (F) High resolution HAADF image representing
+the layered structure of ds-Ti2CCl2. (G) CV profiles of delaminated ds-Ti2CCl2 with various
+negative cut-off potentials.
+
+13
+
+Fig. 2. CVD growth of MXenes. (A) Schematic diagram of the CVD reactions. (B) XRD patterns
+and Rietveld refinement for CVD-Ti2CCl2 and CVD-Ti2NCl2. (C) Raman spectra of CVD-Ti2CCl2
+and CVD-Ti2NCl2 MXenes in comparison to that of a traditional MS-Ti2CCl2 MXene, which was
+synthesized by etching Ti2AlC MAX phase with CdCl2 molten salt. (D) Frontal and cross-sectional
+SEM images of CVD-Ti2CCl2. (E) High resolution HAADF images and EELS elemental mapping
+of CVD-Ti2NCl2.
+
+14
+
+Fig. 3. Morphologies of CVD-Ti2CCl2. Schematic diagram illustrating the (A) reaction zone and
+(B) proposed buckling mechanism of CVD-Ti2CCl2 through which microspheres are formed. SEM
+images show that morphology of CVD-Ti2CCl2 can be varied by tuning reaction conditions: (C)
+Microspheres growing on carpets, (D) individual microspheres, and (E) a fragmented microsphere
+showing a hollow center. (F, G, H) STEM analysis further proves that vertically aligned MXene
+sheets constitute the microspheres, while a void is left at the center.
+
+15
+
+
