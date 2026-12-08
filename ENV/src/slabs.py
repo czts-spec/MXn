@@ -98,7 +98,7 @@ def write_pw(a, label, kind, max_seconds):
            'system': {'ecutwfc': 45, 'ecutrho': 360, 'occupations': 'smearing', 'smearing': 'mv', 'degauss': 0.02, 'vdw_corr': 'dft-d3'},
            'electrons': {'conv_thr': 1e-6, 'mixing_beta': 0.3, 'electron_maxstep': 200}, 'ions': {}}
     if not kind.startswith('film'):
-        inp['system'].update({'edir': 3, 'emaxpos': round((zt + VAC / 2) / c, 3), 'eopreg': 0.05, 'eamp': 0.0})
+        inp['system'].update({'edir': 3, 'emaxpos': float(round(float((zt + VAC / 2) / c), 3)), 'eopreg': 0.05, 'eamp': 0.0})
     from ase.io import write as awrite
     with open(f'{label}.in', 'w') as f:
         awrite(f, a, format='espresso-in', input_data=inp, pseudopotentials={s: UPF[s] for s in syms}, kpts=kpts(kind))
