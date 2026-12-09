@@ -26,7 +26,6 @@
    "VNCl existence",
    "V analog of Talapin CVD",
    "Berg-Nyberg Fig 4a claims (US4693805A is a different thing, see round1_external_agents.patent_US4693805A)",
-   "salt composition of V2NTx etch (SI)",
    "solid VCl2/VCl3/VCl4 dHf (not in NIST)"
   ],
   "dft_setup": {
@@ -132,8 +131,8 @@
   ],
   "round1_external_agents": {
    "ledger": "KB/VERIFIED.md (trust tiers A/B/C); replies in Inbox/replies/<agent>/",
-   "V2NTx_verified": "ACS Nano 19(38) 34438 (2025) DOI 10.1021/acsnano.5c14516: O2-assisted molten-salt etching of V2GaN, 550 C, 5 C/min, 30 min, Ar 400 mL/min; terminations O/OH; Ga removal ~84% (V2NTx); salt composition NOT confirmed in main text (see SI)",
-   "Ti2NCl2_verified": "Wang et al Science 379,1242 (2023): Ti foil+TiCl4+N2 above 600 C (accepted manuscript); STATE earlier said >640 (source unknown); Ti2CCl2 kinetic vs TiCx; growth-buckle-detach: gamma_eff=gamma-alpha*mdot, mdot_c=gamma/alpha",
+   "V2NTx_verified": "ACS Nano 19(38) 34438 (2025) DOI 10.1021/acsnano.5c14516: O2-assisted molten-salt etching of V2GaN; LiF:NaF:KF = 29:12:59 mol%; 550 C, 5 C/min, 30 min, Ar 400 mL/min; terminations O/OH; Ga removal ~84%; SI has no composition data",
+   "Ti2NCl2_verified": "Wang Science 379,1242 (2023): main text \"above 600 C\", SI: 640 C for Ti2NCl2 (resolves STATE \">640\"); Ti foil 1x1 cm ~20 mg in BN boat; Ar/TiCl4 120 sccm (1.7% => ~2 sccm TiCl4) + 0.5 sccm N2; 15-60 min; trace TiNx; pressure not found. Yue Nat Commun 2024 (10.1038/s41467-024-54815-9): Ti2NCl2 at 650 C with N2; NH3 instead of N2 fails; TiCl4/Ti>=2 needed; Ti2NCl2 degrades 10.43% in 75 d dry air vs 1.22% Ti2CCl2",
    "thermo_JANAF_kJ_mol": {
     "VN": -217.15,
     "TiN": -337.65,
@@ -161,7 +160,8 @@
    "KMC_conflict": "brief says barrier gap 0.27-0.62 eV: Qwen read it as E_ok=0.27,E_bad=0.62 (gap 0.35) and found R 170..2850 and coherence 3..50 mutually incompatible; clarify the meaning of the range before reuse",
    "untrusted_pending": [
     "Gemini R-05/R-06/R-09 (domain-only sources)"
-   ]
+   ],
+   "agent_protocol_v2": "SEND/tasks: one task per chat; every claim needs full URL + quote<=15 words; Gemini labelled 16/17 items fetched with only 3 full URLs in round 1"
   }
  }
 }

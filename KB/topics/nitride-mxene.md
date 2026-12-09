@@ -13,3 +13,8 @@
 | Кубический TiN вместо слоя — конкурент слоистой фазе при TiCl4+N2 (в плазме) | [rd2016](../cards/rd2016-proceedings.md) p471–474 | прямой аналог риска «rock-salt vs kinetic» |
 
 Связь с STATE.json: пункты `literature_verified` (V2NTx ACS Nano 2025, Talapin Science 2023) **не подкреплены файлами в refDoc** → запросы R-01, R-02 в [SEND](../../SEND/REQUESTS.md).
+
+## Обновление 2026-12-08 (новые PDF)
+- Bottom-up Cl-нитрид: [wang2023-si](../cards/wang2023-si.md) (640 °C, ~2 sccm TiCl4, 0.5 sccm N2) и независимо [yue2024-gasphase](../cards/yue2024-gasphase.md) (650 °C; **NH3 не подходит**).
+- Единственный V-нитридный MXene: [ngozichukwu2025-v2ntx](../cards/ngozichukwu2025-v2ntx.md) — top-down, O/OH-терминированный, Ga остаётся (~16%).
+- Нерешено: V-аналог CVD Cl-нитрида в refDoc отсутствует → [P3 в SEND/tasks](../../SEND/tasks/perplexity/P3_non-ti-analogs.md).
