@@ -1,15 +1,39 @@
 name: slabs
 on:
   workflow_dispatch:
+    inputs:
+      subs:
+        description: "comma list of substrates"
+        default: "Al,Cu,Ru"
+      kinds:
+        description: "comma list of job kinds"
+        default: "sub,film,comb_v1,comb_v2,sub2,nad_fcc,nad_hcp"
+      nk:
+        description: "k-point pools (0 = number of cores)"
+        default: "0"
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - id: m
+        env:
+          SUBS: ${{ inputs.subs }}
+          KINDS: ${{ inputs.kinds }}
+        run: |
+          python3 -c "
+          import json,os
+          subs=os.environ['SUBS'].split(','); kinds=os.environ['KINDS'].split(',')
+          print('matrix='+json.dumps({'include':[{'sub':s.strip(),'kind':k.strip()} for s in subs for k in kinds]}))
+          " >> "$GITHUB_OUTPUT"
   compute:
+    needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 340
     strategy:
       fail-fast: false
-      matrix:
-        sub: [Al, Cu, Ru]
-        kind: [sub, film, comb_v1, comb_v2, sub2, nad_fcc, nad_hcp]
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
     steps:
       - uses: actions/checkout@v4
       - uses: mamba-org/setup-micromamba@v2
@@ -31,10 +55,12 @@ jobs:
           OMPI_MCA_btl: self,vader,tcp
         run: |
           export PSP_DIR=$GITHUB_WORKSPACE/ENV/pseudo
-          NP=$(nproc); echo "cores: $NP"
-          export PW_CMD="mpirun -np $NP --map-by :OVERSUBSCRIBE pw.x -nk $NP"
+          NP=$(nproc); NK='${{ inputs.nk }}'
+          if [ -z "$NK" ] || [ "$NK" = "0" ]; then NK=$NP; fi
+          echo "cores: $NP pools: $NK"; free -g | head -2
+          export PW_CMD="mpirun -np $NP --map-by :OVERSUBSCRIBE pw.x -nk $NK"
           mkdir -p work && cd work
-          python ../ENV/src/slabs.py --sub ${{ matrix.sub }} --kind ${{ matrix.kind }} --out ../results
+          python ../ENV/src/slabs.py --sub ${{ matrix.sub }} --kind ${{ matrix.kind }} --out ../results --max_seconds 17000
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -55,9 +81,9 @@ jobs:
           path: results
       - name: collect and commit
         run: |
-          rm -rf OUTPUT/slabs/raw
-          python3 ENV/src/collect.py results OUTPUT/slabs
-          mkdir -p OUTPUT/slabs/raw && cp -r results/* OUTPUT/slabs/raw/ || true
+          mkdir -p OUTPUT/slabs/raw
+          cp -r results/* OUTPUT/slabs/raw/ || true
+          python3 ENV/src/collect.py OUTPUT/slabs/raw OUTPUT/slabs
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add OUTPUT
