@@ -157,7 +157,7 @@
    "V2AlN": "disputed: not in standard 211 lists; Venkateshalu LiF-HCl etch left MAX-like XRD; V2GaN is the only working V-nitride MAX precursor",
    "patent_US4693805A": "Quazi/BOE pulsed RF sputtering of dielectric targets; NOT the Berg-Nyberg oscillation regime -> attribution in not_verified is doubtful",
    "ring_counter_model_qwen": "Goodwin chain: Hopf needs loop gain G>sec(pi/N)^N at tau=0; p>1 necessary for any tau; N=5 p_c 2.89 (tau=0) -> 1.68 (tau=2/b); numerics reproduce threshold in 7/7 runs",
-   "KMC_conflict": "brief says barrier gap 0.27-0.62 eV: Qwen read it as E_ok=0.27,E_bad=0.62 (gap 0.35) and found R 170..2850 and coherence 3..50 mutually incompatible; clarify the meaning of the range before reuse",
+   "KMC_conflict": "RESOLVED 2026-12-09: range 0.27-0.62 eV = required barrier difference dE=kT*ln(R), R=1/eps-1, eps=1-0.9^(1/(6m)), m=3..50 cycles, 600..900 K; coherent cycles = m90 not mean run; g wrong channels -> +kT*ln g; details KB/VERIFIED.md. machine_model.coherence wording left to the sibling chat.",
    "untrusted_pending": [
     "Gemini R-05/R-06/R-09 (domain-only sources)"
    ],
