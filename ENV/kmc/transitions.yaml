@@ -1,0 +1,21 @@
+# Declarative transition table for the layer-growth ring counter (NOT an if-ladder).
+# Every row is one competing channel: from-state --species--> to-state with an Arrhenius rate  flux * prefactor * exp(-barrier/kT).
+# States carry the MEMORY (sub-surface identity): Vb = V layer on spacer, Vt = V layer on N. X = trap (rock-salt growth).
+# Barriers below are PLACEHOLDERS (gap = barrier(wrong) - barrier(correct)); replace by DFT/NEB values.
+meta: {T_K: 700.0, note: "placeholder barriers until NEB"}
+ring: [Vb, N, Vt, T1, T2, E]
+gap_eV: 0.40
+channels:
+  - {from: Vb, to: N,  species: N,  barrier_eV: 0.50, flux: 1.0, prefactor: 1.0, delay_s: 0.0}
+  - {from: Vb, to: X,  species: V,  barrier_eV: gap,  flux: 1.0, prefactor: 1.0, delay_s: 0.0}   # barrier = correct + gap
+  - {from: N,  to: Vt, species: V,  barrier_eV: 0.50, flux: 1.0, prefactor: 1.0, delay_s: 0.0}
+  - {from: N,  to: X,  species: N,  barrier_eV: gap,  flux: 1.0, prefactor: 1.0, delay_s: 0.0}
+  - {from: Vt, to: T1, species: T,  barrier_eV: 0.50, flux: 1.0, prefactor: 1.0, delay_s: 0.0}
+  - {from: Vt, to: X,  species: N,  barrier_eV: gap,  flux: 1.0, prefactor: 1.0, delay_s: 0.0}
+  - {from: Vt, to: X,  species: V,  barrier_eV: gap,  flux: 1.0, prefactor: 1.0, delay_s: 0.0}
+  - {from: T1, to: T2, species: T,  barrier_eV: 0.50, flux: 1.0, prefactor: 1.0, delay_s: 0.0}
+  - {from: T1, to: X,  species: N,  barrier_eV: gap,  flux: 1.0, prefactor: 1.0, delay_s: 0.0}
+  - {from: T2, to: E,  species: T,  barrier_eV: 0.50, flux: 1.0, prefactor: 1.0, delay_s: 0.0}
+  - {from: T2, to: X,  species: V,  barrier_eV: gap,  flux: 1.0, prefactor: 1.0, delay_s: 0.0}
+  - {from: E,  to: Vb, species: V,  barrier_eV: 0.50, flux: 1.0, prefactor: 1.0, delay_s: 0.0}
+  - {from: E,  to: X,  species: N,  barrier_eV: gap,  flux: 1.0, prefactor: 1.0, delay_s: 0.0}

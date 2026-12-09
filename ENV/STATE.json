@@ -1,10 +1,10 @@
 {
  "MACHINE_TRUTH": {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "goal": "Clean bottom-up V-N based MXene film on substrate; constant-composition feeds; surface state machine writes layer sequence",
   "machine_model": {
    "type": "ring counter 5-6 clocks (V,N,V,spacer phases,optional etch); memory = sub-surface electronic state; central object = sticking/transition matrix from DFT energies AND barriers",
-   "coherence": "eps per step; coherent cycles ~1/(6 eps); selectivity R 170..2850 (3..50 cycles) = barrier gap 0.27-0.62 eV at 600-900 K",
+   "coherence": "gap = Ea(wrong) - Ea(correct) per step (free-energy barrier difference of the competing channel, equal prefactors). eps = sum(wrong rates)/sum(all rates) per state ~ n_wrong*exp(-gap/kT). Need (1-eps)^(6m) >= 0.9 for m cycles (6 clocks/cycle): m=3..50 -> R=1/eps-1 = 170..2850 -> gap = kT ln R = 0.27 (600K,m=3) .. 0.62 eV (900K,m=50). Independent-step model; validated by delay-kMC (ENV/kmc).",
    "caveats": [
     "V on V adsorption is strong: self-limitation is kinetic",
     "gas flow Q = pumped + gettered; metal mode ~99.7% gettered in model hits",
@@ -100,8 +100,42 @@
    "decision": "composite substrate: neutral base (Cu or inert barrier) + functional layer (V source / Ru,Fe,Mo catalyst / Al protected); Tier 2 = slabs Al(111), Cu(111), Ru(0001)"
   },
   "tier2_slabs": {
-   "status": "workflow .github/workflows/slabs.yml dispatched; results -> OUTPUT/slabs/",
-   "design": "4-layer slabs (bottom 2 fixed), film V-N-V strained to substrate, 2 stackings, N adsorption fcc/hcp on 2x2, dipole correction",
+   "status": "run 48062347496 done: 20 of 21 jobs converged; Ru comb_v2 failed (runner lost, likely memory); rerun with nk=2 pending (needs new token)",
+   "design": "4-layer slabs (bottom 2 fixed), 1x1 film V-N-V strained to substrate, comb_v1 (V1 fcc hollow, N hcp) / comb_v2, 2x2 N adsorption, dipole correction, PBE+D3 45/360",
+   "W_adh_J_per_m2": {
+    "Al": {
+     "v1": 4.84,
+     "v2": 4.71
+    },
+    "Cu": {
+     "v1": 5.18,
+     "v2": 5.14
+    },
+    "Ru": {
+     "v1": 7.44,
+     "v2": "pending"
+    }
+   },
+   "W_adh_eV_per_cell_v1": {
+    "Al": 2.11,
+    "Cu": 1.78,
+    "Ru": 2.92
+   },
+   "E_ads_N_vs_half_N2_eV": {
+    "Al": {
+     "fcc": -1.295,
+     "hcp": -1.055
+    },
+    "Cu": {
+     "fcc": 1.165,
+     "hcp": 1.281
+    },
+    "Ru": {
+     "fcc": -0.359,
+     "hcp": -0.977
+    }
+   },
+   "reading": "film is bare V-terminated on both sides, so W_adh ~ 2*surface energy scale; Cu: N-inert + strong adhesion (neutral base); Ru: strongest adhesion and N chemisorbs (-0.98 eV, catalytic candidate; alloys with V per Tier1); Al: N uptake -1.3 eV (AlN risk). Cl-terminated and barrier (NEB) calculations not done.",
    "lattices_PBE+D3_A": {
     "Al_a_hex": 2.839,
     "Cu_a_hex": 2.52,
@@ -120,14 +154,12 @@
    "Q/S>>1 as inflow exceeds pumping"
   ],
   "next_steps": [
-   "read Tier-2 slab results (adhesion, N adsorption)",
-   "Cl-terminated slabs on best substrate",
-   "adatom V/N energies on terminated surfaces + NEB barriers (selectivity gap 0.3-0.6 eV)",
-   "chemical potentials (T,p,plasma; Ar/N2 flow ratio sets N2 flux, RF power sets dissociation)",
-   "Br,I,S, A-elements (Al,Ga,Si) terminations",
-   "DFT+U for V, phonons of V2NCl2",
-   "verify dHf solid VCl2/VCl3",
-   "read Inbox/refDoc PDFs (MXene synthesis review, Lewis-acid etching, MAX review)"
+   "new GitHub token (fine-grained, this repo only) then push repo_patch and rerun Ru comb_v2 with nk=2",
+   "DDE version of multivibrator scan (pure delay) and correlated-error kMC with memory",
+   "full transition matrix: DFT adatom energies on terminated surfaces + NEB barriers (Cl-terminated slabs) -> fill transitions.yaml",
+   "noise-filtering test: flux fluctuations faster/slower than tau",
+   "Cl-terminated slabs on Cu and Ru",
+   "DFT+U for V; verify dHf solid VCl2/VCl3"
   ],
   "round1_external_agents": {
    "ledger": "KB/VERIFIED.md (trust tiers A/B/C); replies in Inbox/replies/<agent>/",
@@ -162,6 +194,20 @@
     "Gemini R-05/R-06/R-09 (domain-only sources)"
    ],
    "agent_protocol_v2": "SEND/tasks: one task per chat; every claim needs full URL + quote<=15 words; Gemini labelled 16/17 items fetched with only 3 full URLs in round 1"
+  },
+  "principle_delay_memory": "User principle: a system with non-zero propagation time tau does not react to the environment for t<tau; with feedback it is coupled to the outside only through the memory stored in the feedback; after an input the change starts after tau and follows the feedback state (history), not the environment. Formal: delay/retarded functional DEs, state = history on [t-tau,t] (infinite-dimensional); x'=-a x(t-tau): oscillatory for a*tau>1/e, Hopf at a*tau=pi/2. Consequence: earlier scans used first-order-lag slow element (no dead time) and independent-error eps; both need redoing with pure delay, correlated errors (memory) and noise filtering (fluctuations faster than tau are not seen). The growing film itself is the memory ('tape').",
+  "kmc": {
+   "path": "ENV/kmc",
+   "what": "declarative transitions.yaml (rows = competing channels with barrier, flux, prefactor, delay) + dkmc.py delay-kMC engine; states carry memory; placeholder barriers",
+   "validation_T700K": "P(>=10 cycles) matches (1-eps)^60 within 1%: gap 0.2->0.09, 0.3->0.61, 0.4->0.91, 0.5->0.98 eV"
+  },
+  "infra": {
+   "github_token": "returned 401 Bad credentials on 2026-12-09 (revoked/expired); no push/dispatch possible until a new token is given; patch bundle: kmc_demo + repo_patch in outputs",
+   "unpushed": [
+    ".github/workflows/slabs.yml (selectable subs/kinds/nk, merge results)",
+    "ENV/kmc/*",
+    "ENV/STATE.json update"
+   ]
   }
  }
 }
