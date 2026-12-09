@@ -39,6 +39,11 @@
   "pages": 24,
   "chars": 225579
  },
+ "wang2023-arxiv": {
+  "pdf": "Inbox/refDoc/Direct synthesis and chemical vapor deposition of 2D carbide and nitride MXenes2212.08922v2.pdf",
+  "pages": 16,
+  "chars": 33606
+ },
  "liu2023-acn": {
   "pdf": "Inbox/refDoc/Electrochemical characterization of Ti3C2T MXene prepared.pdf",
   "pages": 8,
@@ -114,6 +119,21 @@
   "pages": 14,
   "chars": 67233
  },
+ "ngozichukwu2025-v2ntx": {
+  "pdf": "Inbox/refDoc/Vanadium Nitride MXenenn5c14516.pdf",
+  "pages": 12,
+  "chars": 77774
+ },
+ "li2020-copy": {
+  "pdf": "Inbox/refDoc/li2020.pdf",
+  "pages": 8,
+  "chars": 64789
+ },
+ "ngozichukwu2025-si": {
+  "pdf": "Inbox/refDoc/nn5c14516_si_001.pdf",
+  "pages": 13,
+  "chars": 6431
+ },
  "bofill2023-field": {
   "pdf": "Inbox/refDoc/oscillation reaction/A-catastrophe-theory-based-model-for-optimal-control-of-chemical-reactions-by-means-of-oriented.pdf",
   "pages": 15,
@@ -183,5 +203,15 @@
   "pdf": "Inbox/refDoc/oscillation reaction/Нитррогеназаs41589-026-02179-0.pdf",
   "pages": 20,
   "chars": 85034
+ },
+ "yue2024-gasphase": {
+  "pdf": "Inbox/refDoc/s41467-024-54815-9.pdf",
+  "pages": 10,
+  "chars": 61667
+ },
+ "wang2023-si": {
+  "pdf": "Inbox/refDoc/science.add9204_sm.pdf",
+  "pages": 57,
+  "chars": 58484
  }
 }
