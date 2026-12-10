@@ -1,10 +1,10 @@
 # KB — база знаний для Claude (проект MXn)
 
-> Для Claude: читать **после** `ENV/README.md` и `ENV/STATE.json`. Источники — `Inbox/refDoc/` (43 PDF + 3 ссылки). Здесь — карточки, темы, пробелы. Полный текст PDF в репо **не** дублируется (авторские права): при необходимости `python3 KB/tools/kb.py build` строит локальный кэш по страницам.
+> Для Claude: читать **после** `ENV/README.md` и `ENV/STATE.json`. Источники — `Inbox/refDoc/` (49 PDF + 3 ссылки). Здесь — карточки, темы, пробелы. Полный текст PDF в репо **не** дублируется (авторские права): при необходимости `python3 KB/tools/kb.py build` строит локальный кэш по страницам.
 
 ## Быстрый старт (30 секунд)
 1. [GAPS.md](GAPS.md) — чего не хватает проекту (12 пунктов, с приоритетами) → оттуда запросы в [`SEND/`](../SEND/README.md).
-2. [INDEX.md](INDEX.md) — все 46 источников по релевантности (★5…★0).
+2. [INDEX.md](INDEX.md) — все 52 источника по релевантности (★5…★0).
 3. `topics/` — выжимка по теме со ссылками на страницы PDF.
 4. Проверить цитату: `python3 KB/tools/kb.py find "regex" -d <id>`; страницу целиком: `kb.py page <id> <N>`.
 
@@ -13,7 +13,7 @@
 |---|---|---|
 | Нитридные MXene (что есть / чего нет) | [nitride-mxene](topics/nitride-mxene.md) | wang2023-si, yue2024, ngozichukwu2025 |
 | Расплавы, Lewis-травление, Cl-терминация | [molten-salt](topics/molten-salt.md) | li2020, kruger2024 |
-| Осцилляции → «поверхностный автомат» | [oscillations-and-state-machine](topics/oscillations-and-state-machine.md) | sakai2002, prater1967 |
+| Осцилляции → «поверхностный автомат» | [oscillations-and-state-machine](topics/oscillations-and-state-machine.md) | murakami2026, torii2024, sakai2002 |
 | Плазма, TiCl4+N2, модель реактора | [plasma-cvd](topics/plasma-cvd.md) | rd2016 гл. «Nanopowders TiN», lopes-icp |
 | MAX-фазы | [max-phases](topics/max-phases.md) | magnuson2017, zhou2021 |
 | Синтез MXene (эталон) | [mxene-synthesis](topics/mxene-synthesis.md) | lim2022, downes2024 |

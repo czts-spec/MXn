@@ -4,6 +4,9 @@
 
 | ★ | Карточка | Год | Темы | В одну фразу |
 |---|---|---|---|---|
+| ★★★★★ | [murakami2026-si-delay](cards/murakami2026-si-delay.md) | 2026 | oscillations, delayed-feedback | Запаздывание между образованием оксида и травлением → автоколебания, Хопф |
+| ★★★★★ | [torii2024-zoning](cards/torii2024-zoning.md) | 2024 | oscillations, crystal-growth | Адсорбция примеси + pinning ступеней → осцилляторная зональность |
+| ★★★★★ | [allegre1981-oscillatory-zoning](cards/allegre1981-oscillatory-zoning.md) | 1981 | oscillations, crystal-growth | Скорость роста отвечает на концентрацию с запаздыванием → зональность |
 | ★★★★★ | [ngozichukwu2025-v2ntx](cards/ngozichukwu2025-v2ntx.md) | 2025 | nitride-mxene, molten-salt, v-based | Первый V2NTx из V2GaN: O2-MSE, LiF/NaF/KF 29:12:59, 550 °C |
 | ★★★★★ | [wang2023-arxiv](cards/wang2023-arxiv.md) | 2023 | nitride-mxene, cvd-bottom-up | CVD Ti2NCl2 из Ti + TiCl4 + N2, модель рост–изгиб–отрыв |
 | ★★★★★ | [wang2023-si](cards/wang2023-si.md) | 2023 | nitride-mxene, cvd-bottom-up | Режимы CVD Ti2NCl2: 640 °C, ~2 sccm TiCl4, 0.5 sccm N2 |
@@ -50,3 +53,6 @@
 | ☆☆☆☆☆ | [tao2023-chemotaxis](cards/tao2023-chemotaxis.md) | 2023 | non-relevant | Чистая математика (хемотаксис, глобальная ограниченность) |
 | ★★★☆☆ | [ngozichukwu2025-si](cards/ngozichukwu2025-si.md) | 2025 | nitride-mxene | SI к V2NTx (рисунки, Table S1) |
 | ★☆☆☆☆ | [li2020-copy](cards/li2020-copy.md) | 2020 | duplicate | Дубликат li2020-lewis |
+| ★★★☆☆ | [budroni2024-geo](cards/budroni2024-geo.md) | 2024 | oscillations | Осцилляторы на газовыделении: нуклеация и пересыщение |
+| ★★☆☆☆ | [torii2024-si](cards/torii2024-si.md) | 2024 | oscillations | SI к Torii & Miura |
+| ★☆☆☆☆ | [nakouzi2016-copy](cards/nakouzi2016-copy.md) | 2016 | duplicate | Дубликат nakouzi2016-precipitation |
