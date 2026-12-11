@@ -6,6 +6,7 @@ kinds: sub | film | film_nat | comb_v1 | comb_v2 | sub2 | nad_fcc | nad_hcp
  film_nat: same at its natural lattice a=3.10 A (strain energy = film - film_nat)
  comb_v1 : V-N-V on substrate, V1 in fcc hollow, N in hcp hollow, V2 above the top substrate atom
  comb_v2 : same with V1 in hcp hollow, N in fcc hollow
+ comb_v1_Cl / comb_v2_Cl : same plus one Cl on the top V layer (site above the V1 atom)
  sub2    : bare 2x2 slab (reference for N adsorption)
  nad_fcc/nad_hcp : one N atom (1/4 ML) in fcc / hcp hollow on 2x2 slab
 Env: PW_CMD (default 'pw.x'), PSP_DIR (pseudo dir), results written to --out.
@@ -73,10 +74,12 @@ def build(M, kind):
     ztop = base.positions[:, 2].max()
     if kind.startswith('comb'):
         a = base.copy()
-        v1, nn = (fcc, hcp) if kind == 'comb_v1' else (hcp, fcc)
+        v1, nn = (fcc, hcp) if kind.startswith('comb_v1') else (hcp, fcc)
         add_at(a, 'V', v1, ztop + H_V1)
         add_at(a, 'N', nn, ztop + H_V1 + H_VN)
         add_at(a, 'V', top, ztop + H_V1 + 2 * H_VN)
+        if kind.endswith('_Cl'):   # Cl terminates the top V layer above the opposite-layer metal atom (site B, lowest in bulk V2NCl2)
+            add_at(a, 'Cl', v1, ztop + H_V1 + 2 * H_VN + 1.55)
     elif kind in ('nad_fcc', 'nad_hcp'):
         a = base.copy(); s = fcc if kind == 'nad_fcc' else hcp
         # place N over the chosen hollow of the first 1x1 cell (fractional coords of the 2x2 cell are /2)
