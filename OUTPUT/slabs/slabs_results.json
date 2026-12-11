@@ -58,7 +58,7 @@
    "sub": true,
    "film": true,
    "comb_v1": true,
-   "comb_v2": false,
+   "comb_v2": true,
    "sub2": true,
    "nad_fcc": true,
    "nad_hcp": true
@@ -66,6 +66,10 @@
   "W_adh_comb_v1": {
    "eV_per_cell": 2.925,
    "J_per_m2": 7.44
+  },
+  "W_adh_comb_v2": {
+   "eV_per_cell": 3.03,
+   "J_per_m2": 7.71
   },
   "E_ads_N_fcc": {
    "vs_half_N2_eV": -0.359,
