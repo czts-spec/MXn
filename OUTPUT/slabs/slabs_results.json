@@ -58,7 +58,7 @@
    "sub": true,
    "film": true,
    "comb_v1": true,
-   "comb_v2": null,
+   "comb_v2": false,
    "sub2": true,
    "nad_fcc": true,
    "nad_hcp": true
