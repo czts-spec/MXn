@@ -57,6 +57,7 @@ jobs:
           export PSP_DIR=$GITHUB_WORKSPACE/ENV/pseudo
           NP=$(nproc); NK='${{ inputs.nk }}'
           if [ -z "$NK" ] || [ "$NK" = "0" ]; then NK=$NP; fi
+          if [ "$NK" -gt "$NP" ]; then NK=$NP; fi
           echo "cores: $NP pools: $NK"; free -g | head -2
           export PW_CMD="mpirun -np $NP --map-by :OVERSUBSCRIBE pw.x -nk $NK"
           mkdir -p work && cd work
