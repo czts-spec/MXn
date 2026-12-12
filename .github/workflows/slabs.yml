@@ -81,4 +81,5 @@ jobs:
           merge-multiple: true
           path: results
       - name: collect and commit
-        run: bash ENV/src/commit_results.sh results "slabs: results of run ${{ github.run_id }}"
+        run: |
+          bash ENV/src/commit_results.sh results "slabs run ${{ github.run_id }}"
