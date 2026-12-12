@@ -27,11 +27,11 @@
   "Cl": {
    "sites": {
     "top": {
-     "E_ads_eV": -2.76,
+     "E_ads_eV": -2.827,
      "converged": false
     },
     "bridge": {
-     "E_ads_eV": -3.371,
+     "E_ads_eV": -3.491,
      "converged": false
     },
     "hollowB": {
@@ -44,17 +44,17 @@
     }
    },
    "best": "hollowB",
-   "hop_barrier_proxy_eV": 0.384
+   "hop_barrier_proxy_eV": 0.264
   },
   "N": {
    "sites": {
     "top": {
-     "E_ads_eV": -0.182,
-     "converged": false
+     "E_ads_eV": -0.203,
+     "converged": true
     },
     "bridge": {
      "E_ads_eV": -1.665,
-     "converged": false
+     "converged": true
     },
     "hollowB": {
      "E_ads_eV": -2.22,
@@ -71,24 +71,24 @@
   "V": {
    "sites": {
     "top": {
-     "E_ads_eV": 1.9,
-     "converged": false
+     "E_ads_eV": 1.872,
+     "converged": true
     },
     "bridge": {
-     "E_ads_eV": 1.252,
-     "converged": false
+     "E_ads_eV": 1.219,
+     "converged": true
     },
     "hollowB": {
-     "E_ads_eV": 1.518,
-     "converged": false
+     "E_ads_eV": 1.48,
+     "converged": true
     },
     "hollowN": {
-     "E_ads_eV": 1.35,
-     "converged": false
+     "E_ads_eV": 1.226,
+     "converged": true
     }
    },
    "best": "bridge",
-   "hop_barrier_proxy_eV": -0.098
+   "hop_barrier_proxy_eV": -0.007
   }
  }
 }
