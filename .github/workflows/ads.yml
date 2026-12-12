@@ -5,6 +5,12 @@ on:
       nk:
         description: "k-point pools (0 = number of cores, clamped)"
         default: "0"
+      jobs:
+        description: "optional JSON list of {lat,ads,site}; empty = full set"
+        default: ""
+      restart:
+        description: "continue from committed .final.xyz geometries (true/false)"
+        default: "false"
 jobs:
   plan:
     runs-on: ubuntu-latest
@@ -12,12 +18,15 @@ jobs:
       matrix: ${{ steps.m.outputs.matrix }}
     steps:
       - id: m
+        env:
+          JOBS: ${{ inputs.jobs }}
         run: |
           python3 -c "
-          import json
+          import json,os
           inc=[{'lat':'nat','ads':'none','site':'none'}]
           inc+=[{'lat':'nat','ads':a,'site':s} for a in ('Cl','N','V') for s in ('top','bridge','hollowB','hollowN')]
           inc+=[{'lat':'Ru','ads':'none','site':'none'}]+[{'lat':'Ru','ads':'Cl','site':s} for s in ('top','bridge','hollowB','hollowN')]
+          if os.environ.get('JOBS','').strip(): inc=json.loads(os.environ['JOBS'])
           print('matrix='+json.dumps({'include':inc}))
           " >> "$GITHUB_OUTPUT"
   compute:
@@ -54,7 +63,8 @@ jobs:
           echo "cores: $NP pools: $NK"; free -g | head -2
           export PW_CMD="mpirun -np $NP --map-by :OVERSUBSCRIBE pw.x -nk $NK"
           mkdir -p work && cd work
-          python ../ENV/src/ads2x2.py --lat ${{ matrix.lat }} --ads ${{ matrix.ads }} --site ${{ matrix.site }} --out ../results --max_seconds 17000
+          RS=""; if [ "${{ inputs.restart }}" = "true" ]; then RS="--restart_dir $GITHUB_WORKSPACE/OUTPUT/ads2x2/raw"; fi
+          python ../ENV/src/ads2x2.py --lat ${{ matrix.lat }} --ads ${{ matrix.ads }} --site ${{ matrix.site }} --out ../results --max_seconds 17000 $RS
       - uses: actions/upload-artifact@v4
         if: always()
         with:

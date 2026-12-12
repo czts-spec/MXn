@@ -230,6 +230,50 @@
    "method": "loop transfer H(s)=e1^T(sI-J0)^-1 u, D_crit=min (arg H mod 2pi)/w at |H|=1; validated on x'=-a x(t-tau): 0.78525 vs pi/(2a)=0.78540",
    "caveat": "linear-stability criterion, not integrated as DDE",
    "path": "ENV/src/delay/dde_scan.py, OUTPUT/delay/dde_scan_results.md"
+  },
+  "ads2x2": {
+   "model": "free-standing V-N-V ML 2x2, 1/4 ML adsorbate, xy fixed at site (top,bridge,hollowB above V_b,hollowN above N), PBE+D3 45/360",
+   "run": "48977235260 (18 jobs, 4.7 h limit hit by 8 jobs)",
+   "E_ads_eV_nat_a3.10": {
+    "Cl": {
+     "top": -2.76,
+     "bridge": -3.37,
+     "hollowB": -3.755,
+     "hollowN": -3.354
+    },
+    "N": {
+     "top": -0.18,
+     "bridge": -1.67,
+     "hollowB": -2.22,
+     "hollowN": -1.98
+    },
+    "V_vs_bulk": {
+     "top": 1.9,
+     "bridge": 1.25,
+     "hollowB": 1.52,
+     "hollowN": 1.35
+    }
+   },
+   "E_ads_eV_Ru_a2.697": {
+    "Cl": {
+     "top": -2.48,
+     "bridge": -3.38,
+     "hollowB": -3.53,
+     "hollowN": -3.63
+    }
+   },
+   "unconverged_nat": [
+    "Cl bridge",
+    "Cl top",
+    "N bridge",
+    "N top",
+    "V bridge",
+    "V hollowB",
+    "V hollowN",
+    "V top"
+   ],
+   "reading": "Cl at 1/4 ML (-3.76) binds ~0.8 eV stronger than at 1 ML (-2.94 per Cl): lateral repulsion; site preference flips from hollowB to hollowN under compression (Ru lattice); hop barrier proxies 0.26-0.38 eV (not NEB); V adatom values unreliable (unconverged, non-magnetic)",
+   "rerun": "ads.yml inputs jobs+restart (continue from committed final.xyz, forc_conv_thr 6e-3)"
   }
  }
 }

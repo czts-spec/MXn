@@ -28,15 +28,20 @@ def build(lat, ads, site):
 def write_pw(at, label, zt, ads, max_seconds):
     c = at.cell[2, 2]; zmax = at.positions[:, 2].max(); syms = sorted(set(at.get_chemical_symbols()))
     inp = {'control': {'calculation': 'relax', 'prefix': label, 'outdir': f'./tmp_{label}', 'pseudo_dir': os.path.abspath(PSP), 'max_seconds': max_seconds, 'nstep': 60,
-                       'tprnfor': True, 'forc_conv_thr': 4e-3, 'etot_conv_thr': 5e-5, 'tefield': ads != 'none', 'dipfield': ads != 'none'},
+                       'tprnfor': True, 'forc_conv_thr': 6e-3, 'etot_conv_thr': 1e-4, 'tefield': ads != 'none', 'dipfield': ads != 'none'},
            'system': {'ecutwfc': 45, 'ecutrho': 360, 'occupations': 'smearing', 'smearing': 'mv', 'degauss': 0.02, 'vdw_corr': 'dft-d3'},
            'electrons': {'conv_thr': 1e-6, 'mixing_beta': 0.3, 'electron_maxstep': 200}, 'ions': {}}
     if ads != 'none': inp['system'].update({'edir': 3, 'emaxpos': float(round(float((zmax + VAC / 2) / c), 3)), 'eopreg': 0.05, 'eamp': 0.0})
     with open(f'{label}.in', 'w') as f: write(f, at, format='espresso-in', input_data=inp, pseudopotentials={s: UPF[s] for s in syms}, kpts=(5, 5, 1))
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--lat', required=True); ap.add_argument('--ads', required=True); ap.add_argument('--site', default='none')
-    ap.add_argument('--out', default='results'); ap.add_argument('--max_seconds', type=int, default=17000); ap.add_argument('--dry', action='store_true'); A = ap.parse_args()
+    ap.add_argument('--out', default='results'); ap.add_argument('--max_seconds', type=int, default=17000); ap.add_argument('--dry', action='store_true'); ap.add_argument('--restart_dir', default=''); A = ap.parse_args()
     os.makedirs(A.out, exist_ok=True); label = f'ads_{A.lat}_{A.ads}_{A.site}'; at, zt = build(A.lat, A.ads, A.site)
+    if A.restart_dir:   # continue from the last geometry of an earlier (unconverged) run; adsorbate xy stays constrained
+        rf = os.path.join(A.restart_dir, label + '.final.xyz')
+        if os.path.exists(rf):
+            prev = read(rf)
+            if len(prev) == len(at): at.set_positions(prev.get_positions()); print('restart from', rf)
     dmin = min(at.get_distances(i, [j for j in range(len(at)) if j != i], mic=True).min() for i in range(len(at)))
     print(label, len(at), 'atoms, min dist %.2f A' % dmin, flush=True)
     if A.dry: return
