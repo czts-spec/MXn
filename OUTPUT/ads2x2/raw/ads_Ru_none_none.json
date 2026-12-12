@@ -1,0 +1,13 @@
+{
+ "lat": "Ru",
+ "ads": "none",
+ "site": "none",
+ "E_Ry": -1825.19426616,
+ "n_scf": 6,
+ "done": true,
+ "converged": true,
+ "time_s": 1411,
+ "natoms": 12,
+ "ncores": 4,
+ "pw_cmd": "mpirun -np 1 --map-by :OVERSUBSCRIBE pw.x -nk 1"
+}

@@ -1,0 +1,13 @@
+{
+ "lat": "nat",
+ "ads": "V",
+ "site": "hollowN",
+ "E_Ry": -2039.13033042,
+ "n_scf": 8,
+ "done": true,
+ "converged": false,
+ "time_s": 17003,
+ "natoms": 13,
+ "ncores": 4,
+ "pw_cmd": "mpirun -np 1 --map-by :OVERSUBSCRIBE pw.x -nk 1"
+}

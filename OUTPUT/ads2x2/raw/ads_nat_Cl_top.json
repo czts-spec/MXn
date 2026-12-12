@@ -1,0 +1,13 @@
+{
+ "lat": "nat",
+ "ads": "Cl",
+ "site": "top",
+ "E_Ry": -1904.70405768,
+ "n_scf": 18,
+ "done": true,
+ "converged": false,
+ "time_s": 17004,
+ "natoms": 13,
+ "ncores": 4,
+ "pw_cmd": "mpirun -np 1 --map-by :OVERSUBSCRIBE pw.x -nk 1"
+}

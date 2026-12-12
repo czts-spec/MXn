@@ -1,0 +1,94 @@
+{
+ "Ru": {
+  "Cl": {
+   "sites": {
+    "top": {
+     "E_ads_eV": -2.48,
+     "converged": true
+    },
+    "bridge": {
+     "E_ads_eV": -3.377,
+     "converged": true
+    },
+    "hollowB": {
+     "E_ads_eV": -3.527,
+     "converged": true
+    },
+    "hollowN": {
+     "E_ads_eV": -3.633,
+     "converged": true
+    }
+   },
+   "best": "hollowN",
+   "hop_barrier_proxy_eV": 0.256
+  }
+ },
+ "nat": {
+  "Cl": {
+   "sites": {
+    "top": {
+     "E_ads_eV": -2.76,
+     "converged": false
+    },
+    "bridge": {
+     "E_ads_eV": -3.371,
+     "converged": false
+    },
+    "hollowB": {
+     "E_ads_eV": -3.755,
+     "converged": true
+    },
+    "hollowN": {
+     "E_ads_eV": -3.354,
+     "converged": true
+    }
+   },
+   "best": "hollowB",
+   "hop_barrier_proxy_eV": 0.384
+  },
+  "N": {
+   "sites": {
+    "top": {
+     "E_ads_eV": -0.182,
+     "converged": false
+    },
+    "bridge": {
+     "E_ads_eV": -1.665,
+     "converged": false
+    },
+    "hollowB": {
+     "E_ads_eV": -2.22,
+     "converged": true
+    },
+    "hollowN": {
+     "E_ads_eV": -1.981,
+     "converged": true
+    }
+   },
+   "best": "hollowB",
+   "hop_barrier_proxy_eV": 0.555
+  },
+  "V": {
+   "sites": {
+    "top": {
+     "E_ads_eV": 1.9,
+     "converged": false
+    },
+    "bridge": {
+     "E_ads_eV": 1.252,
+     "converged": false
+    },
+    "hollowB": {
+     "E_ads_eV": 1.518,
+     "converged": false
+    },
+    "hollowN": {
+     "E_ads_eV": 1.35,
+     "converged": false
+    }
+   },
+   "best": "bridge",
+   "hop_barrier_proxy_eV": -0.098
+  }
+ }
+}

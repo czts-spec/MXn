@@ -1,0 +1,68 @@
+&CONTROL
+   calculation      = 'relax'
+   nstep            = 60
+   tprnfor          = .true.
+   outdir           = './tmp_ads_nat_V_hollowB'
+   prefix           = 'ads_nat_V_hollowB'
+   max_seconds      = 17000
+   etot_conv_thr    = 5e-05
+   forc_conv_thr    = 0.004
+   pseudo_dir       = '/home/runner/work/MXn/MXn/ENV/pseudo'
+   tefield          = .true.
+   dipfield         = .true.
+/
+&SYSTEM
+   ecutwfc          = 45
+   ecutrho          = 360
+   occupations      = 'smearing'
+   degauss          = 0.02
+   smearing         = 'mv'
+   edir             = 3
+   emaxpos          = 0.648
+   eopreg           = 0.05
+   eamp             = 0.0
+   vdw_corr         = 'dft-d3'
+   ntyp             = 2
+   nat              = 13
+   ibrav            = 0
+/
+&ELECTRONS
+   electron_maxstep = 200
+   conv_thr         = 1e-06
+   mixing_beta      = 0.3
+/
+&IONS
+/
+&CELL
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+N 14.007 N.pbe-n-kjpaw_psl.1.0.0.UPF
+V 50.9415 V.pbe-spnl-kjpaw_psl.1.0.0.UPF
+
+K_POINTS automatic
+5 5 1  0 0 0
+
+CELL_PARAMETERS angstrom
+6.20000000000000 0.00000000000000 0.00000000000000
+-3.10000000000000 5.36935750346352 0.00000000000000
+0.00000000000000 0.00000000000000 22.70000000000000
+
+ATOMIC_POSITIONS angstrom
+N 0.0000000000 0.0000000000 3.9500000000  
+V 0.0000000000 1.7897858345 3.0000000000  
+V 1.5500000000 0.8948929172 4.9000000000  
+N -1.5500000000 2.6846787517 3.9500000000  
+V -1.5500000000 4.4744645862 3.0000000000  
+V 0.0000000000 3.5795716690 4.9000000000  
+N 3.1000000000 0.0000000000 3.9500000000  
+V 3.1000000000 1.7897858345 3.0000000000  
+V 4.6500000000 0.8948929172 4.9000000000  
+N 1.5500000000 2.6846787517 3.9500000000  
+V 1.5500000000 4.4744645862 3.0000000000  
+V 3.1000000000 3.5795716690 4.9000000000  
+V 0.0000000000 1.7897858345 6.7000000000   0 0 1
+
