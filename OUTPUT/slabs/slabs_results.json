@@ -5,6 +5,8 @@
    "film": true,
    "comb_v1": true,
    "comb_v2": true,
+   "comb_v1_Cl": true,
+   "comb_v2_Cl": null,
    "sub2": true,
    "nad_fcc": true,
    "nad_hcp": true
@@ -16,6 +18,9 @@
   "W_adh_comb_v2": {
    "eV_per_cell": 2.053,
    "J_per_m2": 4.71
+  },
+  "E_ads_Cl_comb_v1": {
+   "vs_half_Cl2_eV": -2.012
   },
   "E_ads_N_fcc": {
    "vs_half_N2_eV": -1.295,
@@ -32,6 +37,8 @@
    "film": true,
    "comb_v1": true,
    "comb_v2": true,
+   "comb_v1_Cl": true,
+   "comb_v2_Cl": null,
    "sub2": true,
    "nad_fcc": true,
    "nad_hcp": true
@@ -43,6 +50,9 @@
   "W_adh_comb_v2": {
    "eV_per_cell": 1.766,
    "J_per_m2": 5.14
+  },
+  "E_ads_Cl_comb_v1": {
+   "vs_half_Cl2_eV": -0.347
   },
   "E_ads_N_fcc": {
    "vs_half_N2_eV": 1.165,
@@ -59,6 +69,8 @@
    "film": true,
    "comb_v1": true,
    "comb_v2": true,
+   "comb_v1_Cl": true,
+   "comb_v2_Cl": null,
    "sub2": true,
    "nad_fcc": true,
    "nad_hcp": true
@@ -70,6 +82,9 @@
   "W_adh_comb_v2": {
    "eV_per_cell": 3.03,
    "J_per_m2": 7.71
+  },
+  "E_ads_Cl_comb_v1": {
+   "vs_half_Cl2_eV": -1.449
   },
   "E_ads_N_fcc": {
    "vs_half_N2_eV": -0.359,

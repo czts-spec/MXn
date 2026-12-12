@@ -1,0 +1,11 @@
+{
+ "sub": "Cu",
+ "kind": "comb_v1_Cl",
+ "E_Ry": -1388.13230268,
+ "n_scf": 20,
+ "done": true,
+ "converged": true,
+ "time_s": 13709,
+ "natoms": 8,
+ "area_A2": 5.500168908654352
+}
