@@ -81,13 +81,4 @@ jobs:
           merge-multiple: true
           path: results
       - name: collect and commit
-        run: |
-          mkdir -p OUTPUT/slabs/raw
-          cp -r results/* OUTPUT/slabs/raw/ || true
-          python3 ENV/src/collect.py OUTPUT/slabs/raw OUTPUT/slabs
-          git config user.name "github-actions"
-          git config user.email "actions@github.com"
-          git add OUTPUT
-          git commit -m "slabs: results of run ${{ github.run_id }}" || echo "nothing to commit"
-          git pull --rebase || true
-          git push
+        run: bash ENV/src/commit_results.sh results "slabs: results of run ${{ github.run_id }}"
