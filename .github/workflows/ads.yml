@@ -1,0 +1,78 @@
+name: ads2x2
+on:
+  workflow_dispatch:
+    inputs:
+      nk:
+        description: "k-point pools (0 = number of cores, clamped)"
+        default: "0"
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - id: m
+        run: |
+          python3 -c "
+          import json
+          inc=[{'lat':'nat','ads':'none','site':'none'}]
+          inc+=[{'lat':'nat','ads':a,'site':s} for a in ('Cl','N','V') for s in ('top','bridge','hollowB','hollowN')]
+          inc+=[{'lat':'Ru','ads':'none','site':'none'}]+[{'lat':'Ru','ads':'Cl','site':s} for s in ('top','bridge','hollowB','hollowN')]
+          print('matrix='+json.dumps({'include':inc}))
+          " >> "$GITHUB_OUTPUT"
+  compute:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: mamba-org/setup-micromamba@v2
+        with:
+          environment-name: qe
+          create-args: >-
+            qe
+            ase
+            numpy
+          cache-environment: true
+          init-shell: bash
+      - name: run QE adsorption job
+        shell: bash -el {0}
+        env:
+          OMPI_MCA_btl_vader_single_copy_mechanism: none
+          OMPI_MCA_rmaps_base_oversubscribe: "1"
+          OMP_NUM_THREADS: "1"
+          OMPI_MCA_pml: ob1
+          OMPI_MCA_btl: self,vader,tcp
+        run: |
+          export PSP_DIR=$GITHUB_WORKSPACE/ENV/pseudo
+          NP=$(nproc); NK='${{ inputs.nk }}'
+          if [ -z "$NK" ] || [ "$NK" = "0" ]; then NK=$NP; fi
+          if [ "$NK" -gt "$NP" ]; then NK=$NP; fi
+          echo "cores: $NP pools: $NK"; free -g | head -2
+          export PW_CMD="mpirun -np $NP --map-by :OVERSUBSCRIBE pw.x -nk $NK"
+          mkdir -p work && cd work
+          python ../ENV/src/ads2x2.py --lat ${{ matrix.lat }} --ads ${{ matrix.ads }} --site ${{ matrix.site }} --out ../results --max_seconds 17000
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ads-${{ matrix.lat }}-${{ matrix.ads }}-${{ matrix.site }}
+          path: results/
+  collect:
+    needs: compute
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: ads-*
+          merge-multiple: true
+          path: results
+      - name: collect and commit
+        run: |
+          bash ENV/src/commit_dir.sh results OUTPUT/ads2x2/raw "ads2x2 run ${{ github.run_id }}" "python3 ENV/src/collect_ads.py OUTPUT/ads2x2/raw OUTPUT/ads2x2"

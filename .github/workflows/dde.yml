@@ -1,0 +1,44 @@
+name: dde
+on:
+  workflow_dispatch:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4, 5, 6, 7, 8]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: install
+        run: |
+          pip install numpy scipy
+      - name: integrate candidates and controls
+        run: |
+          mkdir -p results
+          python ENV/src/delay/dde_validate.py --seed ${{ matrix.shard }} --cand 40 --ctrl 40 --out results --tmax 1200
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dde-${{ matrix.shard }}
+          path: results/
+  collect:
+    needs: validate
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: dde-*
+          merge-multiple: true
+          path: results
+      - name: collect and commit
+        run: |
+          bash ENV/src/commit_dir.sh results OUTPUT/delay/dde_validation_raw "dde validation run ${{ github.run_id }}" "python3 ENV/src/delay/merge_dde.py OUTPUT/delay/dde_validation_raw OUTPUT/delay"
