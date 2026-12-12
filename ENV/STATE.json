@@ -1,6 +1,6 @@
 {
  "MACHINE_TRUTH": {
-  "updated": "2026-12-09",
+  "updated": "2026-12-12",
   "goal": "Clean bottom-up V-N based MXene film on substrate; constant-composition feeds; surface state machine writes layer sequence",
   "machine_model": {
    "type": "ring counter 5-6 clocks (V,N,V,spacer phases,optional etch); memory = sub-surface electronic state; central object = sticking/transition matrix from DFT energies AND barriers",
@@ -100,7 +100,7 @@
    "decision": "composite substrate: neutral base (Cu or inert barrier) + functional layer (V source / Ru,Fe,Mo catalyst / Al protected); Tier 2 = slabs Al(111), Cu(111), Ru(0001)"
   },
   "tier2_slabs": {
-   "status": "run 48062347496 done: 20 of 21 jobs converged; Ru comb_v2 failed (runner lost, likely memory); rerun with nk=2 pending (needs new token)",
+   "status": "DONE for Al, Cu, Ru (runs 48062347496, 48701503886, 48702111176)",
    "design": "4-layer slabs (bottom 2 fixed), 1x1 film V-N-V strained to substrate, comb_v1 (V1 fcc hollow, N hcp) / comb_v2, 2x2 N adsorption, dipole correction, PBE+D3 45/360",
    "W_adh_J_per_m2": {
     "Al": {
@@ -113,7 +113,7 @@
     },
     "Ru": {
      "v1": 7.44,
-     "v2": "pending"
+     "v2": 7.71
     }
    },
    "W_adh_eV_per_cell_v1": {
@@ -135,12 +135,24 @@
      "hcp": -0.977
     }
    },
-   "reading": "film is bare V-terminated on both sides, so W_adh ~ 2*surface energy scale; Cu: N-inert + strong adhesion (neutral base); Ru: strongest adhesion and N chemisorbs (-0.98 eV, catalytic candidate; alloys with V per Tier1); Al: N uptake -1.3 eV (AlN risk). Cl-terminated and barrier (NEB) calculations not done.",
+   "reading": "film is bare V-terminated on both sides, so W_adh ~ 2*surface energy scale; Cu: N-inert + strong adhesion (neutral base); Ru: strongest adhesion and N chemisorbs (-0.98 eV, catalytic candidate; alloys with V per Tier1); Al: N uptake -1.3 eV (AlN risk). Cl-terminated and barrier (NEB) calculations not done. Ru comb_v2 (7.71) beats v1 (7.44): stacking preference differs by substrate. Cl binds strongly to the film on Al (-2.0), moderately on Ru (-1.45), weakly on Cu (-0.35, crowding/strain).",
    "lattices_PBE+D3_A": {
     "Al_a_hex": 2.839,
     "Cu_a_hex": 2.52,
     "Ru_a_hex": 2.697,
     "Ru_c": 4.268
+   },
+   "E_ads_Cl_on_film_v1_eV_vs_half_Cl2": {
+    "Al": -2.012,
+    "Cu": -0.347,
+    "Ru": -1.449,
+    "note": "1 ML Cl on top V of coherent 1x1 film; film compressed vs natural 3.0-3.17 A (Al +9%, Ru +15%, Cu +23% mismatch) so Cl layer is crowded; free-standing ML reference -2.94 eV per Cl"
+   },
+   "job_times_h": {
+    "Al_comb_Cl": 1.9,
+    "Cu_comb_Cl": 3.8,
+    "Ru_comb_Cl": 2.2,
+    "runner": "GitHub public runner, QE ran effectively on 1 process"
    }
   },
   "rejected": [
@@ -154,12 +166,10 @@
    "Q/S>>1 as inflow exceeds pumping"
   ],
   "next_steps": [
-   "new GitHub token (fine-grained, this repo only) then push repo_patch and rerun Ru comb_v2 with nk=2",
-   "DDE version of multivibrator scan (pure delay) and correlated-error kMC with memory",
-   "full transition matrix: DFT adatom energies on terminated surfaces + NEB barriers (Cl-terminated slabs) -> fill transitions.yaml",
-   "noise-filtering test: flux fluctuations faster/slower than tau",
-   "Cl-terminated slabs on Cu and Ru",
-   "DFT+U for V; verify dHf solid VCl2/VCl3"
+   "full transition matrix: add Cl adsorption/diffusion energies at lower coverage (2x2 cells), NEB barriers for V/N/Cl competition on terminated surfaces, fill ENV/kmc/transitions.yaml",
+   "DDE integration check of delay-scan candidates and correlated-error kMC with memory",
+   "coincidence cells instead of strained 1x1 (Cu +23%, Ru +15%) for realistic Cl and N energies",
+   "DFT+U for V; verify dHf solid VCl2/VCl3; Br, I, S, A-element terminations"
   ],
   "round1_external_agents": {
    "ledger": "KB/VERIFIED.md (trust tiers A/B/C); replies in Inbox/replies/<agent>/",
@@ -202,12 +212,24 @@
    "validation_T700K": "P(>=10 cycles) matches (1-eps)^60 within 1%: gap 0.2->0.09, 0.3->0.61, 0.4->0.91, 0.5->0.98 eV"
   },
   "infra": {
-   "github_token": "returned 401 Bad credentials on 2026-12-09 (revoked/expired); no push/dispatch possible until a new token is given; patch bundle: kmc_demo + repo_patch in outputs",
-   "unpushed": [
-    ".github/workflows/slabs.yml (selectable subs/kinds/nk, merge results)",
-    "ENV/kmc/*",
-    "ENV/STATE.json update"
+   "github_token": "token from the FIRST message / project Instructions (ghp_Ic0f...) works; token ghp_QL9s... pasted later is dead (401). Both were pasted in chat in clear text: rotate to a fine-grained repo-only token.",
+   "workflows": [
+    "slabs.yml (inputs subs,kinds,nk; nk clamped to cores)",
+    "collect.yml (input run_id: re-collect artifacts of an old run)",
+    "kb (other session)"
+   ],
+   "lessons": [
+    "YAML: a colon inside an unquoted run command breaks the workflow file",
+    "nk pools must be <= MPI processes",
+    "sandbox cannot download Actions artifacts or logs (blob domain blocked): commit results from a workflow",
+    "concurrent collect jobs: use ENV/src/commit_results.sh (fetch, reset to origin/main, regenerate, push, retry)"
    ]
+  },
+  "delay_scan": {
+   "result": "pure delay instead of first-order lag enlarges the no-stable-state (oscillator) region ~18x: 4.1e-3 vs 2.3e-4 (1.2e6 samples); bistability unchanged 1.3%",
+   "method": "loop transfer H(s)=e1^T(sI-J0)^-1 u, D_crit=min (arg H mod 2pi)/w at |H|=1; validated on x'=-a x(t-tau): 0.78525 vs pi/(2a)=0.78540",
+   "caveat": "linear-stability criterion, not integrated as DDE",
+   "path": "ENV/src/delay/dde_scan.py, OUTPUT/delay/dde_scan_results.md"
   }
  }
 }

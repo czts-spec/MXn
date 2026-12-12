@@ -35,3 +35,5 @@ Full machine-readable state: `STATE.json`. Human-facing results: `../OUTPUT/READ
 - I2 in a 12 A box exceeded 3.9 GB RAM (OOM) at 45/360 Ry: use 9 A box. Molecules: Gamma only, smearing needs tot_magnetization for triplets.
 - All energies use PBE+D3 and 45/360 Ry (slightly below suggested cutoffs for F, Br, Ru): compare only numbers computed with identical settings.
 - V-based screening has no Hubbard U yet; Fe/Ni treated ferromagnetic; B2 V-M mixing proxy is unreliable for Al, Zr, Ni (real intermetallics differ).
+- Actions artifacts and logs cannot be downloaded from the sandbox (blob domain blocked): results are committed by the workflow (`ENV/src/commit_results.sh`); re-collect an old run with `collect.yml` (input `run_id`).
+- Workflow YAML: never put a colon inside an unquoted `run:` command (use `run: |`); validate with `yaml.safe_load` before pushing. `nk` pools must not exceed MPI processes.

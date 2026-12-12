@@ -7,3 +7,5 @@
 
 Conventions: PBE+D3, QE 7.6, PAW pslibrary 1.0.0, cutoffs 45/360 Ry. Energies in eV unless stated. Screening-level numbers (proxies, no Hubbard U) are not final predictions.
 Claude's working environment (bootstrap, state, scripts): `../ENV/`. Reference PDFs: `../Inbox/refDoc/`.
+
+| `delay/` | pure delay vs first-order lag in the toy sputtering multivibrator (`dde_scan_results.md`) |
