@@ -236,22 +236,26 @@
    "run": "48977235260 (18 jobs, 4.7 h limit hit by 8 jobs)",
    "E_ads_eV_nat_a3.10": {
     "Cl": {
-     "top": -2.76,
-     "bridge": -3.37,
+     "top": -2.83,
+     "bridge": -3.49,
      "hollowB": -3.755,
-     "hollowN": -3.354
+     "hollowN": -3.354,
+     "unconverged": [
+      "top",
+      "bridge"
+     ]
     },
     "N": {
-     "top": -0.18,
-     "bridge": -1.67,
+     "top": -0.2,
+     "bridge": -1.665,
      "hollowB": -2.22,
      "hollowN": -1.98
     },
     "V_vs_bulk": {
-     "top": 1.9,
-     "bridge": 1.25,
-     "hollowB": 1.52,
-     "hollowN": 1.35
+     "top": 1.87,
+     "bridge": 1.22,
+     "hollowB": 1.48,
+     "hollowN": 1.23
     }
    },
    "E_ads_eV_Ru_a2.697": {
@@ -263,17 +267,25 @@
     }
    },
    "unconverged_nat": [
-    "Cl bridge",
     "Cl top",
-    "N bridge",
-    "N top",
-    "V bridge",
-    "V hollowB",
-    "V hollowN",
-    "V top"
+    "Cl bridge"
    ],
    "reading": "Cl at 1/4 ML (-3.76) binds ~0.8 eV stronger than at 1 ML (-2.94 per Cl): lateral repulsion; site preference flips from hollowB to hollowN under compression (Ru lattice); hop barrier proxies 0.26-0.38 eV (not NEB); V adatom values unreliable (unconverged, non-magnetic)",
-   "rerun": "ads.yml inputs jobs+restart (continue from committed final.xyz, forc_conv_thr 6e-3)"
+   "rerun": "ads.yml inputs jobs+restart (continue from committed final.xyz, forc_conv_thr 6e-3)",
+   "run_rerun": "49008315761 (restart, 8 jobs): all N and V converged; Cl top and bridge on nat still unconverged",
+   "hop_proxy_eV": {
+    "Cl_nat": 0.26,
+    "Cl_Ru": 0.26,
+    "N_nat": 0.56,
+    "V_nat": "~0 (flat, spin ignored)"
+   }
+  },
+  "plan": "OUTPUT/PLAN.md (2026-12-13): literature check done; gates: G1 V-N-Cl stability map with Ti control, G2 barrier gap for autonomous sequencing",
+  "literature_check_2026-12-12": {
+   "Cl_site": "fcc (above opposite-layer metal) experiment+DFT for Ti2CCl2; V2CT2 same; Cl stable to 750 C",
+   "VN_sputtering": "beta-V2N at low N2, VN at high N2",
+   "N2_dissociation": "V(110) ~0.4 eV, MXene nitrides <1 eV (W2N 0.28): not a bottleneck",
+   "Mo2C_CVD": "Cu/Mo liquid-Cu substrate >1085 C, thinnest ~>=6 layers"
   }
  }
 }
