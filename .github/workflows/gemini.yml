@@ -37,7 +37,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          python3 ENV/gemini/gemini_run.py --list-models || true
+          python3 ENV/gemini/gemini_run.py --list-models 2>&1 | tee ENV/gemini/preflight.txt || true
       - name: run tasks
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -56,7 +56,7 @@ jobs:
       - name: commit replies and usage log
         run: |
           git config user.name github-actions; git config user.email actions@github.com
-          git add Inbox/replies/gemini ENV/gemini/usage.jsonl
+          git add Inbox/replies/gemini ENV/gemini/usage.jsonl ENV/gemini/preflight.txt
           git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
           git commit -q -m "gemini: replies + usage log (run ${{ github.run_id }})"
           for i in 1 2 3 4 5; do
