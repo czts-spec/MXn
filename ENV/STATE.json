@@ -229,9 +229,10 @@
     "sandbox_reaches_google": false,
     "path": "Actions gemini.yml + ENV/gemini/gemini_run.py",
     "secret": "GEMINI_API_KEY set 2026-12-13",
-    "live_api_call_verified": false,
+    "live_api_call_verified": true,
     "limits_file": "ENV/gemini/limits.json (defaults are guesses; fill from aistudio.google.com/rate-limit)",
-    "privacy": "free tier trains on prompts; Inbox/LD blocked by script"
+    "privacy": "free tier trains on prompts; Inbox/LD blocked by script",
+    "note": "G3 run ok on gemini-4-hydrogen; no web without search grounding; attach PDFs for source tasks"
    }
   },
   "delay_scan": {
