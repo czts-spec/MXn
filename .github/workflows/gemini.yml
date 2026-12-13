@@ -60,13 +60,25 @@ jobs:
           [ "$IN_DRY" = "true" ] && ARGS+=(--dry-run)
           python3 ENV/gemini/gemini_run.py "${ARGS[@]}"
       - name: commit replies and usage log
+        if: always()
         run: |
+          # checkout is pinned to the dispatch SHA, so main may have moved (parallel run): re-apply only our own files on top of fresh main
+          mkdir -p /tmp/keep/replies
+          cp -r Inbox/replies/gemini/. /tmp/keep/replies/ 2>/dev/null || true
+          git show HEAD:ENV/gemini/usage.jsonl > /tmp/old.jsonl 2>/dev/null || : > /tmp/old.jsonl
+          grep -vxFf /tmp/old.jsonl ENV/gemini/usage.jsonl > /tmp/new.jsonl || true
+          cp ENV/gemini/preflight.txt /tmp/keep/preflight.txt 2>/dev/null || true
           git config user.name github-actions; git config user.email actions@github.com
-          git add Inbox/replies/gemini ENV/gemini/usage.jsonl ENV/gemini/preflight.txt
-          git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
-          git commit -q -m "gemini: replies + usage log (run ${{ github.run_id }})"
-          for i in 1 2 3 4 5; do
-            git pull -q --rebase origin main && git push -q origin HEAD:main && { echo pushed; exit 0; }
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            mkdir -p Inbox/replies/gemini
+            cp -r /tmp/keep/replies/. Inbox/replies/gemini/ 2>/dev/null || true
+            cat /tmp/new.jsonl >> ENV/gemini/usage.jsonl
+            [ -f /tmp/keep/preflight.txt ] && cp /tmp/keep/preflight.txt ENV/gemini/preflight.txt
+            git add Inbox/replies/gemini ENV/gemini/usage.jsonl ENV/gemini/preflight.txt
+            git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
+            git commit -q -m "gemini: replies + usage log (run ${{ github.run_id }})"
+            git push -q origin HEAD:main && { echo pushed; exit 0; }
             sleep $((3 + RANDOM % 8))
           done
           exit 1
