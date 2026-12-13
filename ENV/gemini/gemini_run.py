@@ -129,7 +129,12 @@ def main():
     cap = {m: budget(m) for m in models}
     print(f"tasks={len(tasks)} search={a.search} attach={len(attach)} PT-day={pacific_day()}")
     for m in models: print(f"  {m}: rpm={load_limits(m).get('rpm')} left_today={cap[m]}")
-    est_in = lambda prompt: len(prompt) // 3 + sum(os.path.getsize(x) // 8 for x in attach)   # rough token estimate
+    def pdf_tokens(path):
+        b = open(path, "rb").read()
+        if not path.lower().endswith(".pdf"): return len(b) // 3
+        pages = len(re.findall(rb"/Type\s*/Page(?![a-z])", b))
+        return pages * 1000 if pages else len(b) // 50            # ~1000 tokens/page (text+image), rough, errs high
+    est_in = lambda prompt: len(prompt) // 3 + sum(pdf_tokens(x) for x in attach)
     if a.dry_run:
         for t in tasks: print("DRY:", os.path.relpath(t, ROOT), "prompt_chars=", len(extract_prompt(t)), "est_tokens~", est_in(extract_prompt(t)))
         print("total capacity today:", sum(cap.values())); return 0
