@@ -1,0 +1,12 @@
+{
+ "n": 1,
+ "T": "Cl",
+ "E_Ry": -615.38759488,
+ "n_scf": 15,
+ "done": true,
+ "converged": true,
+ "time_s": 447,
+ "natoms": 5,
+ "ncores": 4,
+ "a_final": 3.153743315
+}

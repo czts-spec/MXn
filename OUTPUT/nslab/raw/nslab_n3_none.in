@@ -1,0 +1,59 @@
+&CONTROL
+   calculation      = 'vc-relax'
+   nstep            = 80
+   tstress          = .true.
+   tprnfor          = .true.
+   outdir           = './tmp_nslab_n3_none'
+   prefix           = 'nslab_n3_none'
+   max_seconds      = 17000
+   etot_conv_thr    = 5e-05
+   forc_conv_thr    = 0.003
+   pseudo_dir       = '/home/runner/work/MXn/MXn/ENV/pseudo'
+/
+&SYSTEM
+   ecutwfc          = 45
+   ecutrho          = 360
+   occupations      = 'smearing'
+   degauss          = 0.02
+   smearing         = 'mv'
+   vdw_corr         = 'dft-d3'
+   ntyp             = 2
+   nat              = 7
+   ibrav            = 0
+/
+&ELECTRONS
+   electron_maxstep = 200
+   conv_thr         = 1e-06
+   mixing_beta      = 0.3
+/
+&IONS
+/
+&CELL
+   press_conv_thr   = 0.5
+   cell_dofree      = '2Dxy'
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+V 50.9415 V.pbe-spnl-kjpaw_psl.1.0.0.UPF
+N 14.007 N.pbe-n-kjpaw_psl.1.0.0.UPF
+
+K_POINTS automatic
+10 10 1  0 0 0
+
+CELL_PARAMETERS angstrom
+3.00000000000000 0.00000000000000 0.00000000000000
+-1.50000000000000 2.59807621135332 0.00000000000000
+0.00000000000000 0.00000000000000 25.90000000000000
+
+ATOMIC_POSITIONS angstrom
+V 0.0000000000 0.0000000000 3.0000000000  
+N 0.0000000000 1.7320508076 4.1500000000  
+V 1.5000000000 0.8660254038 5.3000000000  
+N 0.0000000000 0.0000000000 6.4500000000  
+V 0.0000000000 1.7320508076 7.6000000000  
+N 1.5000000000 0.8660254038 8.7500000000  
+V 0.0000000000 0.0000000000 9.9000000000  
+

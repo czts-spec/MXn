@@ -1,0 +1,110 @@
+{
+ "n1_Cl": {
+  "a_A": 3.153743315,
+  "converged": true,
+  "Delta_Vrich_eV": -3.395,
+  "Delta_Nrich_eV": -1.264,
+  "increment_to_n+1_eV": 0.757
+ },
+ "n1_F": {
+  "a_A": 3.019223319,
+  "converged": true,
+  "Delta_Vrich_eV": -6.95,
+  "Delta_Nrich_eV": -4.818,
+  "increment_to_n+1_eV": 0.366
+ },
+ "n1_O": {
+  "a_A": 2.896324685,
+  "converged": true,
+  "Delta_Vrich_eV": -6.319,
+  "Delta_Nrich_eV": -4.187,
+  "increment_to_n+1_eV": 0.025
+ },
+ "n1_none": {
+  "a_A": 2.875528949,
+  "converged": true,
+  "Delta_Vrich_eV": 2.215,
+  "Delta_Nrich_eV": 4.346,
+  "increment_to_n+1_eV": -0.055
+ },
+ "n2_Cl": {
+  "a_A": 3.015286236,
+  "converged": true,
+  "Delta_Vrich_eV": -2.639,
+  "Delta_Nrich_eV": -0.507,
+  "increment_to_n+1_eV": -0.32
+ },
+ "n2_F": {
+  "a_A": 2.902588436,
+  "converged": true,
+  "Delta_Vrich_eV": -6.584,
+  "Delta_Nrich_eV": -4.452,
+  "increment_to_n+1_eV": -0.313
+ },
+ "n2_O": {
+  "a_A": 2.892226288,
+  "converged": true,
+  "Delta_Vrich_eV": -6.294,
+  "Delta_Nrich_eV": -4.162,
+  "increment_to_n+1_eV": 0.004
+ },
+ "n2_none": {
+  "a_A": 2.842724838,
+  "converged": true,
+  "Delta_Vrich_eV": 2.159,
+  "Delta_Nrich_eV": 4.291,
+  "increment_to_n+1_eV": -0.048
+ },
+ "n3_Cl": {
+  "a_A": 3.03286751,
+  "converged": true,
+  "Delta_Vrich_eV": -2.958,
+  "Delta_Nrich_eV": -0.826,
+  "increment_to_n+1_eV": 0.287
+ },
+ "n3_F": {
+  "a_A": 2.965355879,
+  "converged": true,
+  "Delta_Vrich_eV": -6.897,
+  "Delta_Nrich_eV": -4.765,
+  "increment_to_n+1_eV": 0.139
+ },
+ "n3_O": {
+  "a_A": 2.902919625,
+  "converged": true,
+  "Delta_Vrich_eV": -6.29,
+  "Delta_Nrich_eV": -4.158,
+  "increment_to_n+1_eV": -0.018
+ },
+ "n3_none": {
+  "a_A": 2.912271276,
+  "converged": true,
+  "Delta_Vrich_eV": 2.111,
+  "Delta_Nrich_eV": 4.243,
+  "increment_to_n+1_eV": 0.052
+ },
+ "n4_Cl": {
+  "a_A": 2.991646556,
+  "converged": true,
+  "Delta_Vrich_eV": -2.671,
+  "Delta_Nrich_eV": -0.539
+ },
+ "n4_F": {
+  "a_A": 2.927054054,
+  "converged": true,
+  "Delta_Vrich_eV": -6.758,
+  "Delta_Nrich_eV": -4.626
+ },
+ "n4_O": {
+  "a_A": 2.901625051,
+  "converged": true,
+  "Delta_Vrich_eV": -6.308,
+  "Delta_Nrich_eV": -4.176
+ },
+ "n4_none": {
+  "a_A": 2.881126515,
+  "converged": true,
+  "Delta_Vrich_eV": 2.163,
+  "Delta_Nrich_eV": 4.295
+ }
+}
