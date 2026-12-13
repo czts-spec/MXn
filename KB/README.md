@@ -17,6 +17,7 @@
 | Плазма, TiCl4+N2, модель реактора | [plasma-cvd](topics/plasma-cvd.md) | rd2016 гл. «Nanopowders TiN», lopes-icp |
 | MAX-фазы | [max-phases](topics/max-phases.md) | magnuson2017, zhou2021 |
 | Синтез MXene (эталон) | [mxene-synthesis](topics/mxene-synthesis.md) | lim2022, downes2024 |
+| Геометрия ограничения vs химия (формализм автора, `Inbox/LD`) | [geometry-over-chemistry](topics/geometry-over-chemistry.md) | Navrotsky 2003/2007, Hummer 2009 (внешняя сверка) |
 | Периферия (энергетика и т.п.) | [peripheral](topics/peripheral.md) | — |
 
 ## Карта: как база связана с проектом
@@ -40,4 +41,5 @@ flowchart LR
 - Новые PDF → положить в `Inbox/refDoc/`, создать карточку по образцу, `kb.py check` (его же гоняет CI `.github/workflows/kb.yml`).
 - Ответы внешних агентов (SEND) → `Inbox/replies/<agent>/`; Claude вносит проверенное в карточки и закрывает пункты GAPS.
 
+- `Inbox/LD/` — 6 неопубликованных PDF автора (карточки `ld-*`): принцип важнее деталей, числа не цитировать без сверки (см. VERIFIED, раунд 2).
 - **Проверенные факты и уровни доверия:** [VERIFIED.md](VERIFIED.md).

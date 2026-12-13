@@ -28,6 +28,9 @@
 | ★★★☆☆ | [liu2023-insitu](cards/liu2023-insitu.md) | 2023 | molten-salt, mxene-synthesis | MAX получают в расплаве и травят электрохимически in situ; морфология MXene настраивается |
 | ★★★☆☆ | [sun2024-brusselator](cards/sun2024-brusselator.md) | 2024 | oscillations, kinetics-theory | Связанные брюсселяторы без симметрии матрицы связи: Хопф-бифуркация и периодические решения при больших коэффициентах рассеяния |
 | ★★★☆☆ | [wu2024-bogdanov-takens](cards/wu2024-bogdanov-takens.md) | 2024 | oscillations, kinetics-theory, catalysis | Модель Грея–Скотта с механизмом Ленгмюра–Хиншельвуда: существование/устойчивость равновесий, Богданов–Такенс |
+| ★★★☆☆ | [ld-vo-formalism](cards/ld-vo-formalism.md) | n/d | geometry-over-chemistry | Авторский формализм V–O: геометрия ограничения → ландшафт → барьеры → σ, шум (Inbox/LD) |
+| ★★★☆☆ | [ld-de-vs-grad](cards/ld-de-vs-grad.md) | n/d | geometry-over-chemistry | Исправление терминологии: ландшафт E, барьер ΔE, сила −∇E (Inbox/LD) |
+| ★★★☆☆ | [ld-axby-genome](cards/ld-axby-genome.md) | n/d | geometry-over-chemistry | Бинарные AxBy: мотив + сочленение + операторы ограничения (Inbox/LD) |
 | ★★☆☆☆ | [link-drexel-2025-pubs](cards/link-drexel-2025-pubs.md) |  | links | Список для мониторинга новых работ группы Gogotsi (нитридные MXene, синтез) |
 | ★★☆☆☆ | [barsoum-amersci](cards/barsoum-amersci.md) | 2001 | max-phases | Популярное введение: «тройные керамики» — машинируемые, жаростойкие, лёгкие; история открытия Ti3SiC2 и родственных фаз |
 | ★★☆☆☆ | [xu2017-epd](cards/xu2017-epd.md) | 2017 | film-deposition, energy-applications | Электрофоретическое осаждение MXene-плёнок без связующего |
@@ -55,4 +58,9 @@
 | ★☆☆☆☆ | [li2020-copy](cards/li2020-copy.md) | 2020 | duplicate | Дубликат li2020-lewis |
 | ★★★☆☆ | [budroni2024-geo](cards/budroni2024-geo.md) | 2024 | oscillations | Осцилляторы на газовыделении: нуклеация и пересыщение |
 | ★★☆☆☆ | [torii2024-si](cards/torii2024-si.md) | 2024 | oscillations | SI к Torii & Miura |
+| ★★☆☆☆ | [ld-vox-course](cards/ld-vox-course.md) | n/d | geometry-over-chemistry | Черновик курса: Магнели, масштабные серии, алгебра переходов (Inbox/LD) |
 | ★☆☆☆☆ | [nakouzi2016-copy](cards/nakouzi2016-copy.md) | 2016 | duplicate | Дубликат nakouzi2016-precipitation |
+| ★☆☆☆☆ | [ld-axbycz](cards/ld-axbycz.md) | n/d | geometry-over-chemistry | Расширение формализма на тройные системы (Inbox/LD) |
+| ★☆☆☆☆ | [ld-vo2-v2o5-si](cards/ld-vo2-v2o5-si.md) | n/d | geometry-over-chemistry | Рецепты VO2/V2O5 на Si (Inbox/LD) |
+
+> Строки `ld-*` — неопубликованные работы автора из `Inbox/LD/` (не из refDoc; `kb.py check` их не требует). Сводка: [geometry-over-chemistry](topics/geometry-over-chemistry.md).
