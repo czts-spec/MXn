@@ -8,9 +8,9 @@ and in the spacer layer (catalyst poisoned by nitride = switch). Substrate is a 
 Full machine-readable state: `STATE.json`. Human-facing results: `../OUTPUT/README.md`. Reference PDFs: `../Inbox/refDoc/`.
 
 ## Start procedure (do this first in any new chat)
-1. Ask the user for the GitHub token in the chat (do NOT store it in memory, files or commits). Clone with a header, never put the token in a URL or in `.git/config`:
+1. The GitHub token is in the **project instructions** of the claude.ai project MXn (not in chat): read it from there, do not ask for it again; do NOT store it in memory, files or commits. Clone with a header, never put the token in a URL or in `.git/config`:
    `AUTH=$(printf 'USERNAME:%s' "$TOKEN" | base64 -w0); git -c http.extraheader="AUTHORIZATION: basic $AUTH" clone https://github.com/czts-spec/MXn.git`
-   The repo is PUBLIC: never commit secrets. If a token was pasted in a chat, advise the user to revoke it and use a fine-grained token (repo contents + actions, this repo only).
+   The repo is PUBLIC: never commit secrets. Prefer a fine-grained token (repo contents + actions, this repo only); never echo the token in replies or logs.
 2. `bash ENV/bootstrap.sh && source ENV/env.sh` (ASE + micromamba + QE 7.x; ~3-5 min). Pseudopotentials are already in `ENV/pseudo` (PAW pslibrary 1.0.0 generated with ld1.x).
 3. Read `ENV/STATE.json` (state, results, rejected hypotheses, next steps), then `OUTPUT/README.md`.
 3b. **Knowledge base:** `KB/README.md` → `KB/GAPS.md` (what the project lacks) → `KB/INDEX.md` (37 PDFs + 3 links, ranked). Verify quotes with `python3 KB/tools/kb.py build && kb.py find "regex" -d <id>`. Выжимка по авторскому формализму «геометрия ограничения» (`Inbox/LD`): `KB/topics/geometry-over-chemistry.md`. Missing sources/prompts for external agents (Qwen4, Gemini, Z, Perplexity): `SEND/`; their replies go to `Inbox/replies/`.
