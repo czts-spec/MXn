@@ -18,6 +18,10 @@ on:
         description: 'comma-separated repo-relative PDFs (<18 MB each)'
         required: false
         default: ''
+      chain:
+        description: 'spill over to next models when daily budget of the first is spent'
+        type: boolean
+        default: true
       dry_run:
         description: 'plan only, send nothing'
         type: boolean
@@ -45,12 +49,14 @@ jobs:
           IN_MODEL: ${{ inputs.model }}
           IN_SEARCH: ${{ inputs.search }}
           IN_ATTACH: ${{ inputs.attach }}
+          IN_CHAIN: ${{ inputs.chain }}
           IN_DRY: ${{ inputs.dry_run }}
         run: |
           ARGS=(--task "$IN_TASK")
           [ -n "$IN_MODEL" ] && ARGS+=(--model "$IN_MODEL")
           [ "$IN_SEARCH" = "true" ] && ARGS+=(--search)
           [ -n "$IN_ATTACH" ] && ARGS+=(--attach "$IN_ATTACH")
+          [ "$IN_CHAIN" = "true" ] && ARGS+=(--chain)
           [ "$IN_DRY" = "true" ] && ARGS+=(--dry-run)
           python3 ENV/gemini/gemini_run.py "${ARGS[@]}"
       - name: commit replies and usage log

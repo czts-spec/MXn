@@ -1,6 +1,20 @@
 {
-  "_comment": "Fill from https://aistudio.google.com/rate-limit (project projects/287735049052). Limits are per PROJECT, not per key; RPD resets at midnight Pacific. Google no longer publishes free RPM/RPD for text models, so these defaults are conservative guesses, NOT facts.",
+  "_comment": "Source: aistudio.google.com/rate-limit, free tier, 'Default Gemini Project', copied by the owner 2026-12-13. Per PROJECT; RPD resets at midnight Pacific. 0 = not available on free tier. Re-copy when Google changes them.",
   "default_model": "gemini-4-hydrogen",
-  "default": {"rpm": 5, "rpd": 50, "daily_safety": 0.9, "max_output_tokens": 32000},
-  "models": {}
+  "default": {"rpm": 5, "tpm": 250000, "rpd": 20, "daily_safety": 0.9, "max_output_tokens": 32000},
+  "chain": ["gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.6-flash", "gemini-3-flash-preview", "gemini-2.5-flash-lite", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite"],
+  "models": {
+    "gemini-4-hydrogen":      {"rpm": 5,  "tpm": 250000, "rpd": 20},
+    "gemini-3.8-flash":       {"rpm": 5,  "tpm": 250000, "rpd": 20},
+    "gemini-3.6-flash":       {"rpm": 5,  "tpm": 250000, "rpd": 20},
+    "gemini-3-flash-preview": {"rpm": 5,  "tpm": 250000, "rpd": 20},
+    "gemini-2.5-flash-lite":  {"rpm": 10, "tpm": 250000, "rpd": 20},
+    "gemini-3.5-flash-lite":  {"rpm": 15, "tpm": 250000, "rpd": 500},
+    "gemini-3.1-flash-lite":  {"rpm": 15, "tpm": 250000, "rpd": 500},
+    "gemma-4-31b-it":         {"rpm": 30, "tpm": 16000,  "rpd": 14400},
+    "gemma-4-26b-a4b-it":     {"rpm": 30, "tpm": 16000,  "rpd": 14400},
+    "gemini-4-neon":   {"rpm": 0, "rpd": 0}, "gemini-4-carbon": {"rpm": 0, "rpd": 0},
+    "gemini-4-argon":  {"rpm": 0, "rpd": 0}, "gemini-3.1-pro-preview": {"rpm": 0, "rpd": 0}
+  },
+  "search_grounding_free_gemini3plus": 0
 }

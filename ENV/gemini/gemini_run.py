@@ -91,6 +91,7 @@ def main():
     ap.add_argument("--out-dir", default=os.path.join(ROOT, "Inbox", "replies", "gemini"))
     ap.add_argument("--allow-private", action="store_true")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--chain", action="store_true", help="spill over to next model in limits.json chain when a model daily budget is spent")
     a = ap.parse_args()
     key = os.environ.get("GEMINI_API_KEY", "").strip()
 
@@ -120,24 +121,34 @@ def main():
     for p in attach:
         if os.path.getsize(p) > MAX_INLINE: print("attachment too big for inline:", p); return 4
 
-    done_today = calls_today(model); rpd = lim.get("rpd"); rpm = lim.get("rpm") or 5
-    print(f"model={model} search={a.search} tasks={len(tasks)} attach={len(attach)} rpm={rpm} rpd={rpd} used_today(PT {pacific_day()})={done_today}")
+    L = json.load(open(os.path.join(HERE, "limits.json"))) if os.path.exists(os.path.join(HERE, "limits.json")) else {}
+    models = ([model] + [m for m in L.get("chain", []) if m != model]) if a.chain else [model]
+    def budget(m):
+        l = load_limits(m); r = l.get("rpd", 0)
+        return max(0, int(r * l.get("daily_safety", 0.9)) - calls_today(m)) if r else 0
+    cap = {m: budget(m) for m in models}
+    print(f"tasks={len(tasks)} search={a.search} attach={len(attach)} PT-day={pacific_day()}")
+    for m in models: print(f"  {m}: rpm={load_limits(m).get('rpm')} left_today={cap[m]}")
+    est_in = lambda prompt: len(prompt) // 3 + sum(os.path.getsize(x) // 8 for x in attach)   # rough token estimate
     if a.dry_run:
-        for t in tasks: print("DRY:", os.path.relpath(t, ROOT), "prompt_chars=", len(extract_prompt(t)))
-        return 0
+        for t in tasks: print("DRY:", os.path.relpath(t, ROOT), "prompt_chars=", len(extract_prompt(t)), "est_tokens~", est_in(extract_prompt(t)))
+        print("total capacity today:", sum(cap.values())); return 0
     if not key: print("GEMINI_API_KEY: MISSING, nothing sent"); return 0
 
-    os.makedirs(a.out_dir, exist_ok=True); last = 0.0; rc = 0
+    os.makedirs(a.out_dir, exist_ok=True); last = {}; rc = 0
     for t in tasks:
-        if rpd and done_today >= rpd * lim.get("daily_safety", 0.9):
-            print("STOP: daily budget reached, remaining tasks not sent:", os.path.basename(t)); rc = 5; break
-        wait = 60.0 / rpm - (time.time() - last)
-        if wait > 0 and last: time.sleep(wait)
-        prompt = extract_prompt(t); last = time.time()
-        code, js = generate(key, model, prompt, attach, a.search, lim)
+        prompt = extract_prompt(t); need = est_in(prompt)
+        ok = [m for m in models if cap[m] > 0 and (not load_limits(m).get("tpm") or need <= load_limits(m)["tpm"])]
+        if not ok:
+            print("STOP: no model has budget/TPM for", os.path.basename(t), "(est tokens", need, ")"); rc = 5; break
+        m = ok[0]; lim = load_limits(m); rpm = lim.get("rpm") or 5
+        wait = 60.0 / rpm - (time.time() - last.get(m, 0))
+        if wait > 0 and m in last: time.sleep(wait)
+        last[m] = time.time()
+        code, js = generate(key, m, prompt, attach, a.search, lim)
         now = dt.datetime.now(dt.timezone.utc)
         um = js.get("usageMetadata", {}) if code == 200 else {}
-        rec = {"ts": now.isoformat(timespec="seconds"), "pt_day": pacific_day(now), "model": model, "task": os.path.relpath(t, ROOT),
+        rec = {"ts": now.isoformat(timespec="seconds"), "pt_day": pacific_day(now), "model": m, "task": os.path.relpath(t, ROOT),
                "status": code, "in": um.get("promptTokenCount"), "out": um.get("candidatesTokenCount"), "search": a.search}
         open(USAGE, "a").write(json.dumps(rec) + "\n")
         name = os.path.splitext(os.path.basename(t))[0]
@@ -146,13 +157,15 @@ def main():
             text = "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []))
             gm = cand.get("groundingMetadata", {})
             srcs = [c.get("web", {}) for c in gm.get("groundingChunks", [])]
-            head = f"---\nagent: gemini\nmodel: {model}\ndate: {now.date()}\ntask: {rec['task']}\nfinish: {cand.get('finishReason')}\ntokens_in: {rec['in']}\ntokens_out: {rec['out']}\nverified: UNVERIFIED (check every URL/quote against the source before KB)\n---\n\n"
+            head = f"---\nagent: gemini\nmodel: {m}\ndate: {now.date()}\ntask: {rec['task']}\nfinish: {cand.get('finishReason')}\ntokens_in: {rec['in']}\ntokens_out: {rec['out']}\nverified: UNVERIFIED (check every URL/quote against the source before KB)\n---\n\n"
             tail = ("\n\n---\ngrounding_sources:\n" + "\n".join(f"- {s.get('title','')} {s.get('uri','')}" for s in srcs)) if srcs else ""
             open(os.path.join(a.out_dir, f"{name}.md"), "w", encoding="utf-8").write(head + text + tail + "\n")
-            done_today += 1; print("OK", name, rec["in"], "->", rec["out"], "tokens")
+            cap[m] -= 1; print("OK", name, m, rec["in"], "->", rec["out"], "tokens")
         else:
-            print("FAIL", name, code, js.get("error", {}).get("message", "")[:300]); rc = 6
-            if code in (400, 403, 404): break     # config problem, retrying the rest is pointless
+            msg = js.get("error", {}).get("message", "")
+            print("FAIL", name, m, code, msg[:300]); rc = 6
+            if code == 429 and a.chain: cap[m] = 0; continue     # this model is exhausted: next task tries the next model
+            if code in (400, 403, 404): break
     return rc
 
 if __name__ == "__main__":
