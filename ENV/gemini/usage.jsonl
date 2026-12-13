@@ -1,1 +1,2 @@
 {"ts": "2026-12-13T18:10:51+00:00", "pt_day": "2026-12-13", "model": "gemini-4-hydrogen", "task": "SEND/tasks/gemini/G3_switzer.md", "status": 200, "in": 413, "out": 580, "search": false}
+{"ts": "2026-12-13T18:23:10+00:00", "pt_day": "2026-12-13", "model": "gemini-4-hydrogen", "task": "SEND/tasks/gemini_attached/G1_wang-si-table_attached.md", "status": 200, "in": 47760, "out": 4045, "search": false}
