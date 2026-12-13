@@ -1,12 +1,12 @@
 # Gemini / Google AI Studio в проекте MXn
 
-GCP-проект: `gen-lang-client-0143501495` (создан AI Studio). Ключ/секреты в репо не хранятся.
+GCP-проект: `projects/287735049052` (AI Studio). Секрет `GEMINI_API_KEY` лежит в Actions secrets, в репо ключей нет.
 
 ## Как это устроено
 Песочница Claude до Google **не достаёт** (generativelanguage.googleapis.com закрыт, проверено 2026-12-13). Поэтому Gemini вызывается из **GitHub Actions** (`.github/workflows/gemini.yml`), ключ берётся из секрета `GEMINI_API_KEY`. Ответ коммитится в `Inbox/replies/gemini/<задача>.md` с пометкой UNVERIFIED; расход — в `ENV/gemini/usage.jsonl`.
 
 ## Один раз (делает владелец, 2 минуты)
-1. https://aistudio.google.com/apikey → выбрать проект `gen-lang-client-0143501495` → Create/Copy key. Ограничить: *Restrict to Gemini API only*. Биллинг НЕ привязывать, если нужен бесплатный уровень.
+1. Ключ создан в AI Studio (имя «Gemini API Key for MXn», 2026-12-13); секрет `GEMINI_API_KEY` в репо установлен. Перевыпуск: aistudio.google.com/apikey, затем обновить секрет.
 2. GitHub → repo MXn → Settings → Secrets and variables → Actions → New repository secret: имя `GEMINI_API_KEY`, значение — ключ. (В чат ключ не вставлять.)
 3. https://aistudio.google.com/rate-limit → переписать реальные RPM/RPD нужных моделей в `limits.json` (ниже дефолты — осторожные догадки, не факты).
 

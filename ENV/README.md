@@ -20,7 +20,7 @@ Full machine-readable state: `STATE.json`. Human-facing results: `../OUTPUT/READ
    Add new workflows under `.github/workflows/`, new drivers under `ENV/src/`.
 5. Subagents: the claude.ai chat runtime has none (checked 2026-12-08). Parallelism = GitHub Actions matrix (`.github/workflows/`) + `ProcessPoolExecutor`; external agents via `SEND/`. If the runtime offers them (e.g. Claude Code), use them for parallel literature checks and parallel DFT-analysis tasks.
 
-6. **Gemini / Google AI Studio** (проект `gen-lang-client-0143501495`): из песочницы недоступен; вызов только через Actions `gemini.yml`, секрет `GEMINI_API_KEY`. Инструкция, лимиты, приватность: `ENV/gemini/README.md`. Неопубликованное (`Inbox/LD`) в Gemini не слать: free-tier данные идут на обучение.
+6. **Gemini / Google AI Studio** (проект `projects/287735049052`): из песочницы недоступен; вызов только через Actions `gemini.yml`, секрет `GEMINI_API_KEY`. Инструкция, лимиты, приватность: `ENV/gemini/README.md`. Неопубликованное (`Inbox/LD`) в Gemini не слать: free-tier данные идут на обучение.
 
 ## Working rules (user preferences)
 - Reply in Russian (user mixes Russian + English technical terms), terse, action-oriented, no filler.
