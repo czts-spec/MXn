@@ -59,6 +59,17 @@ jobs:
           [ "$IN_CHAIN" = "true" ] && ARGS+=(--chain)
           [ "$IN_DRY" = "true" ] && ARGS+=(--dry-run)
           python3 ENV/gemini/gemini_run.py "${ARGS[@]}"
+      - name: mechanical verification of replies against attached PDFs
+        if: always()
+        run: |
+          sudo apt-get install -y -q poppler-utils >/dev/null 2>&1 || true
+          for f in Inbox/replies/gemini/*_attached.md; do
+            [ -f "$f" ] || continue
+            case "$f" in *.verified.md) continue;; esac
+            [ -f "${f%.md}.verified.md" ] && [ "${f%.md}.verified.md" -nt "$f" ] && continue
+            A=$(sed -n 's/^attach: //p' "$f" | head -1)
+            [ -n "$A" ] && python3 ENV/gemini/verify.py "$f" --attach "$A" || true
+          done
       - name: commit replies and usage log
         if: always()
         run: |

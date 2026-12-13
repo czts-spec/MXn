@@ -162,7 +162,7 @@ def main():
             text = "".join(p.get("text", "") for p in cand.get("content", {}).get("parts", []))
             gm = cand.get("groundingMetadata", {})
             srcs = [c.get("web", {}) for c in gm.get("groundingChunks", [])]
-            head = f"---\nagent: gemini\nmodel: {m}\ndate: {now.date()}\ntask: {rec['task']}\nfinish: {cand.get('finishReason')}\ntokens_in: {rec['in']}\ntokens_out: {rec['out']}\nverified: UNVERIFIED (check every URL/quote against the source before KB)\n---\n\n"
+            head = f"---\nagent: gemini\nmodel: {m}\ndate: {now.date()}\ntask: {rec['task']}\nattach: {",".join(os.path.relpath(x, ROOT) for x in attach)}\nfinish: {cand.get('finishReason')}\ntokens_in: {rec['in']}\ntokens_out: {rec['out']}\nverified: raw model output; see *.verified.md (mechanical check) before use\n---\n\n"
             tail = ("\n\n---\ngrounding_sources:\n" + "\n".join(f"- {s.get('title','')} {s.get('uri','')}" for s in srcs)) if srcs else ""
             open(os.path.join(a.out_dir, f"{name}.md"), "w", encoding="utf-8").write(head + text + tail + "\n")
             cap[m] -= 1; print("OK", name, m, rec["in"], "->", rec["out"], "tokens")
