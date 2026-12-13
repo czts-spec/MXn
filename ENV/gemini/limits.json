@@ -1,0 +1,6 @@
+{
+  "_comment": "Fill from https://aistudio.google.com/rate-limit (project gen-lang-client-0143501495). Limits are per PROJECT, not per key; RPD resets at midnight Pacific. Google no longer publishes free RPM/RPD for text models, so these defaults are conservative guesses, NOT facts.",
+  "default_model": "gemini-4-hydrogen",
+  "default": {"rpm": 5, "rpd": 50, "daily_safety": 0.9, "max_output_tokens": 32000},
+  "models": {}
+}

@@ -1,0 +1,66 @@
+name: gemini
+on:
+  workflow_dispatch:
+    inputs:
+      task:
+        description: 'task file or dir (repo-relative), e.g. SEND/tasks/gemini'
+        required: true
+        default: 'SEND/tasks/gemini'
+      model:
+        description: 'model id (empty = default_model from ENV/gemini/limits.json)'
+        required: false
+        default: ''
+      search:
+        description: 'Google Search grounding (paid tier only for Gemini 3+)'
+        type: boolean
+        default: false
+      attach:
+        description: 'comma-separated repo-relative PDFs (<18 MB each)'
+        required: false
+        default: ''
+      dry_run:
+        description: 'plan only, send nothing'
+        type: boolean
+        default: true
+concurrency:
+  group: gemini-project-quota
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: preflight (key presence + available models; key never printed)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python3 ENV/gemini/gemini_run.py --list-models || true
+      - name: run tasks
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          IN_TASK: ${{ inputs.task }}
+          IN_MODEL: ${{ inputs.model }}
+          IN_SEARCH: ${{ inputs.search }}
+          IN_ATTACH: ${{ inputs.attach }}
+          IN_DRY: ${{ inputs.dry_run }}
+        run: |
+          ARGS=(--task "$IN_TASK")
+          [ -n "$IN_MODEL" ] && ARGS+=(--model "$IN_MODEL")
+          [ "$IN_SEARCH" = "true" ] && ARGS+=(--search)
+          [ -n "$IN_ATTACH" ] && ARGS+=(--attach "$IN_ATTACH")
+          [ "$IN_DRY" = "true" ] && ARGS+=(--dry-run)
+          python3 ENV/gemini/gemini_run.py "${ARGS[@]}"
+      - name: commit replies and usage log
+        run: |
+          git config user.name github-actions; git config user.email actions@github.com
+          git add Inbox/replies/gemini ENV/gemini/usage.jsonl
+          git diff --cached --quiet && { echo "nothing to commit"; exit 0; }
+          git commit -q -m "gemini: replies + usage log (run ${{ github.run_id }})"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && { echo pushed; exit 0; }
+            sleep $((3 + RANDOM % 8))
+          done
+          exit 1

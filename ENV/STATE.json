@@ -223,7 +223,16 @@
     "nk pools must be <= MPI processes",
     "sandbox cannot download Actions artifacts or logs (blob domain blocked): commit results from a workflow",
     "concurrent collect jobs: use ENV/src/commit_results.sh (fetch, reset to origin/main, regenerate, push, retry)"
-   ]
+   ],
+   "gemini": {
+    "gcp_project": "gen-lang-client-0143501495",
+    "sandbox_reaches_google": false,
+    "path": "Actions gemini.yml + ENV/gemini/gemini_run.py",
+    "secret_needed": "GEMINI_API_KEY (repo secret, not set as of 2026-12-13)",
+    "live_api_call_verified": false,
+    "limits_file": "ENV/gemini/limits.json (defaults are guesses; fill from aistudio.google.com/rate-limit)",
+    "privacy": "free tier trains on prompts; Inbox/LD blocked by script"
+   }
   },
   "delay_scan": {
    "result": "pure delay instead of first-order lag enlarges the no-stable-state (oscillator) region ~18x: 4.1e-3 vs 2.3e-4 (1.2e6 samples); bistability unchanged 1.3%",
