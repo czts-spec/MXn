@@ -362,6 +362,12 @@
    "1 DFT calibration of gas-phase V-Cl (vclgas workflow) vs JPCA 2008 bond energies; then solids VCl2/VCl3 with +U",
    "2 multilingual search (RU/ZH/JA) for V analog of Ti2NCl2 CVD and gas-phase layer oscillators",
    "3 gate 1: V-N-Cl stability map with explicit mu_Cl, mu_N, mu_O(H2O/H2)"
-  ]
+  ],
+  "literature_check_2026-12-14": {
+   "V2C_CVD": "Ding et al. J Mater Chem A 2026 doi 10.1039/D5TA09038E: VCl3 + V foil + CH4 -> phase-pure V2C nanosheets (abstract only read)",
+   "V2N_CVD": "not found EN/RU/ZH/JA",
+   "Ti2CCl2_on_quartz": "JACS 2026 (Drexel news): Ti sponge + TiCl4 + CH4, growth on quartz without contact with Ti source",
+   "oscillations_ZH": "no temporal layer oscillators; only lateral self-assembly review arXiv 1307.5744"
+  }
  }
 }
