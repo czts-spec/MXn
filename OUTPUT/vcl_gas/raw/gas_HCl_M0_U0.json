@@ -1,0 +1,13 @@
+{
+ "sp": "HCl",
+ "mag": 0,
+ "U": 0.0,
+ "E_Ry": -80.56109941,
+ "E_D3_Ry": -1.059e-05,
+ "mag_final": null,
+ "n_scf": 4,
+ "done": true,
+ "converged": true,
+ "time_s": 104,
+ "ncores": 4
+}

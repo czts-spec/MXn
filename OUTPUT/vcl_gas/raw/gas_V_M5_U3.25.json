@@ -1,0 +1,14 @@
+{
+ "sp": "V",
+ "mag": 5,
+ "U": 3.25,
+ "E_Ry": -213.55044586,
+ "E_D3_Ry": -7.705e-05,
+ "mag_final": 5.0,
+ "n_scf": 1,
+ "done": true,
+ "converged": true,
+ "time_s": 287,
+ "ncores": 4,
+ "read_error": "((2, 0), 1)"
+}

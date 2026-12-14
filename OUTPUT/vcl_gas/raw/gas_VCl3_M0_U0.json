@@ -1,0 +1,13 @@
+{
+ "sp": "VCl3",
+ "mag": 0,
+ "U": 0.0,
+ "E_Ry": -452.23425854,
+ "E_D3_Ry": -0.00284573,
+ "mag_final": null,
+ "n_scf": 5,
+ "done": true,
+ "converged": true,
+ "time_s": 652,
+ "ncores": 4
+}

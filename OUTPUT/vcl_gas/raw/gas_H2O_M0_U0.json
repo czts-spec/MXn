@@ -1,0 +1,13 @@
+{
+ "sp": "H2O",
+ "mag": 0,
+ "U": 0.0,
+ "E_Ry": -44.03763946,
+ "E_D3_Ry": -1.098e-05,
+ "mag_final": null,
+ "n_scf": 3,
+ "done": true,
+ "converged": true,
+ "time_s": 189,
+ "ncores": 4
+}

@@ -1,0 +1,13 @@
+{
+ "sp": "Cl2",
+ "mag": 0,
+ "U": 0.0,
+ "E_Ry": -158.65393465,
+ "E_D3_Ry": -4.662e-05,
+ "mag_final": null,
+ "n_scf": 3,
+ "done": true,
+ "converged": true,
+ "time_s": 82,
+ "ncores": 4
+}

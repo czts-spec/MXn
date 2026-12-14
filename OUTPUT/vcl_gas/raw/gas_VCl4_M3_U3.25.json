@@ -1,0 +1,14 @@
+{
+ "sp": "VCl4",
+ "mag": 3,
+ "U": 3.25,
+ "E_Ry": -531.410457,
+ "E_D3_Ry": -0.0052574,
+ "mag_final": 3.0,
+ "n_scf": 19,
+ "done": true,
+ "converged": false,
+ "time_s": 17012,
+ "ncores": 4,
+ "read_error": "((2, 0), 1)"
+}

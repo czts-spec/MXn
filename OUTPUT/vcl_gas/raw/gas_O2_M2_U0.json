@@ -1,0 +1,13 @@
+{
+ "sp": "O2",
+ "mag": 2,
+ "U": 0.0,
+ "E_Ry": -83.0376498,
+ "E_D3_Ry": -4.38e-06,
+ "mag_final": 2.0,
+ "n_scf": 4,
+ "done": true,
+ "converged": true,
+ "time_s": 399,
+ "ncores": 4
+}

@@ -1,0 +1,56 @@
+&CONTROL
+   calculation      = 'relax'
+   nstep            = 80
+   tprnfor          = .true.
+   outdir           = './tmp_gas_VCl2_M5_U0'
+   prefix           = 'gas_VCl2_M5_U0'
+   max_seconds      = 17000
+   etot_conv_thr    = 1e-05
+   forc_conv_thr    = 0.002
+   pseudo_dir       = '/home/runner/work/MXn/MXn/ENV/pseudo'
+/
+&SYSTEM
+   tot_magnetization = 5
+   ecutwfc          = 45
+   ecutrho          = 360
+   occupations      = 'smearing'
+   degauss          = 0.003
+   smearing         = 'gaussian'
+   nspin            = 2
+   vdw_corr         = 'dft-d3'
+   starting_magnetization(1) = 0.0
+   starting_magnetization(2) = 0.0
+   ntyp             = 2
+   nat              = 3
+   ibrav            = 0
+/
+&ELECTRONS
+   electron_maxstep = 300
+   conv_thr         = 1e-07
+   mixing_beta      = 0.3
+/
+&IONS
+/
+&CELL
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+V  50.9415 V.pbe-spnl-kjpaw_psl.1.0.0.UPF
+Cl  35.45 Cl.pbe-nl-kjpaw_psl.1.0.0.UPF
+
+K_POINTS automatic
+1 1 1  0 0 0
+
+CELL_PARAMETERS angstrom
+12.00000000000000 0.00000000000000 0.00000000000000
+0.00000000000000 12.00000000000000 0.00000000000000
+0.00000000000000 0.00000000000000 12.00000000000000
+
+ATOMIC_POSITIONS angstrom
+V  6.0000000000 6.0000000000 6.0000000000  
+Cl  6.2992221671 6.0000000000 8.1290763478  
+Cl  6.0000000000 6.0000000000 3.8500000000  
+

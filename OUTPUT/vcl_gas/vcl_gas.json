@@ -1,0 +1,573 @@
+{
+ "calibration": {
+  "U=0_purePBE": {
+   "spins": {
+    "V": 5,
+    "Cl": 1,
+    "VCl": 4,
+    "VCl2": 3,
+    "VCl3": 2,
+    "VCl4": 1
+   },
+   "D(V-Cl)": {
+    "dft_eV": 4.636,
+    "exp_eV": 4.462,
+    "err_eV": 0.174
+   },
+   "D(ClV-Cl)": {
+    "dft_eV": 4.966,
+    "exp_eV": 4.922,
+    "err_eV": 0.045
+   },
+   "D(Cl2V-Cl)": {
+    "dft_eV": 3.993,
+    "exp_eV": 3.46,
+    "err_eV": 0.533
+   },
+   "D(Cl3V-Cl)": {
+    "dft_eV": 3.72,
+    "exp_eV": 3.014,
+    "err_eV": 0.706
+   },
+   "sum_err_eV": 1.457
+  },
+  "U=0_withD3": {
+   "spins": {
+    "V": 5,
+    "Cl": 1,
+    "VCl": 4,
+    "VCl2": 3,
+    "VCl3": 2,
+    "VCl4": 1
+   },
+   "D(V-Cl)": {
+    "dft_eV": 4.637,
+    "exp_eV": 4.462,
+    "err_eV": 0.174
+   },
+   "D(ClV-Cl)": {
+    "dft_eV": 4.975,
+    "exp_eV": 4.922,
+    "err_eV": 0.053
+   },
+   "D(Cl2V-Cl)": {
+    "dft_eV": 4.021,
+    "exp_eV": 3.46,
+    "err_eV": 0.561
+   },
+   "D(Cl3V-Cl)": {
+    "dft_eV": 3.759,
+    "exp_eV": 3.014,
+    "err_eV": 0.746
+   },
+   "sum_err_eV": 1.534
+  },
+  "U=3.25_purePBE": {
+   "spins": {
+    "V": 5,
+    "Cl": 1,
+    "VCl": 4,
+    "VCl2": 3,
+    "VCl3": 2,
+    "VCl4": 1
+   },
+   "D(V-Cl)": {
+    "dft_eV": 4.232,
+    "exp_eV": 4.462,
+    "err_eV": -0.231
+   },
+   "D(ClV-Cl)": {
+    "dft_eV": 5.046,
+    "exp_eV": 4.922,
+    "err_eV": 0.125
+   },
+   "D(Cl2V-Cl)": {
+    "dft_eV": 3.104,
+    "exp_eV": 3.46,
+    "err_eV": -0.357
+   },
+   "D(Cl3V-Cl)": {
+    "dft_eV": 2.624,
+    "exp_eV": 3.014,
+    "err_eV": -0.39
+   },
+   "sum_err_eV": -0.853
+  },
+  "U=3.25_withD3": {
+   "spins": {
+    "V": 5,
+    "Cl": 1,
+    "VCl": 4,
+    "VCl2": 3,
+    "VCl3": 2,
+    "VCl4": 1
+   },
+   "D(V-Cl)": {
+    "dft_eV": 4.232,
+    "exp_eV": 4.462,
+    "err_eV": -0.23
+   },
+   "D(ClV-Cl)": {
+    "dft_eV": 5.054,
+    "exp_eV": 4.922,
+    "err_eV": 0.132
+   },
+   "D(Cl2V-Cl)": {
+    "dft_eV": 3.131,
+    "exp_eV": 3.46,
+    "err_eV": -0.33
+   },
+   "D(Cl3V-Cl)": {
+    "dft_eV": 2.665,
+    "exp_eV": 3.014,
+    "err_eV": -0.349
+   },
+   "sum_err_eV": -0.776
+  }
+ },
+ "raw": {
+  "VCl2_M1_U0": {
+   "sp": "VCl2",
+   "mag": 1,
+   "U": 0.0,
+   "E_Ry": -372.73469366,
+   "E_D3_Ry": -0.00073913,
+   "mag_final": 1.0,
+   "n_scf": 5,
+   "done": true,
+   "converged": true,
+   "time_s": 1560,
+   "ncores": 4
+  },
+  "VCl_M4_U0": {
+   "sp": "VCl",
+   "mag": 4,
+   "U": 0.0,
+   "E_Ry": -293.19181316,
+   "E_D3_Ry": -0.00010168,
+   "mag_final": 4.0,
+   "n_scf": 4,
+   "done": true,
+   "converged": true,
+   "time_s": 1636,
+   "ncores": 4
+  },
+  "VCl_M4_U3.25": {
+   "sp": "VCl",
+   "mag": 4,
+   "U": 3.25,
+   "E_Ry": -293.07844697,
+   "E_D3_Ry": -0.00011981,
+   "mag_final": 4.0,
+   "n_scf": 11,
+   "done": true,
+   "converged": true,
+   "time_s": 5482,
+   "ncores": 4,
+   "read_error": "((2, 0), 1)"
+  },
+  "VCl_M6_U3.25": {
+   "sp": "VCl",
+   "mag": 6,
+   "U": 3.25,
+   "E_Ry": -292.85016352,
+   "E_D3_Ry": -0.00191426,
+   "mag_final": 6.0,
+   "n_scf": 12,
+   "done": true,
+   "converged": true,
+   "time_s": 6643,
+   "ncores": 4,
+   "read_error": "((2, 0), 1)"
+  },
+  "Cl_M1_U0": {
+   "sp": "Cl",
+   "mag": 1,
+   "U": 0.0,
+   "E_Ry": -79.21694535,
+   "E_D3_Ry": -5.93e-06,
+   "mag_final": 1.0,
+   "n_scf": 1,
+   "done": true,
+   "converged": true,
+   "time_s": 56,
+   "ncores": 4
+  },
+  "VCl3_M0_U3.25": {
+   "sp": "VCl3",
+   "mag": 0,
+   "U": 3.25,
+   "E_Ry": -452.037572,
+   "E_D3_Ry": -0.00277997,
+   "mag_final": null,
+   "n_scf": 5,
+   "done": true,
+   "converged": true,
+   "time_s": 825,
+   "ncores": 4,
+   "read_error": "((2, 0), 1)"
+  },
+  "VCl3_M2_U3.25": {
+   "sp": "VCl3",
+   "mag": 2,
+   "U": 3.25,
+   "E_Ry": -452.1139307,
+   "E_D3_Ry": -0.0027145,
+   "mag_final": 2.0,
+   "n_scf": 19,
+   "done": true,
+   "converged": true,
+   "time_s": 6274,
+   "ncores": 4,
+   "read_error": "((2, 0), 1)"
+  },
+  "VCl3_M4_U3.25": {
+   "sp": "VCl3",
+   "mag": 4,
+   "U": 3.25,
+   "E_Ry": -451.95243972,
+   "E_D3_Ry": -0.00236904,
+   "mag_final": 4.0,
+   "n_scf": 10,
+   "done": true,
+   "converged": true,
+   "time_s": 3828,
+   "ncores": 4,
+   "read_error": "((2, 0), 1)"
+  },
+  "H2O_M0_U0": {
+   "sp": "H2O",
+   "mag": 0,
+   "U": 0.0,
+   "E_Ry": -44.03763946,
+   "E_D3_Ry": -1.098e-05,
+   "mag_final": null,
+   "n_scf": 3,
+   "done": true,
+   "converged": true,
+   "time_s": 189,
+   "ncores": 4
+  },
+  "VCl4_M3_U0": {
+   "sp": "VCl4",
+   "mag": 3,
+   "U": 0.0,
+   "E_Ry": -531.58606442,
+   "E_D3_Ry": -0.00575522,
+   "mag_final": 3.0,
+   "n_scf": 2,
+   "done": true,
+   "converged": false,
+   "time_s": 7729,
+   "ncores": 4,
+   "read_error": "((2, 0), 1)"
+  },
+  "HCl_M0_U0": {
+   "sp": "HCl",
+   "mag": 0,
+   "U": 0.0,
+   "E_Ry": -80.56109941,
+   "E_D3_Ry": -1.059e-05,
+   "mag_final": null,
+   "n_scf": 4,
+   "done": true,
+   "converged": true,
+   "time_s": 104,
+   "ncores": 4
+  },
+  "N2_M0_U0": {
+   "sp": "N2",
+   "mag": 0,
+   "U": 0.0,
+   "E_Ry": -56.43342444,
+   "E_D3_Ry": -6.12e-06,
+   "mag_final": null,
+   "n_scf": 4,
+   "done": true,
+   "converged": true,
+   "time_s": 72,
+   "ncores": 4
+  },
+  "VCl2_M5_U3.25": {
+   "sp": "VCl2",
+   "mag": 5,
+   "U": 3.25,
+   "E_Ry": -372.44193529,
+   "E_D3_Ry": -0.00059485,
+   "mag_final": 5.0,
+   "n_scf": 7,
+   "done": true,
+   "converged": true,
+   "time_s": 5023,
+   "ncores": 4,
+   "read_error": "((2, 0), 1)"
+  },
+  "H2_M0_U0": {
+   "sp": "H2",
+   "mag": 0,
+   "U": 0.0,
+   "E_Ry": -2.3329923,
+   "E_D3_Ry": -8.2e-07,
+   "mag_final": null,
+   "n_scf": 4,
+   "done": true,
+   "converged": true,
+   "time_s": 28,
+   "ncores": 4
+  },
+  "VCl2_M3_U0": {
+   "sp": "VCl2",
+   "mag": 3,
+   "U": 0.0,
+   "E_Ry": -372.7744075,
+   "E_D3_Ry": -0.00072826,
+   "mag_final": 3.0,
+   "n_scf": 5,
+   "done": true,
+   "converged": true,
+   "time_s": 1634,
+   "ncores": 4
+  },
+  "VCl_M6_U0": {
+   "sp": "VCl",
+   "mag": 6,
+   "U": 0.0,
+   "E_Ry": -292.86498495,
+   "E_D3_Ry": -0.00031302,
+   "mag_final": 6.0,
+   "n_scf": 8,
+   "done": true,
+   "converged": true,
+   "time_s": 3971,
+   "ncores": 4
+  },
+  "V_M3_U3.25": {
+   "sp": "V",
+   "mag": 3,
+   "U": 3.25,
+   "E_Ry": -213.48199383,
+   "E_D3_Ry": -7.705e-05,
+   "mag_final": 3.0,
+   "n_scf": 1,
+   "done": true,
+   "converged": true,
+   "time_s": 673,
+   "ncores": 4,
+   "read_error": "((2, 0), 1)"
+  },
+  "Cl2_M0_U0": {
+   "sp": "Cl2",
+   "mag": 0,
+   "U": 0.0,
+   "E_Ry": -158.65393465,
+   "E_D3_Ry": -4.662e-05,
+   "mag_final": null,
+   "n_scf": 3,
+   "done": true,
+   "converged": true,
+   "time_s": 82,
+   "ncores": 4
+  },
+  "V_M5_U0": {
+   "sp": "V",
+   "mag": 5,
+   "U": 0.0,
+   "E_Ry": -213.63409038,
+   "E_D3_Ry": -7.705e-05,
+   "mag_final": 5.0,
+   "n_scf": 1,
+   "done": true,
+   "converged": true,
+   "time_s": 378,
+   "ncores": 4
+  },
+  "V_M3_U0": {
+   "sp": "V",
+   "mag": 3,
+   "U": 0.0,
+   "E_Ry": -213.58539083,
+   "E_D3_Ry": -7.705e-05,
+   "mag_final": 3.0,
+   "n_scf": 1,
+   "done": true,
+   "converged": true,
+   "time_s": 856,
+   "ncores": 4
+  },
+  "VCl4_M1_U0": {
+   "sp": "VCl4",
+   "mag": 1,
+   "U": 0.0,
+   "E_Ry": -531.78015359,
+   "E_D3_Ry": -0.00570426,
+   "mag_final": 1.0,
+   "n_scf": 17,
+   "done": true,
+   "converged": true,
+   "time_s": 9389,
+   "ncores": 4
+  },
+  "VCl3_M2_U0": {
+   "sp": "VCl3",
+   "mag": 2,
+   "U": 0.0,
+   "E_Ry": -452.28689665,
+   "E_D3_Ry": -0.00278294,
+   "mag_final": 2.0,
+   "n_scf": 5,
+   "done": true,
+   "converged": true,
+   "time_s": 1954,
+   "ncores": 4
+  },
+  "VCl4_M3_U3.25": {
+   "sp": "VCl4",
+   "mag": 3,
+   "U": 3.25,
+   "E_Ry": -531.410457,
+   "E_D3_Ry": -0.0052574,
+   "mag_final": 3.0,
+   "n_scf": 19,
+   "done": true,
+   "converged": false,
+   "time_s": 17012,
+   "ncores": 4,
+   "read_error": "((2, 0), 1)"
+  },
+  "VCl3_M4_U0": {
+   "sp": "VCl3",
+   "mag": 4,
+   "U": 0.0,
+   "E_Ry": -452.06240851,
+   "E_D3_Ry": -0.00249872,
+   "mag_final": 4.0,
+   "n_scf": 6,
+   "done": true,
+   "converged": true,
+   "time_s": 2089,
+   "ncores": 4
+  },
+  "VCl2_M3_U3.25": {
+   "sp": "VCl2",
+   "mag": 3,
+   "U": 3.25,
+   "E_Ry": -372.66686562,
+   "E_D3_Ry": -0.00069593,
+   "mag_final": 3.0,
+   "n_scf": 5,
+   "done": true,
+   "converged": true,
+   "time_s": 2272,
+   "ncores": 4,
+   "read_error": "((2, 0), 1)"
+  },
+  "VCl_M2_U0": {
+   "sp": "VCl",
+   "mag": 2,
+   "U": 0.0,
+   "E_Ry": -293.12512781,
+   "E_D3_Ry": -9.8e-05,
+   "mag_final": 2.0,
+   "n_scf": 5,
+   "done": true,
+   "converged": true,
+   "time_s": 1688,
+   "ncores": 4
+  },
+  "O2_M2_U0": {
+   "sp": "O2",
+   "mag": 2,
+   "U": 0.0,
+   "E_Ry": -83.0376498,
+   "E_D3_Ry": -4.38e-06,
+   "mag_final": 2.0,
+   "n_scf": 4,
+   "done": true,
+   "converged": true,
+   "time_s": 399,
+   "ncores": 4
+  },
+  "VCl_M2_U3.25": {
+   "sp": "VCl",
+   "mag": 2,
+   "U": 3.25,
+   "E_Ry": -293.04299424,
+   "E_D3_Ry": -0.00011924,
+   "mag_final": 2.0,
+   "n_scf": 9,
+   "done": true,
+   "converged": true,
+   "time_s": 3467,
+   "ncores": 4,
+   "read_error": "((2, 0), 1)"
+  },
+  "VCl4_M1_U3.25": {
+   "sp": "VCl4",
+   "mag": 1,
+   "U": 3.25,
+   "E_Ry": -531.52674934,
+   "E_D3_Ry": -0.00572735,
+   "mag_final": 1.0,
+   "n_scf": 11,
+   "done": true,
+   "converged": true,
+   "time_s": 3310,
+   "ncores": 4,
+   "read_error": "((2, 0), 1)"
+  },
+  "VCl3_M0_U0": {
+   "sp": "VCl3",
+   "mag": 0,
+   "U": 0.0,
+   "E_Ry": -452.23425854,
+   "E_D3_Ry": -0.00284573,
+   "mag_final": null,
+   "n_scf": 5,
+   "done": true,
+   "converged": true,
+   "time_s": 652,
+   "ncores": 4
+  },
+  "V_M5_U3.25": {
+   "sp": "V",
+   "mag": 5,
+   "U": 3.25,
+   "E_Ry": -213.55044586,
+   "E_D3_Ry": -7.705e-05,
+   "mag_final": 5.0,
+   "n_scf": 1,
+   "done": true,
+   "converged": true,
+   "time_s": 287,
+   "ncores": 4,
+   "read_error": "((2, 0), 1)"
+  },
+  "VCl2_M5_U0": {
+   "sp": "VCl2",
+   "mag": 5,
+   "U": 0.0,
+   "E_Ry": -372.4988928,
+   "E_D3_Ry": -0.00062107,
+   "mag_final": 5.0,
+   "n_scf": 7,
+   "done": true,
+   "converged": true,
+   "time_s": 2141,
+   "ncores": 4
+  },
+  "VCl2_M1_U3.25": {
+   "sp": "VCl2",
+   "mag": 1,
+   "U": 3.25,
+   "E_Ry": -372.55333016,
+   "E_D3_Ry": -0.00072103,
+   "mag_final": 1.0,
+   "n_scf": 5,
+   "done": true,
+   "converged": true,
+   "time_s": 7056,
+   "ncores": 4,
+   "read_error": "((2, 0), 1)"
+  }
+ }
+}
