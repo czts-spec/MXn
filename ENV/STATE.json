@@ -368,6 +368,28 @@
    "V2N_CVD": "not found EN/RU/ZH/JA",
    "Ti2CCl2_on_quartz": "JACS 2026 (Drexel news): Ti sponge + TiCl4 + CH4, growth on quartz without contact with Ti source",
    "oscillations_ZH": "no temporal layer oscillators; only lateral self-assembly review arXiv 1307.5744"
+  },
+  "vcl_gas_calibration": {
+   "bde_err_eV_PBE": {
+    "ClV-Cl": 0.05,
+    "Cl2V-Cl": 0.53,
+    "Cl3V-Cl": 0.71
+   },
+   "bde_err_eV_U3.25": {
+    "ClV-Cl": 0.13,
+    "Cl2V-Cl": -0.36,
+    "Cl3V-Cl": -0.39
+   },
+   "U_zero_error_interp": "~2.0 eV (check run pending)",
+   "dfE_gas_err_PBE_eV": {
+    "VCl": 0.44,
+    "VCl2": 0.62,
+    "VCl3": 0.3,
+    "VCl4": -0.2
+   },
+   "rule": "never apply U only to compound but not to metal reference (errors +2..3 eV); use PBE + empirical corrections from verified gas data",
+   "Cl2_overbinding_eV_per_Cl2": 0.48,
+   "next": "periodic VCl2, VCl3 (PBE, D3) with gas-derived corrections -> gate 1 map"
   }
  }
 }
