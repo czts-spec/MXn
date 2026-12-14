@@ -1,6 +1,6 @@
 {
  "MACHINE_TRUTH": {
-  "updated": "2026-12-12",
+  "updated": "2026-12-14",
   "goal": "Clean bottom-up V-N based MXene film on substrate; constant-composition feeds; surface state machine writes layer sequence",
   "machine_model": {
    "type": "ring counter 5-6 clocks (V,N,V,spacer phases,optional etch); memory = sub-surface electronic state; central object = sticking/transition matrix from DFT energies AND barriers",
@@ -303,6 +303,59 @@
    "thickness_target": "distribution P(n) instead of strict n=1; thickening errors benign, fatal = unbounded VN growth and V overgrowth; T:N selectivity ~1 suffices if n=1..4 mixture accepted",
    "edge_mechanism": "edge termination (V or N) consumes source species unevenly -> boundary-layer composition shift -> delayed restoring feedback (slow element); edge-atom fraction 33% (1.6 nm) .. 1.2% (50 nm) .. 0.4% (155 nm)",
    "not_to_use": "LD numbers gamma=1.3, alpha=2.2, nu=0.5 unverified; commutators formal; noise diagnostics low priority"
+  },
+  "nslab_results_eV_per_cell_vs_VN+V+T2_Vrich": {
+   "Cl": {
+    "n1": -3.395,
+    "n2": -2.639,
+    "n3": -2.958,
+    "n4": -2.671
+   },
+   "F": {
+    "n1": -6.95,
+    "n2": -6.584,
+    "n3": -6.897,
+    "n4": -6.758
+   },
+   "O": {
+    "n1": -6.319,
+    "n2": -6.294,
+    "n3": -6.29,
+    "n4": -6.308
+   },
+   "none": {
+    "n1": 2.215,
+    "n2": 2.159,
+    "n3": 2.111,
+    "n4": 2.163
+   },
+   "increments_Cl": [
+    0.757,
+    -0.32,
+    0.287
+   ],
+   "increments_F": [
+    0.366,
+    -0.313,
+    0.139
+   ],
+   "increments_O": [
+    0.025,
+    0.004,
+    -0.018
+   ],
+   "increments_none": [
+    -0.055,
+    -0.048,
+    0.052
+   ],
+   "reading": "bare surfaces cost ~+2.1..2.2 eV independent of n; O gives n-independent -6.3 (no thickness selection); Cl and F favour n=1 and show odd/even alternation beyond the ~0.05 eV noise (cause unverified: strain, parity, termination registry)",
+   "nslab_noise_eV": 0.05
+  },
+  "verification": {
+   "ledger": "OUTPUT/verification_ledger.md",
+   "verified_today": "gas-phase VCl_x thermochemistry (JPCA 2008); solid VCl2 and VCl3 primary values NOT found",
+   "plan": "calibrate DFT on gas-phase V-Cl species, then compute VCl2/VCl3 solids with DFT+U"
   }
  }
 }
