@@ -356,6 +356,12 @@
    "ledger": "OUTPUT/verification_ledger.md",
    "verified_today": "gas-phase VCl_x thermochemistry (JPCA 2008); solid VCl2 and VCl3 primary values NOT found",
    "plan": "calibrate DFT on gas-phase V-Cl species, then compute VCl2/VCl3 solids with DFT+U"
-  }
+  },
+  "rule_implicit_water": "aqueous papers often omit H2O/H+/OH-; in gas-phase synthesis water vapour must be explicit; rebalance every literature reaction; explicit gas references H2,H2O,HCl,O2,N2,Cl2 (workflow vclgas)",
+  "next_steps_order_2026-12-14": [
+   "1 DFT calibration of gas-phase V-Cl (vclgas workflow) vs JPCA 2008 bond energies; then solids VCl2/VCl3 with +U",
+   "2 multilingual search (RU/ZH/JA) for V analog of Ti2NCl2 CVD and gas-phase layer oscillators",
+   "3 gate 1: V-N-Cl stability map with explicit mu_Cl, mu_N, mu_O(H2O/H2)"
+  ]
  }
 }
