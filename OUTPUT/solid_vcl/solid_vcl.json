@@ -1,0 +1,31 @@
+{
+ "VCl2": {
+  "dfE_eV": -3.589,
+  "corrected_eV": -4.212,
+  "cellpar": [
+   3.6827,
+   3.6827,
+   6.5084,
+   90.0,
+   90.0,
+   120.0
+  ],
+  "vol_per_fu": 76.44,
+  "M_tot": 3.0,
+  "converged": true
+ },
+ "VCl3": {
+  "dfE_eV": -5.413,
+  "corrected_eV": -5.715,
+  "cellpar": null,
+  "vol_per_fu": 0.0,
+  "M_tot": 4.0,
+  "converged": false,
+  "sublimation_DFT_eV": 2.003,
+  "sublimation_from_exp_eV": {
+   "dHf_gas_verified": -3.712,
+   "dHf_solid_secondary_-580.7kJ/mol": -6.019,
+   "implied": 2.307
+  }
+ }
+}

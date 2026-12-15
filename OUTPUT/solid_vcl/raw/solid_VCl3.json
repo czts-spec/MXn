@@ -1,0 +1,13 @@
+{
+ "phase": "VCl3",
+ "nV": 2,
+ "nCl": 6,
+ "E_Ry": -904.86823981,
+ "n_scf": 11,
+ "done": true,
+ "converged": false,
+ "mag_total": 4.0,
+ "time_s": 15809,
+ "ncores": 4,
+ "read_error": "((2, 0), 24)"
+}
