@@ -37,24 +37,29 @@ def vcl3(a_s=3.47, c_sand=5.78, zcl=1.45):
     except Exception as e: print('spglib primitive failed:', e)
     return sc
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('--phase', required=True); ap.add_argument('--out', default='results'); ap.add_argument('--max_seconds', type=int, default=17000); ap.add_argument('--dry', action='store_true')
-    A = ap.parse_args(); os.makedirs(A.out, exist_ok=True); label = f'solid_{A.phase}'; at = vcl2() if A.phase == 'VCl2' else vcl3()
+    ap = argparse.ArgumentParser(); ap.add_argument('--phase', required=True); ap.add_argument('--out', default='results'); ap.add_argument('--max_seconds', type=int, default=17000); ap.add_argument('--dry', action='store_true'); ap.add_argument('--U', type=float, default=0.0); ap.add_argument('--fixed', action='store_true')
+    A = ap.parse_args(); os.makedirs(A.out, exist_ok=True); label = f'solid_{A.phase}_U{A.U:g}'
+    from ase.build import bulk
+    at = {'VCl2': vcl2, 'VCl3': vcl3, 'Vbcc': lambda: bulk('V', 'bcc', a=2.97)}[A.phase]()
     dmin = min(at.get_distances(i, [j for j in range(len(at)) if j != i], mic=True).min() for i in range(len(at)))
     nV = sum(s == 'V' for s in at.get_chemical_symbols()); nCl = len(at) - nV
     print(label, len(at), 'atoms', f'V{nV}Cl{nCl}', 'cell', at.cell.cellpar().round(2).tolist(), 'min dist %.2f A' % dmin, flush=True)
     if A.dry: return
-    mag = {'VCl2': 3.0, 'VCl3': 2.0}[A.phase]; at.set_initial_magnetic_moments([mag if s == 'V' else 0.0 for s in at.get_chemical_symbols()])
-    k = (8, 8, 5) if A.phase == 'VCl2' else (4, 4, 4)
-    inp = {'control': {'calculation': 'vc-relax', 'prefix': label, 'outdir': f'./tmp_{label}', 'pseudo_dir': os.path.abspath(PSP), 'max_seconds': A.max_seconds, 'nstep': 100, 'tprnfor': True, 'tstress': True,
-                       'forc_conv_thr': 2e-3, 'etot_conv_thr': 5e-5},
-           'system': {'ecutwfc': 45, 'ecutrho': 360, 'occupations': 'smearing', 'smearing': 'gaussian', 'degauss': 0.005, 'vdw_corr': 'dft-d3', 'nspin': 2},
-           'electrons': {'conv_thr': 1e-8, 'mixing_beta': 0.3, 'electron_maxstep': 300}, 'ions': {}, 'cell': {'press_conv_thr': 0.5, 'cell_dofree': 'all'}}
-    with open(f'{label}.in', 'w') as f: write(f, at, format='espresso-in', input_data=inp, pseudopotentials=UPF, kpts=k)
+    mag = {'VCl2': 3.0, 'VCl3': 2.0, 'Vbcc': 0.0}[A.phase]; at.set_initial_magnetic_moments([mag if s == 'V' else 0.0 for s in at.get_chemical_symbols()])
+    k = {'VCl2': (8, 8, 5), 'VCl3': ((3, 3, 3) if A.fixed else (4, 4, 4)), 'Vbcc': (12, 12, 12)}[A.phase]; metal = A.phase == 'Vbcc'
+    inp = {'control': {'calculation': ('relax' if A.fixed else 'vc-relax'), 'prefix': label, 'outdir': f'./tmp_{label}', 'pseudo_dir': os.path.abspath(PSP), 'max_seconds': A.max_seconds, 'nstep': 100, 'tprnfor': True, 'tstress': True,
+                       'forc_conv_thr': 4e-3, 'etot_conv_thr': 1e-4},
+           'system': {'ecutwfc': 45, 'ecutrho': 360, 'occupations': 'smearing', 'smearing': ('mv' if metal else 'gaussian'), 'degauss': (0.02 if metal else 0.005), 'vdw_corr': 'dft-d3'},
+           'electrons': {'conv_thr': 1e-7, 'mixing_beta': 0.4, 'electron_maxstep': 300}, 'ions': {}, 'cell': {'press_conv_thr': 0.5, 'cell_dofree': 'all'}}
+    if not metal: inp['system']['nspin'] = 2
+    with open(f'{label}.in', 'w') as f: write(f, at, format='espresso-in', input_data=inp, pseudopotentials={e: UPF[e] for e in sorted(set(at.get_chemical_symbols()))}, kpts=k)
+    if A.U > 0:
+        with open(f'{label}.in', 'a') as f: f.write('\nHUBBARD {atomic}\nU V-3d %g\n' % A.U)
     t0 = time.time()
     with open(f'{label}.out', 'w') as o: subprocess.run(shlex.split(PW) + ['-in', f'{label}.in'], stdout=o, stderr=subprocess.STDOUT)
     txt = open(f'{label}.out').read(); E = [float(x) for x in re.findall(r'!\s+total energy\s+=\s+(-?\d+\.\d+)\s+Ry', txt)]
     mg = re.findall(r'total magnetization\s+=\s+(-?\d+\.\d+)', txt)
-    res = dict(phase=A.phase, nV=nV, nCl=nCl, E_Ry=E[-1] if E else None, n_scf=len(E), done='JOB DONE' in txt, converged='End of BFGS Geometry Optimization' in txt,
+    res = dict(phase=A.phase, U=A.U, fixed=A.fixed, nV=nV, nCl=nCl, E_Ry=E[-1] if E else None, n_scf=len(E), done='JOB DONE' in txt, converged='End of BFGS Geometry Optimization' in txt,
                mag_total=float(mg[-1]) if mg else None, time_s=round(time.time() - t0), ncores=os.cpu_count())
     try: fin = read(f'{label}.out', format='espresso-out', index=-1); res['cellpar'] = [round(float(x), 4) for x in fin.cell.cellpar()]; res['volume_A3'] = float(fin.get_volume()); write(os.path.join(A.out, label + '.final.xyz'), fin)
     except Exception as e: res['read_error'] = str(e)

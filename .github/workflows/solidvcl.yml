@@ -1,14 +1,33 @@
 name: solidvcl
 on:
   workflow_dispatch:
+    inputs:
+      jobs:
+        description: "optional JSON list of {phase,U,fixed}; empty = default set"
+        default: ""
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - id: m
+        env:
+          JOBS: ${{ inputs.jobs }}
+        run: |
+          python3 -c "
+          import json,os
+          inc=[{'phase':'VCl3','U':'0','fixed':'--fixed'},{'phase':'VCl3','U':'2','fixed':'--fixed'},{'phase':'VCl2','U':'2','fixed':''},{'phase':'Vbcc','U':'0','fixed':''},{'phase':'Vbcc','U':'2','fixed':''}]
+          if os.environ.get('JOBS','').strip(): inc=json.loads(os.environ['JOBS'])
+          print('matrix='+json.dumps({'include':inc}))
+          " >> "$GITHUB_OUTPUT"
   compute:
+    needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 340
     strategy:
       fail-fast: false
-      matrix:
-        phase: [VCl2, VCl3]
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
     steps:
       - uses: actions/checkout@v4
       - uses: mamba-org/setup-micromamba@v2
@@ -34,11 +53,11 @@ jobs:
           NP=$(nproc)
           export PW_CMD="mpirun -np $NP --map-by :OVERSUBSCRIBE pw.x -nk $NP"
           mkdir -p work && cd work
-          python ../ENV/src/solid_vcl.py --phase ${{ matrix.phase }} --out ../results --max_seconds 17000
+          python ../ENV/src/solid_vcl.py --phase ${{ matrix.phase }} --U ${{ matrix.U }} ${{ matrix.fixed }} --out ../results --max_seconds 17000
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: solid-${{ matrix.phase }}
+          name: solid-${{ matrix.phase }}-${{ matrix.U }}
           path: results/
   collect:
     needs: compute
