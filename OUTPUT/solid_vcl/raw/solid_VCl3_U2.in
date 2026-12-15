@@ -1,0 +1,66 @@
+&CONTROL
+   calculation      = 'relax'
+   nstep            = 100
+   tstress          = .true.
+   tprnfor          = .true.
+   outdir           = './tmp_solid_VCl3_U2'
+   prefix           = 'solid_VCl3_U2'
+   max_seconds      = 17000
+   etot_conv_thr    = 0.0001
+   forc_conv_thr    = 0.004
+   pseudo_dir       = '/home/runner/work/MXn/MXn/ENV/pseudo'
+/
+&SYSTEM
+   ecutwfc          = 45
+   ecutrho          = 360
+   occupations      = 'smearing'
+   degauss          = 0.005
+   smearing         = 'gaussian'
+   nspin            = 2
+   vdw_corr         = 'dft-d3'
+   starting_magnetization(1) = 0.0
+   starting_magnetization(2) = 2.0
+   ntyp             = 2
+   nat              = 8
+   ibrav            = 0
+/
+&ELECTRONS
+   electron_maxstep = 300
+   conv_thr         = 1e-07
+   mixing_beta      = 0.4
+/
+&IONS
+/
+&CELL
+   press_conv_thr   = 0.5
+   cell_dofree      = 'all'
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+Cl  35.45 Cl.pbe-nl-kjpaw_psl.1.0.0.UPF
+V  50.9415 V.pbe-spnl-kjpaw_psl.1.0.0.UPF
+
+K_POINTS automatic
+3 3 3  0 0 0
+
+CELL_PARAMETERS angstrom
+3.00510815113200 -5.20500000000000 0.00000000000000
+3.00510815113200 5.20500000000000 0.00000000000000
+-2.00340543408800 0.00000000000000 5.78000000000000
+
+ATOMIC_POSITIONS angstrom
+Cl  1.0017027170 1.7350000000 1.4500000000  
+Cl  -0.0000000000 -0.0000000000 4.3300000000  
+Cl  4.0068108682 0.0000000000 1.4500000000  
+Cl  3.0051081511 1.7350000000 4.3300000000  
+V  3.0051081511 1.7350000000 0.0000000000  
+V  3.0051081511 -1.7350000000 0.0000000000  
+Cl  3.0051081511 -1.7350000000 4.3300000000  
+Cl  1.0017027170 -1.7350000000 1.4500000000  
+
+
+HUBBARD {atomic}
+U V-3d 2

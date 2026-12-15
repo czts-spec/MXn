@@ -1,0 +1,23 @@
+{
+ "phase": "VCl3",
+ "U": 0.0,
+ "fixed": true,
+ "nV": 2,
+ "nCl": 6,
+ "E_Ry": -904.85554165,
+ "n_scf": 9,
+ "done": true,
+ "converged": true,
+ "mag_total": 4.0,
+ "time_s": 6581,
+ "ncores": 4,
+ "cellpar": [
+  6.0102,
+  6.0102,
+  6.1174,
+  99.4245,
+  99.4245,
+  120.0
+ ],
+ "volume_A3": 180.81671148998646
+}

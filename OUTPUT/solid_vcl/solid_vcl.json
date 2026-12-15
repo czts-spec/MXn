@@ -1,5 +1,6 @@
 {
- "VCl2": {
+ "VCl2_U0": {
+  "U": 0.0,
   "dfE_eV": -3.589,
   "corrected_eV": -4.212,
   "cellpar": [
@@ -12,20 +13,25 @@
   ],
   "vol_per_fu": 76.44,
   "M_tot": 3.0,
-  "converged": true
+  "converged": true,
+  "fixed_cell": null
  },
- "VCl3": {
-  "dfE_eV": -5.413,
-  "corrected_eV": -5.715,
-  "cellpar": null,
-  "vol_per_fu": 0.0,
+ "VCl3_U0": {
+  "U": 0.0,
+  "dfE_eV": -5.327,
+  "corrected_eV": -5.629,
+  "cellpar": [
+   6.0102,
+   6.0102,
+   6.1174,
+   99.4245,
+   99.4245,
+   120.0
+  ],
+  "vol_per_fu": 90.41,
   "M_tot": 4.0,
-  "converged": false,
-  "sublimation_DFT_eV": 2.003,
-  "sublimation_from_exp_eV": {
-   "dHf_gas_verified": -3.712,
-   "dHf_solid_secondary_-580.7kJ/mol": -6.019,
-   "implied": 2.307
-  }
+  "converged": true,
+  "fixed_cell": true,
+  "sublimation_DFT_eV": 1.917
  }
 }
