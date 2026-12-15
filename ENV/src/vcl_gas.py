@@ -20,6 +20,7 @@ def build(sp):
     elif sp == 'HCl': pos = [P(C, C, C - 0.2), P(C, C, C + 1.07)]; s = 'HCl'
     elif sp == 'O2': pos = [P(C, C, C - 0.605), P(C, C, C + 0.605)]; s = 'O2'
     elif sp == 'N2': pos = [P(C, C, C - 0.55), P(C, C, C + 0.55)]; s = 'N2'
+    elif sp == 'NH3': pos = [P(C, C, C)] + [P(C + 0.938 * math.cos(t), C + 0.938 * math.sin(t), C - 0.38) for t in (0, 2 * math.pi / 3, 4 * math.pi / 3)]; s = 'NH3'
     elif sp == 'H2O': a = math.radians(52.25); pos = [P(C, C, C), P(C + 0.97 * math.sin(a), C, C + 0.97 * math.cos(a)), P(C - 0.97 * math.sin(a), C, C + 0.97 * math.cos(a))]; s = 'OH2'
     return Atoms(s, positions=np.array(pos), cell=[L] * 3, pbc=True)
 def main():

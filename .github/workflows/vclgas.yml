@@ -11,6 +11,9 @@ on:
       extras:
         description: "include Cl, Cl2, H2, H2O, HCl, O2, N2 references (true/false)"
         default: "true"
+      jobs:
+        description: "optional JSON list of {sp,mag,U} overriding everything else"
+        default: ""
 jobs:
   plan:
     runs-on: ubuntu-latest
@@ -21,6 +24,7 @@ jobs:
         env:
           ULIST: ${{ inputs.ulist }}
           EXTRAS: ${{ inputs.extras }}
+          JOBS: ${{ inputs.jobs }}
         run: |
           python3 -c "
           import json,os
@@ -32,6 +36,7 @@ jobs:
               inc+=[{'sp':'VCl3','mag':m,'U':U} for m in (0,2,4)]
               inc+=[{'sp':'VCl4','mag':m,'U':U} for m in (1,3)]
           if os.environ['EXTRAS']=='true': inc+=[{'sp':'Cl','mag':1,'U':0},{'sp':'Cl2','mag':0,'U':0},{'sp':'H2','mag':0,'U':0},{'sp':'H2O','mag':0,'U':0},{'sp':'HCl','mag':0,'U':0},{'sp':'O2','mag':2,'U':0},{'sp':'N2','mag':0,'U':0}]
+          if os.environ.get('JOBS','').strip(): inc=json.loads(os.environ['JOBS'])
           print('matrix='+json.dumps({'include':inc}))
           " >> "$GITHUB_OUTPUT"
   compute:
