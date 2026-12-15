@@ -1,0 +1,13 @@
+{
+ "sp": "NH3",
+ "mag": 0,
+ "U": 0.0,
+ "E_Ry": -31.79519246,
+ "E_D3_Ry": -4.262e-05,
+ "mag_final": null,
+ "n_scf": 4,
+ "done": true,
+ "converged": true,
+ "time_s": 122,
+ "ncores": 4
+}
