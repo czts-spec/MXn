@@ -16,8 +16,9 @@ jobs:
       - name: rebuild index.json (metadata only, no text)
         run: |
           python3 KB/tools/kb.py build
+          python3 KB/tools/kb.py index
           git config user.name github-actions && git config user.email actions@github.com
-          git add KB/index.json
+          git add KB/index.json KB/INDEX.md
           git commit -m "kb: index.json" || echo "no change"
           git pull --rebase || true
           git push || true

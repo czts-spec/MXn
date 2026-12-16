@@ -1,0 +1,13 @@
+# Self-organization in precipitation reactions far from the equilibrium
+
+**Nakouzi, Steinbock** · 2016 · Science Advances 2, e1601144 · [DOI](https://doi.org/10.1126/sciadv.1601144)
+
+PDF: [nakouzi2016.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/oscillation%20reaction/nakouzi2016.pdf) · Релевантность: ★★★☆☆ · Глубина чтения: *abstract*
+
+## О чём
+Четыре класса осаждения вдали от равновесия: химические сады, биоморфы, полосы Лизеганга, фронты; структуры остаются навсегда (в отличие от диссипативных).
+
+## Зачем проекту
+Прецедент «постоянная структура, записанная динамикой» — ближе к нашей цели, чем БЖ-волны.
+
+Проверить цитату: `python3 KB/tools/kb.py find "слово" -d nakouzi2016-precipitation`

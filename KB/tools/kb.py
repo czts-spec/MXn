@@ -4,6 +4,7 @@
   python3 KB/tools/kb.py find "regex" [-d ID] [-n 5] [-w 160]   # search cache, prints id:page: context
   python3 KB/tools/kb.py page ID PAGE     # print one page (for verifying a claim)
   python3 KB/tools/kb.py check            # every PDF has a card, every card has a PDF
+  python3 KB/tools/kb.py index            # regenerate KB/INDEX.md from the cards (sorted by relevance)
 Full text is NOT committed (copyright): rebuilt on demand from Inbox/refDoc by `build` (~1 min, pdftotext).
 """
 import os, re, sys, json, subprocess, argparse, hashlib
@@ -75,6 +76,29 @@ def find(a):
 def page(a):
     print(pages_of(a.id)[a.page - 1])
 
+def index(_a):
+    star = lambda n: '★' * n + '☆' * (5 - n)
+    rows = []
+    for i, c in cards().items():
+        txt = open(os.path.join(KB, 'cards', c['_file']), encoding='utf-8').read()
+        m = re.search(r'## О чём\n(.*?)(\n\n|\n##|$)', txt, re.S)
+        if m: one = m.group(1)
+        else:
+            body = txt.split('---', 2)[-1]
+            one = next((l for l in body.splitlines() if l.strip() and not l.startswith('#')), '')
+        one = re.sub(r'\s+', ' ', one).split('. ')[0].rstrip('.')[:150].replace('|', '/')
+        try: rel = int(c.get('relevance', 0))
+        except ValueError: rel = 0
+        rows.append((-rel, str(c.get('year', '')), i, c.get('topics', '').strip('[]'), one))
+    rows.sort()
+    out = ['# INDEX — все источники, по релевантности', '',
+           '[← KB](README.md) · Файл генерируется: `python3 KB/tools/kb.py index` (CI делает это сам). ★5 — читать первым, ★0 — не относится к проекту. Номера страниц в карточках = страницы PDF.', '',
+           f'Всего карточек: {len(rows)}.', '', '| ★ | Карточка | Год | Темы | В одну фразу |', '|---|---|---|---|---|']
+    for r, y, i, t, one in rows:
+        out.append(f'| {star(-r)} | [{i}](cards/{i}.md) | {y} | {t} | {one} |')
+    open(os.path.join(KB, 'INDEX.md'), 'w', encoding='utf-8').write('\n'.join(out) + '\n')
+    print('INDEX.md:', len(rows), 'cards')
+
 def check(_a):
     cs = cards(); have = {c.get('pdf') for c in cs.values()}
     miss = [p for p in pdfs() if p not in have]
@@ -84,7 +108,7 @@ def check(_a):
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest='cmd', required=True)
-    sp.add_parser('build'); sp.add_parser('check')
+    sp.add_parser('build'); sp.add_parser('check'); sp.add_parser('index')
     f = sp.add_parser('find'); f.add_argument('pattern'); f.add_argument('-d'); f.add_argument('-n', type=int, default=5); f.add_argument('-w', type=int, default=160)
     p = sp.add_parser('page'); p.add_argument('id'); p.add_argument('page', type=int)
-    a = ap.parse_args(); {'build': build, 'find': find, 'page': page, 'check': check}[a.cmd](a)
+    a = ap.parse_args(); {'build': build, 'find': find, 'page': page, 'check': check, 'index': index}[a.cmd](a)
