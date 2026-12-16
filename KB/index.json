@@ -149,6 +149,46 @@
   "pages": 12,
   "chars": 77774
  },
+ "lu2019-arxiv": {
+  "pdf": "Inbox/refDoc/_duplicates/1901.05212v1.pdf",
+  "pages": 24,
+  "chars": 27074
+ },
+ "budroni2024-geo-copy": {
+  "pdf": "Inbox/refDoc/_duplicates/Exploring Gas Evolution Oscillators -  Mechanisms and ApplicationsCPHC-26-e202400841.pdf",
+  "pages": 9,
+  "chars": 61349
+ },
+ "yue2024-copy": {
+  "pdf": "Inbox/refDoc/_duplicates/One-step-gas-phase-syntheses-of-few-layered-single-phase-Ti2NCl2-and-Ti2CCl2-MXenes-with.pdf",
+  "pages": 10,
+  "chars": 61667
+ },
+ "lu2019-accepted": {
+  "pdf": "Inbox/refDoc/_duplicates/lu2019.pdf",
+  "pages": 23,
+  "chars": 94987
+ },
+ "sobolev2026-halide-perovskite": {
+  "pdf": "Inbox/refDoc/cl-terminations/2610.12771v1.pdf",
+  "pages": 63,
+  "chars": 162321
+ },
+ "lu2019-nanoscale": {
+  "pdf": "Inbox/refDoc/cl-terminations/c9na00324j.pdf",
+  "pages": 7,
+  "chars": 38695
+ },
+ "ojeda2000-rough-interfaces": {
+  "pdf": "Inbox/refDoc/cvd-growth-models/Dynamics of rough interfaces in Chemical Vapor Deposition0003155v1.pdf",
+  "pages": 6,
+  "chars": 35736
+ },
+ "walgraef2013-self-assembly-cvd": {
+  "pdf": "Inbox/refDoc/cvd-growth-models/Self-Assembled Nanostructure Formation in Chemical Vapor Deposition1307.5744v1.pdf",
+  "pages": 17,
+  "chars": 81841
+ },
  "li2020-copy": {
   "pdf": "Inbox/refDoc/li2020.pdf",
   "pages": 8,
@@ -159,10 +199,40 @@
   "pages": 18,
   "chars": 116834
  },
+ "jin2022-nitridene": {
+  "pdf": "Inbox/refDoc/nitride-2d/MXene Analogue - A 2D Nitridene Solid Solution for High‐Rate HydrogenANIE-61-0.pdf",
+  "pages": 9,
+  "chars": 46055
+ },
  "ngozichukwu2025-si": {
   "pdf": "Inbox/refDoc/nn5c14516_si_001.pdf",
   "pages": 13,
   "chars": 6431
+ },
+ "ahmed2025-mxene-apps": {
+  "pdf": "Inbox/refDoc/offtopic/Exploring the potential of MXenes in advancedRA-015-D5RA04498G.pdf",
+  "pages": 53,
+  "chars": 321451
+ },
+ "alagarsamy2025-biomed": {
+  "pdf": "Inbox/refDoc/offtopic/MXenes as emerging materials to repair electroactive tissues and organsmain.pdf",
+  "pages": 27,
+  "chars": 239940
+ },
+ "wei2026-ammonia-composting": {
+  "pdf": "Inbox/refDoc/offtopic/Physics-informed and event-aware forecasting of ammonia emissions in aerobic chicken2611.18614v1.pdf",
+  "pages": 70,
+  "chars": 161056
+ },
+ "xing2016-sn-zno-sensor": {
+  "pdf": "Inbox/refDoc/offtopic/Sn掺杂ZnO薄膜的室温气敏性能及其气敏机理aps.65.097302.pdf",
+  "pages": 8,
+  "chars": 35941
+ },
+ "lu2022-biosensing": {
+  "pdf": "Inbox/refDoc/offtopic/biosensors-12-00820.pdf",
+  "pages": 28,
+  "chars": 277463
  },
  "bofill2023-field": {
   "pdf": "Inbox/refDoc/oscillation reaction/A-catastrophe-theory-based-model-for-optimal-control-of-chemical-reactions-by-means-of-oriented.pdf",
@@ -234,6 +304,36 @@
   "pages": 20,
   "chars": 85034
  },
+ "us6846769-v-imido": {
+  "pdf": "Inbox/refDoc/patents/6846769.pdf",
+  "pages": 12,
+  "chars": 0
+ },
+ "us12393816-rfid-mxene": {
+  "pdf": "Inbox/refDoc/patents/US12393816.pdf",
+  "pages": 9,
+  "chars": 0
+ },
+ "us11866597-mxene-ink": {
+  "pdf": "Inbox/refDoc/patents/us11866597.pdf",
+  "pages": 36,
+  "chars": 0
+ },
+ "us11942639-electrochem-mxene": {
+  "pdf": "Inbox/refDoc/patents/us11942639.pdf",
+  "pages": 43,
+  "chars": 0
+ },
+ "us12668897-mxene-coils": {
+  "pdf": "Inbox/refDoc/patents/us12668897.pdf",
+  "pages": 20,
+  "chars": 0
+ },
+ "us12790542-nitride-mxene-qd": {
+  "pdf": "Inbox/refDoc/patents/us12790542.pdf",
+  "pages": 13,
+  "chars": 0
+ },
  "yue2024-gasphase": {
   "pdf": "Inbox/refDoc/s41467-024-54815-9.pdf",
   "pages": 10,
@@ -243,5 +343,55 @@
   "pdf": "Inbox/refDoc/science.add9204_sm.pdf",
   "pages": 57,
   "chars": 58484
+ },
+ "ohare1999-vsi2": {
+  "pdf": "Inbox/refDoc/thermochem/10.1006@jcht.1999.0579.pdf",
+  "pages": 12,
+  "chars": 35444
+ },
+ "hildenbrand2008-vcl-gas": {
+  "pdf": "Inbox/refDoc/thermochem/Thermochemistry of the Gaseous Vanadium Chlorides VCl, VCl2, VCl3, and VCl4hildenbrand2008.pdf",
+  "pages": 6,
+  "chars": 44609
+ },
+ "caffrey2018-mixed-terminations": {
+  "pdf": "Inbox/refDoc/v-based/1807.01596v1.pdf",
+  "pages": 13,
+  "chars": 74641
+ },
+ "deng2024-vcl3-ferroelectric": {
+  "pdf": "Inbox/refDoc/v-based/2404.13513v2.pdf",
+  "pages": 22,
+  "chars": 58129
+ },
+ "camerano2024-vcl3-orbital": {
+  "pdf": "Inbox/refDoc/v-based/2409.05056v1.pdf",
+  "pages": 8,
+  "chars": 50197
+ },
+ "ding2026-cvd-v2c": {
+  "pdf": "Inbox/refDoc/v-based/CVD-grown-phase-pure-V-sub-2-sub-C-nanosheets-with-pseudocapacitive-behavior-for-fast-and.pdf",
+  "pages": 12,
+  "chars": 61170
+ },
+ "champagne2018-v2c": {
+  "pdf": "Inbox/refDoc/v-based/Electronic and vibrational properties of V2C-based MXenes1710.07062v2.pdf",
+  "pages": 26,
+  "chars": 61220
+ },
+ "aissani2021-vn-films": {
+  "pdf": "Inbox/refDoc/v-based/M_s10853-021-06393-0.pdf",
+  "pages": 19,
+  "chars": 70703
+ },
+ "simonenko2022-ti2-xvxc": {
+  "pdf": "Inbox/refDoc/v-based/S0036023622050187.pdf",
+  "pages": 11,
+  "chars": 49297
+ },
+ "zhang2022-v2ctx-composites": {
+  "pdf": "Inbox/refDoc/v-based/The-multiple-synthesis-of-layered-V2CTx-MXene-composites-with-enhanced-electrochemical-properties.pdf",
+  "pages": 13,
+  "chars": 71650
  }
 }
