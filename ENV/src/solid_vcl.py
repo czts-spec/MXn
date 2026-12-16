@@ -41,7 +41,7 @@ def main():
     A = ap.parse_args(); os.makedirs(A.out, exist_ok=True); label = f'solid_{A.phase}_U{A.U:g}'
     from ase.build import bulk
     at = {'VCl2': vcl2, 'VCl3': vcl3, 'Vbcc': lambda: bulk('V', 'bcc', a=2.97)}[A.phase]()
-    dmin = min(at.get_distances(i, [j for j in range(len(at)) if j != i], mic=True).min() for i in range(len(at)))
+    dmin = min(at.get_distances(i, [j for j in range(len(at)) if j != i], mic=True).min() for i in range(len(at))) if len(at) > 1 else float('nan')
     nV = sum(s == 'V' for s in at.get_chemical_symbols()); nCl = len(at) - nV
     print(label, len(at), 'atoms', f'V{nV}Cl{nCl}', 'cell', at.cell.cellpar().round(2).tolist(), 'min dist %.2f A' % dmin, flush=True)
     if A.dry: return
@@ -52,6 +52,7 @@ def main():
            'system': {'ecutwfc': 45, 'ecutrho': 360, 'occupations': 'smearing', 'smearing': ('mv' if metal else 'gaussian'), 'degauss': (0.02 if metal else 0.005), 'vdw_corr': 'dft-d3'},
            'electrons': {'conv_thr': 1e-7, 'mixing_beta': 0.4, 'electron_maxstep': 300}, 'ions': {}, 'cell': {'press_conv_thr': 0.5, 'cell_dofree': 'all'}}
     if not metal: inp['system']['nspin'] = 2
+    if A.phase == 'VCl2' and not A.fixed: inp['system']['nosym'] = True   # vc-relax of the FM hexagonal cell trips QE 'not orthogonal operation' otherwise
     with open(f'{label}.in', 'w') as f: write(f, at, format='espresso-in', input_data=inp, pseudopotentials={e: UPF[e] for e in sorted(set(at.get_chemical_symbols()))}, kpts=k)
     if A.U > 0:
         with open(f'{label}.in', 'a') as f: f.write('\nHUBBARD {atomic}\nU V-3d %g\n' % A.U)
