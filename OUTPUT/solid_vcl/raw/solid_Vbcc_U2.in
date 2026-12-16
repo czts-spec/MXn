@@ -1,0 +1,55 @@
+&CONTROL
+   calculation      = 'vc-relax'
+   nstep            = 100
+   tstress          = .true.
+   tprnfor          = .true.
+   outdir           = './tmp_solid_Vbcc_U2'
+   prefix           = 'solid_Vbcc_U2'
+   max_seconds      = 17000
+   etot_conv_thr    = 0.0001
+   forc_conv_thr    = 0.004
+   pseudo_dir       = '/home/runner/work/MXn/MXn/ENV/pseudo'
+/
+&SYSTEM
+   ecutwfc          = 45
+   ecutrho          = 360
+   occupations      = 'smearing'
+   degauss          = 0.02
+   smearing         = 'mv'
+   vdw_corr         = 'dft-d3'
+   ntyp             = 1
+   nat              = 1
+   ibrav            = 0
+/
+&ELECTRONS
+   electron_maxstep = 300
+   conv_thr         = 1e-07
+   mixing_beta      = 0.4
+/
+&IONS
+/
+&CELL
+   press_conv_thr   = 0.5
+   cell_dofree      = 'all'
+/
+&FCP
+/
+&RISM
+/
+ATOMIC_SPECIES
+V 50.9415 V.pbe-spnl-kjpaw_psl.1.0.0.UPF
+
+K_POINTS automatic
+12 12 12  0 0 0
+
+CELL_PARAMETERS angstrom
+-1.48500000000000 1.48500000000000 1.48500000000000
+1.48500000000000 -1.48500000000000 1.48500000000000
+1.48500000000000 1.48500000000000 -1.48500000000000
+
+ATOMIC_POSITIONS angstrom
+V 0.0000000000 0.0000000000 0.0000000000  
+
+
+HUBBARD {atomic}
+U V-3d 2

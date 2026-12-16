@@ -1,0 +1,15 @@
+{
+ "phase": "Vbcc",
+ "U": 2.0,
+ "fixed": false,
+ "nV": 1,
+ "nCl": 0,
+ "E_Ry": -213.87231682,
+ "n_scf": 5,
+ "done": false,
+ "converged": true,
+ "mag_total": null,
+ "time_s": 36,
+ "ncores": 4,
+ "read_error": "((2, 0), 72)"
+}

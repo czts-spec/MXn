@@ -4,12 +4,12 @@
  "fixed": false,
  "nV": 1,
  "nCl": 2,
- "E_Ry": -372.90942512,
- "n_scf": 10,
- "done": false,
+ "E_Ry": -372.89915363,
+ "n_scf": 2,
+ "done": true,
  "converged": false,
  "mag_total": 3.0,
- "time_s": 1279,
+ "time_s": 5246,
  "ncores": 4,
- "read_error": "((2, 0), 40)"
+ "read_error": ""
 }

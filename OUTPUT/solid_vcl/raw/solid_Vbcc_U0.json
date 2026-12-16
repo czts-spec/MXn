@@ -1,0 +1,23 @@
+{
+ "phase": "Vbcc",
+ "U": 0.0,
+ "fixed": false,
+ "nV": 1,
+ "nCl": 0,
+ "E_Ry": -214.05538206,
+ "n_scf": 100,
+ "done": true,
+ "converged": true,
+ "mag_total": null,
+ "time_s": 467,
+ "ncores": 4,
+ "cellpar": [
+  2.5647,
+  2.5647,
+  2.5647,
+  109.4712,
+  109.4712,
+  109.4712
+ ],
+ "volume_A3": 12.986801106832267
+}

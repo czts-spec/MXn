@@ -13,6 +13,7 @@
 &SYSTEM
    ecutwfc          = 45
    ecutrho          = 360
+   nosym            = .true.
    occupations      = 'smearing'
    degauss          = 0.005
    smearing         = 'gaussian'
