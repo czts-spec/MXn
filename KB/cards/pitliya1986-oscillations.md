@@ -4,7 +4,7 @@ title: "Oscillations in Chemical Systems (Substrate – Acetyl Acetone)"
 year: 1986
 venue: "Z. phys. Chemie 267, 1029"
 doi: ""
-pdf: "Inbox/refDoc/oscillation reaction/Oscillations-in-Chemical-Systems.pdf"
+pdf: "Inbox/refDoc/oscillations/Oscillations-in-Chemical-Systems.pdf"
 topics: [oscillations]
 relevance: 1
 read: "abstract"
@@ -13,7 +13,7 @@ read: "abstract"
 
 **Pitliya, Bakore** · 1986 · Z. phys. Chemie 267, 1029
 
-PDF: [Oscillations-in-Chemical-Systems.pdf](../../Inbox/refDoc/oscillation%20reaction/Oscillations-in-Chemical-Systems.pdf) · Релевантность: ★☆☆☆☆ · Глубина чтения: *abstract*
+PDF: [Oscillations-in-Chemical-Systems.pdf](../../Inbox/refDoc/oscillations/Oscillations-in-Chemical-Systems.pdf) · Релевантность: ★☆☆☆☆ · Глубина чтения: *abstract*
 
 ## О чём
 БЖ-тип осцилляции с ацетилацетоном; Mn(II) vs Ce(III), роль уксусной кислоты.

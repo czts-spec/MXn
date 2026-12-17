@@ -2,7 +2,7 @@
 
 **Sakai, Nakanishi, Fukami, Nakato** · 2002 · Chemistry Letters
 
-PDF: [sakai2002.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/oscillation%20reaction/sakai2002.pdf) · Релевантность: ★★★★★ · Глубина чтения: *full (2 стр.)*
+PDF: [sakai2002.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/oscillations/sakai2002.pdf) · Релевантность: ★★★★★ · Глубина чтения: *full (2 стр.)*
 
 ## О чём
 Осцилляции тока при совместном электроосаждении Cu и Sn (0.6 M H2SO4 + катионное ПАВ) порождают нанометровые чередующиеся слои металл / сплав.

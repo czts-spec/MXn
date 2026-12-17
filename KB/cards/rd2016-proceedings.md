@@ -4,7 +4,7 @@ title: "Proceedings of the Scientific-Practical Conference «Research and Develo
 year: 2017
 venue: "Springer"
 doi: "10.1007/978-3-319-62870-7"
-pdf: "Inbox/refDoc/ISP/978-3-319-62870-7.pdf"
+pdf: "Inbox/refDoc/plasma-cvd/978-3-319-62870-7.pdf"
 topics: [plasma-cvd, chlorides, non-relevant]
 relevance: 3
 read: "targeted (гл. 471–481)"
@@ -13,7 +13,7 @@ read: "targeted (гл. 471–481)"
 
 **Anisimov и др. (ред.)** · 2017 · Springer · [DOI](https://doi.org/10.1007/978-3-319-62870-7)
 
-PDF: [978-3-319-62870-7.pdf](../../Inbox/refDoc/ISP/978-3-319-62870-7.pdf) · Релевантность: ★★★☆☆ · Глубина чтения: *targeted (гл. 471–481)*
+PDF: [978-3-319-62870-7.pdf](../../Inbox/refDoc/plasma-cvd/978-3-319-62870-7.pdf) · Релевантность: ★★★☆☆ · Глубина чтения: *targeted (гл. 471–481)*
 
 ## О чём
 Сборник российской конференции: ~76 коротких глав по самым разным темам. Для проекта значима одна глава (PDF-стр. 471–481): синтез нанопорошков TiN/TiCN/TiC из паров TiCl4 в H2–N2 плазме.

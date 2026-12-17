@@ -1,5 +1,5 @@
 # GEMINI (вложения) · G1 · закрывает G-02
-Вложение: Inbox/refDoc/science.add9204_sm.pdf (Wang et al., Science 2023, Supplementary Materials, 56 стр.).
+Вложение: Inbox/refDoc/nitride-mxene/science.add9204_sm.pdf (Wang et al., Science 2023, Supplementary Materials, 56 стр.).
 
 ```
 Контекст (1 абзац): проект — рост плёнки V–N MXene (V2N-типа, Cl/O/F-терминированной) снизу вверх на подложке из газовой фазы; аналог — CVD Ti2NCl2 из Ti-фольги + TiCl4 + N2 (Wang, Talapin, Science 2023).

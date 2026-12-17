@@ -4,7 +4,7 @@ title: "Electrochemical characterization of Ti3C2T MXene prepared via a molten s
 year: 2023
 venue: "Electrochemistry Communications 148, 107453"
 doi: "10.1016/j.elecom.2023.107453"
-pdf: "Inbox/refDoc/Electrochemical characterization of Ti3C2T MXene prepared.pdf"
+pdf: "Inbox/refDoc/mxene-synthesis/Electrochemical characterization of Ti3C2T MXene prepared.pdf"
 topics: [energy-applications, molten-salt]
 relevance: 1
 read: "abstract"
@@ -13,7 +13,7 @@ read: "abstract"
 
 **Liu, Raymundo-Piñero, Taberna, Simon** · 2023 · Electrochemistry Communications 148, 107453 · [DOI](https://doi.org/10.1016/j.elecom.2023.107453)
 
-PDF: [Electrochemical characterization of Ti3C2T MXene prepared.pdf](../../Inbox/refDoc/Electrochemical%20characterization%20of%20Ti3C2T%20MXene%20prepared.pdf) · Релевантность: ★☆☆☆☆ · Глубина чтения: *abstract*
+PDF: [Electrochemical characterization of Ti3C2T MXene prepared.pdf](../../Inbox/refDoc/mxene-synthesis/Electrochemical%20characterization%20of%20Ti3C2T%20MXene%20prepared.pdf) · Релевантность: ★☆☆☆☆ · Глубина чтения: *abstract*
 
 ## О чём
 Электрохимия Ti3C2T (Cl-терминация из расплава) в ацетонитрильном электролите.

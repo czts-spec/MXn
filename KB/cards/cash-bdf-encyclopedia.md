@@ -4,7 +4,7 @@ title: "Фрагмент Encyclopedia of Applied and Computational Mathematics (
 year: 2015
 venue: "Springer, ISBN-DOI 10.1007/978-3-540-70529-1"
 doi: "10.1007/978-3-540-70529-1"
-pdf: "Inbox/refDoc/oscillation reaction/adamatzky2015.pdf"
+pdf: "Inbox/refDoc/oscillations/adamatzky2015.pdf"
 topics: [numerics, oscillations]
 relevance: 3
 read: "skim"
@@ -13,7 +13,7 @@ read: "skim"
 
 **(Cash — BDF; Adamatzky — по имени файла)** · 2015 · Springer, ISBN-DOI 10.1007/978-3-540-70529-1 · [DOI](https://doi.org/10.1007/978-3-540-70529-1)
 
-PDF: [adamatzky2015.pdf](../../Inbox/refDoc/oscillation%20reaction/adamatzky2015.pdf) · Релевантность: ★★★☆☆ · Глубина чтения: *skim*
+PDF: [adamatzky2015.pdf](../../Inbox/refDoc/oscillations/adamatzky2015.pdf) · Релевантность: ★★★☆☆ · Глубина чтения: *skim*
 
 ## О чём
 71 страница энциклопедических статей: BDF для жёстких ОДУ, БЖ-реакция, bidomain и др.

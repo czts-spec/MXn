@@ -4,7 +4,7 @@ title: "One-step gas-phase syntheses of few-layered single-phase Ti2NCl2 and Ti2
 year: 2024
 venue: "Nature Communications"
 doi: "10.1038/s41467-024-54815-9"
-pdf: "Inbox/refDoc/s41467-024-54815-9.pdf"
+pdf: "Inbox/refDoc/nitride-mxene/s41467-024-54815-9.pdf"
 topics: [nitride-mxene, cvd-bottom-up]
 relevance: 5
 read: "targeted"
@@ -13,7 +13,7 @@ read: "targeted"
 
 **Yue, Xiang, Zheng, Zhu, Wei, Yang, Shi, Dong, Ding, Chen, …** · 2024 · Nature Communications · [DOI](https://doi.org/10.1038/s41467-024-54815-9)
 
-PDF: [s41467-024-54815-9.pdf](../../Inbox/refDoc/s41467-024-54815-9.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
+PDF: [s41467-024-54815-9.pdf](../../Inbox/refDoc/nitride-mxene/s41467-024-54815-9.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
 
 ## О чём
 Одностадийный газофазный синтез Ti2NCl2 и Ti2CCl2: активационная секция отделена от зоны синтеза; пути реакций, механизм, деградация, Li-ёмкость.

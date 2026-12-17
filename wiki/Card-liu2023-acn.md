@@ -2,7 +2,7 @@
 
 **Liu, Raymundo-Piñero, Taberna, Simon** · 2023 · Electrochemistry Communications 148, 107453 · [DOI](https://doi.org/10.1016/j.elecom.2023.107453)
 
-PDF: [Electrochemical characterization of Ti3C2T MXene prepared.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/Electrochemical%20characterization%20of%20Ti3C2T%20MXene%20prepared.pdf) · Релевантность: ★☆☆☆☆ · Глубина чтения: *abstract*
+PDF: [Electrochemical characterization of Ti3C2T MXene prepared.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/mxene-synthesis/Electrochemical%20characterization%20of%20Ti3C2T%20MXene%20prepared.pdf) · Релевантность: ★☆☆☆☆ · Глубина чтения: *abstract*
 
 ## О чём
 Электрохимия Ti3C2T (Cl-терминация из расплава) в ацетонитрильном электролите.

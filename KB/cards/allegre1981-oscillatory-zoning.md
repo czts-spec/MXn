@@ -4,7 +4,7 @@ title: "Oscillatory zoning: a pathological case of crystal growth"
 year: 1981
 venue: "Nature 294, 223–228"
 doi: "10.1038/294223a0"
-pdf: "Inbox/refDoc/10.1038294223a0.pdf"
+pdf: "Inbox/refDoc/oscillations/10.1038294223a0.pdf"
 topics: [oscillations, self-organization, crystal-growth, state-machine]
 relevance: 5
 read: "abstract (скан, текстового слоя нет)"
@@ -13,7 +13,7 @@ read: "abstract (скан, текстового слоя нет)"
 
 **Allègre, Provost, Jaupart** · 1981 · Nature 294, 223–228 · [DOI](https://doi.org/10.1038/294223a0)
 
-PDF: [10.1038294223a0.pdf](../../Inbox/refDoc/10.1038294223a0.pdf) · Релевантность: ★★★★★ · Глубина чтения: *abstract (скан, текстового слоя нет)*
+PDF: [10.1038294223a0.pdf](../../Inbox/refDoc/oscillations/10.1038294223a0.pdf) · Релевантность: ★★★★★ · Глубина чтения: *abstract (скан, текстового слоя нет)*
 
 ## О чём
 Теория осцилляторной зональности плагиоклазов: связь кинетики границы кристалла с диффузией компонентов в расплаве.

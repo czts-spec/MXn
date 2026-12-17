@@ -4,7 +4,7 @@ title: "From structural ceramics to 2D materials with multi-applications: A revi
 year: 2021
 venue: "J. Adv. Ceram. 10(6), 1194–1242"
 doi: "10.1007/s40145-021-0535-5"
-pdf: "Inbox/refDoc/From structural ceramics to 2D materials with multi-applications A review on the development from MAX phases to MXenes.pdf"
+pdf: "Inbox/refDoc/mxene-synthesis/From structural ceramics to 2D materials with multi-applications A review on the development from MAX phases to MXenes.pdf"
 topics: [max-phases, mxene-synthesis, nitride-mxene, molten-salt]
 relevance: 4
 read: "targeted"
@@ -13,7 +13,7 @@ read: "targeted"
 
 **Zhou, Liu, Li, Wang, Ying, Xia, Zhang** · 2021 · J. Adv. Ceram. 10(6), 1194–1242 · [DOI](https://doi.org/10.1007/s40145-021-0535-5)
 
-PDF: [From structural ceramics to 2D materials with multi-applications A review on the development from MAX phases to MXenes.pdf](../../Inbox/refDoc/From%20structural%20ceramics%20to%202D%20materials%20with%20multi-applications%20A%20review%20on%20the%20development%20from%20MAX%20phases%20to%20MXenes.pdf) · Релевантность: ★★★★☆ · Глубина чтения: *targeted*
+PDF: [From structural ceramics to 2D materials with multi-applications A review on the development from MAX phases to MXenes.pdf](../../Inbox/refDoc/mxene-synthesis/From%20structural%20ceramics%20to%202D%20materials%20with%20multi-applications%20A%20review%20on%20the%20development%20from%20MAX%20phases%20to%20MXenes.pdf) · Релевантность: ★★★★☆ · Глубина чтения: *targeted*
 
 ## О чём
 Широкий обзор от MAX как конструкционной керамики до MXene: синтез MAX, травление (HF, in situ HF, F-free, расплавы), деламинация, свойства, применения.

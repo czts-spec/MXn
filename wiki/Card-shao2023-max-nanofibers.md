@@ -2,7 +2,7 @@
 
 **Shao, Luo, Descamps-Mandine, Ge, Lin, Taberna, Gogotsi, Simon** · 2023 · Advanced Science · [DOI](https://doi.org/10.1002/advs.202205509)
 
-PDF: [ADVS-10-2205509.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/SPARK/ADVS-10-2205509.pdf) · Релевантность: ★★★☆☆ · Глубина чтения: *abstract*
+PDF: [ADVS-10-2205509.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/mxene-synthesis/ADVS-10-2205509.pdf) · Релевантность: ★★★☆☆ · Глубина чтения: *abstract*
 
 ## О чём
 Наноструктурированные Ti–Al–C MAX (волокна, чешуйки) для контроля морфологии MAX и итогового MXene.

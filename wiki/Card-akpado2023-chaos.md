@@ -2,7 +2,7 @@
 
 **Akpado, Monwanou** · 2023 · Int. J. Dyn. Control 11, 2614 · [DOI](https://doi.org/10.1007/s40435-022-01107-z)
 
-PDF: [Nonlinear-dynamics-adaptive-control-and-synchronization-of-a-system-modeled-by-a-chemical.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/oscillation%20reaction/Nonlinear-dynamics-adaptive-control-and-synchronization-of-a-system-modeled-by-a-chemical.pdf) · Релевантность: ★☆☆☆☆ · Глубина чтения: *abstract*
+PDF: [Nonlinear-dynamics-adaptive-control-and-synchronization-of-a-system-modeled-by-a-chemical.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/oscillations/Nonlinear-dynamics-adaptive-control-and-synchronization-of-a-system-modeled-by-a-chemical.pdf) · Релевантность: ★☆☆☆☆ · Глубина чтения: *abstract*
 
 ## О чём
 Бифуркации и маршруты к хаосу при периодическом воздействии, адаптивное управление, синхронизация, дробные производные.

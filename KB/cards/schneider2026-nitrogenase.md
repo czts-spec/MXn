@@ -4,7 +4,7 @@ title: "Trafficking of a nitrogenase FeMo-cofactor assembly intermediate"
 year: 2026
 venue: "Nature Chemical Biology"
 doi: "10.1038/s41589-026-02179-0"
-pdf: "Inbox/refDoc/oscillation reaction/Нитррогеназаs41589-026-02179-0.pdf"
+pdf: "Inbox/refDoc/oscillations/Нитррогеназаs41589-026-02179-0.pdf"
 topics: [catalysis, n2-activation, analogy]
 relevance: 2
 read: "abstract"
@@ -13,7 +13,7 @@ read: "abstract"
 
 **Schneider, Martin del Campo, Zhang, Dean, Einsle** · 2026 · Nature Chemical Biology · [DOI](https://doi.org/10.1038/s41589-026-02179-0)
 
-PDF: [Нитррогеназаs41589-026-02179-0.pdf](../../Inbox/refDoc/oscillation%20reaction/%D0%9D%D0%B8%D1%82%D1%80%D1%80%D0%BE%D0%B3%D0%B5%D0%BD%D0%B0%D0%B7%D0%B0s41589-026-02179-0.pdf) · Релевантность: ★★☆☆☆ · Глубина чтения: *abstract*
+PDF: [Нитррогеназаs41589-026-02179-0.pdf](../../Inbox/refDoc/oscillations/%D0%9D%D0%B8%D1%82%D1%80%D1%80%D0%BE%D0%B3%D0%B5%D0%BD%D0%B0%D0%B7%D0%B0s41589-026-02179-0.pdf) · Релевантность: ★★☆☆☆ · Глубина чтения: *abstract*
 
 ## О чём
 Крио-ЭМ NifEN–NifX: перенос предшественника NifB-co к матуразе и сборка FeMo-кофактора (замена апикального Fe на Mo, присоединение гомоцитрата).

@@ -4,7 +4,7 @@ title: "Comprehensive synthesis of Ti3C2Tx from MAX phase to MXene"
 year: 2024
 venue: "Nature Protocols"
 doi: "10.1038/s41596-024-00969-1"
-pdf: "Inbox/refDoc/Comprehensive-synthesis-of-Ti3C2Tx-from-MAX-phase-to-MXene.pdf"
+pdf: "Inbox/refDoc/mxene-synthesis/Comprehensive-synthesis-of-Ti3C2Tx-from-MAX-phase-to-MXene.pdf"
 topics: [mxene-synthesis]
 relevance: 2
 read: "abstract"
@@ -13,7 +13,7 @@ read: "abstract"
 
 **Downes, Shuck, McBride, Busa, Gogotsi** · 2024 · Nature Protocols · [DOI](https://doi.org/10.1038/s41596-024-00969-1)
 
-PDF: [Comprehensive-synthesis-of-Ti3C2Tx-from-MAX-phase-to-MXene.pdf](../../Inbox/refDoc/Comprehensive-synthesis-of-Ti3C2Tx-from-MAX-phase-to-MXene.pdf) · Релевантность: ★★☆☆☆ · Глубина чтения: *abstract*
+PDF: [Comprehensive-synthesis-of-Ti3C2Tx-from-MAX-phase-to-MXene.pdf](../../Inbox/refDoc/mxene-synthesis/Comprehensive-synthesis-of-Ti3C2Tx-from-MAX-phase-to-MXene.pdf) · Релевантность: ★★☆☆☆ · Глубина чтения: *abstract*
 
 ## О чём
 Пошаговый протокол: синтез Ti3AlC2, мокрое травление HF/HCl, три способа деламинации до однослойных чешуек.

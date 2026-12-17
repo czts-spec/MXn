@@ -4,7 +4,7 @@ title: "Chemical bonding and electronic-structure in MAX phases as viewed by X-r
 year: 2017
 venue: "Thin Solid Films 621, 108–130"
 doi: "10.1016/j.tsf.2016.11.005"
-pdf: "Inbox/refDoc/1612.04398v1.pdf"
+pdf: "Inbox/refDoc/max-phases/1612.04398v1.pdf"
 topics: [max-phases, nitride-mxene, dft-bonding]
 relevance: 4
 read: "abstract+skim"
@@ -13,7 +13,7 @@ read: "abstract+skim"
 
 **Magnuson, Mattesini** · 2017 · Thin Solid Films 621, 108–130 · [DOI](https://doi.org/10.1016/j.tsf.2016.11.005)
 
-PDF: [1612.04398v1.pdf](../../Inbox/refDoc/1612.04398v1.pdf) · Релевантность: ★★★★☆ · Глубина чтения: *abstract+skim*
+PDF: [1612.04398v1.pdf](../../Inbox/refDoc/max-phases/1612.04398v1.pdf) · Релевантность: ★★★★☆ · Глубина чтения: *abstract+skim*
 
 ## О чём
 Критический обзор связи M–X и M–A в MAX (карбиды и нитриды) по рентгеновской спектроскопии и DFT: проводимость, упругость, магнетизм в сравнении с бинарными MX.

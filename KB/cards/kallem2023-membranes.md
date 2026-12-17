@@ -4,7 +4,7 @@ title: "Zwitterion-Grafted 2D MXene (Ti3C2TX) Nanocomposite Membranes with Impro
 year: 2023
 venue: "ACS Appl. Nano Mater. 6, 607"
 doi: "10.1021/acsanm.2c04722"
-pdf: "Inbox/refDoc/ISP/Zwitterion-Grafted 2D MXene (Ti3C2TX) Nanocomposite Membranes an2c04722.pdf"
+pdf: "Inbox/refDoc/applications/Zwitterion-Grafted 2D MXene (Ti3C2TX) Nanocomposite Membranes an2c04722.pdf"
 topics: [energy-applications]
 relevance: 0
 read: "abstract"
@@ -13,7 +13,7 @@ read: "abstract"
 
 **Kallem, Elashwah, Bharath, Hegab, Hasan, Banat** · 2023 · ACS Appl. Nano Mater. 6, 607 · [DOI](https://doi.org/10.1021/acsanm.2c04722)
 
-PDF: [Zwitterion-Grafted 2D MXene (Ti3C2TX) Nanocomposite Membranes an2c04722.pdf](../../Inbox/refDoc/ISP/Zwitterion-Grafted%202D%20MXene%20%28Ti3C2TX%29%20Nanocomposite%20Membranes%20an2c04722.pdf) · Релевантность: ☆☆☆☆☆ · Глубина чтения: *abstract*
+PDF: [Zwitterion-Grafted 2D MXene (Ti3C2TX) Nanocomposite Membranes an2c04722.pdf](../../Inbox/refDoc/applications/Zwitterion-Grafted%202D%20MXene%20%28Ti3C2TX%29%20Nanocomposite%20Membranes%20an2c04722.pdf) · Релевантность: ☆☆☆☆☆ · Глубина чтения: *abstract*
 
 ## О чём
 Мембраны для очистки воды с MXene.

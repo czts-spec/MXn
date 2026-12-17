@@ -2,7 +2,7 @@
 
 **Li, Shao, Lin, Lu, …, Simon, Huang** · 2020 · Nature Materials · [DOI](https://doi.org/10.1038/s41563-020-0657-0)
 
-PDF: [A general Lewis acidic etching route for preparing.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/A%20general%20Lewis%20acidic%20etching%20route%20for%20preparing.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
+PDF: [A general Lewis acidic etching route for preparing.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/mxene-synthesis/A%20general%20Lewis%20acidic%20etching%20route%20for%20preparing.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
 
 ## О чём
 Редокс-контролируемое травление A-слоя в Lewis-кислотных расплавах (ZnCl2, CuCl2 и др.); MXene из MAX с A = Si, Zn, Ga; Cl-терминированный Ti3C2Cl2.

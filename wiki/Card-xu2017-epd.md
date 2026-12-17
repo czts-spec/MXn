@@ -2,7 +2,7 @@
 
 **Xu, Wei, Li, Ji, Klyui, Izotov, Han** · 2017 · Chem. Eng. J. (accepted manuscript) · [DOI](https://doi.org/10.1016/j.cej.2017.02.144)
 
-PDF: [MXene electrode film for supercapacitor produced by electrophoretic deposition method xu2017.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/ISP/MXene%20electrode%20film%20for%20supercapacitor%20produced%20by%20electrophoretic%20deposition%20method%20xu2017.pdf) · Релевантность: ★★☆☆☆ · Глубина чтения: *abstract*
+PDF: [MXene electrode film for supercapacitor produced by electrophoretic deposition method xu2017.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/applications/MXene%20electrode%20film%20for%20supercapacitor%20produced%20by%20electrophoretic%20deposition%20method%20xu2017.pdf) · Релевантность: ★★☆☆☆ · Глубина чтения: *abstract*
 
 ## О чём
 Электрофоретическое осаждение MXene-плёнок без связующего.

@@ -2,7 +2,7 @@
 
 **Budroni, Rossi, Wodlei, Marchettini, Lo Nostro, Rustici** · 2020 · J. Phys. Chem. C · [DOI](https://doi.org/10.1021/acs.jpcc.0c06956)
 
-PDF: [budroni2020.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/oscillation%20reaction/budroni2020.pdf) · Релевантность: ★★☆☆☆ · Глубина чтения: *abstract*
+PDF: [budroni2020.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/oscillations/budroni2020.pdf) · Релевантность: ★★☆☆☆ · Глубина чтения: *abstract*
 
 ## О чём
 Влияние специфики ионов (ряды Гофмейстера) на самоорганизующиеся химические системы.

@@ -2,7 +2,7 @@
 
 **(Nam и др.; по заголовку ACS AMI 2014/15)** · 2015 · ACS Appl. Mater. Interfaces (Just Accepted)
 
-PDF: [графена оксидwang2015.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/ISP/графена%20оксидwang2015.pdf) · Релевантность: ★☆☆☆☆ · Глубина чтения: *abstract*
+PDF: [графена оксидwang2015.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/applications/графена%20оксидwang2015.pdf) · Релевантность: ★☆☆☆☆ · Глубина чтения: *abstract*
 
 ## О чём
 ЭФО восстановленного оксида графена, твердотельный суперконденсатор.

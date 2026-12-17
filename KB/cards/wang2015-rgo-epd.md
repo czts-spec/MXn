@@ -4,7 +4,7 @@ title: "All-solid-state reduced graphene oxide supercapacitor … prepared by el
 year: 2015
 venue: "ACS Appl. Mater. Interfaces (Just Accepted)"
 doi: ""
-pdf: "Inbox/refDoc/ISP/графена оксидwang2015.pdf"
+pdf: "Inbox/refDoc/applications/графена оксидwang2015.pdf"
 topics: [film-deposition, energy-applications]
 relevance: 1
 read: "abstract"
@@ -13,7 +13,7 @@ read: "abstract"
 
 **(Nam и др.; по заголовку ACS AMI 2014/15)** · 2015 · ACS Appl. Mater. Interfaces (Just Accepted)
 
-PDF: [графена оксидwang2015.pdf](../../Inbox/refDoc/ISP/%D0%B3%D1%80%D0%B0%D1%84%D0%B5%D0%BD%D0%B0%20%D0%BE%D0%BA%D1%81%D0%B8%D0%B4wang2015.pdf) · Релевантность: ★☆☆☆☆ · Глубина чтения: *abstract*
+PDF: [графена оксидwang2015.pdf](../../Inbox/refDoc/applications/%D0%B3%D1%80%D0%B0%D1%84%D0%B5%D0%BD%D0%B0%20%D0%BE%D0%BA%D1%81%D0%B8%D0%B4wang2015.pdf) · Релевантность: ★☆☆☆☆ · Глубина чтения: *abstract*
 
 ## О чём
 ЭФО восстановленного оксида графена, твердотельный суперконденсатор.

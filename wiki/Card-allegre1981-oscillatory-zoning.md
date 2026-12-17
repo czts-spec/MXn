@@ -2,7 +2,7 @@
 
 **Allègre, Provost, Jaupart** · 1981 · Nature 294, 223–228 · [DOI](https://doi.org/10.1038/294223a0)
 
-PDF: [10.1038294223a0.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/10.1038294223a0.pdf) · Релевантность: ★★★★★ · Глубина чтения: *abstract (скан, текстового слоя нет)*
+PDF: [10.1038294223a0.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/oscillations/10.1038294223a0.pdf) · Релевантность: ★★★★★ · Глубина чтения: *abstract (скан, текстового слоя нет)*
 
 ## О чём
 Теория осцилляторной зональности плагиоклазов: связь кинетики границы кристалла с диффузией компонентов в расплаве.

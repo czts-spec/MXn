@@ -4,7 +4,7 @@ title: "Synthesis, Characterization, and Electrochemical Behavior of Layered Van
 year: 2025
 venue: "ACS Nano 19(38), 34438–34448"
 doi: "10.1021/acsnano.5c14516"
-pdf: "Inbox/refDoc/Vanadium Nitride MXenenn5c14516.pdf"
+pdf: "Inbox/refDoc/nitride-mxene/Vanadium Nitride MXenenn5c14516.pdf"
 topics: [nitride-mxene, molten-salt, v-based]
 relevance: 5
 read: "targeted"
@@ -13,7 +13,7 @@ read: "targeted"
 
 **Ngozichukwu, Kubitza, Hoagland, Birkel, Djire** · 2025 · ACS Nano 19(38), 34438–34448 · [DOI](https://doi.org/10.1021/acsnano.5c14516)
 
-PDF: [Vanadium Nitride MXenenn5c14516.pdf](../../Inbox/refDoc/Vanadium%20Nitride%20MXenenn5c14516.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
+PDF: [Vanadium Nitride MXenenn5c14516.pdf](../../Inbox/refDoc/nitride-mxene/Vanadium%20Nitride%20MXenenn5c14516.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
 
 ## О чём
 Первый V2NTx («MNene») из V2GaN методом oxygen-assisted molten salt etching; сравнение с V2CTx из V2GaC; XRD, FTIR, XPS, электрохимия в 1 M H2SO4.

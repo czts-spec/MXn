@@ -4,7 +4,7 @@ title: "Oscillation-Induced Layer-by-Layer Electrodeposition Producing Alternate
 year: 2002
 venue: "Chemistry Letters"
 doi: ""
-pdf: "Inbox/refDoc/oscillation reaction/sakai2002.pdf"
+pdf: "Inbox/refDoc/oscillations/sakai2002.pdf"
 topics: [oscillations, self-organization, state-machine]
 relevance: 5
 read: "full (2 стр.)"
@@ -13,7 +13,7 @@ read: "full (2 стр.)"
 
 **Sakai, Nakanishi, Fukami, Nakato** · 2002 · Chemistry Letters
 
-PDF: [sakai2002.pdf](../../Inbox/refDoc/oscillation%20reaction/sakai2002.pdf) · Релевантность: ★★★★★ · Глубина чтения: *full (2 стр.)*
+PDF: [sakai2002.pdf](../../Inbox/refDoc/oscillations/sakai2002.pdf) · Релевантность: ★★★★★ · Глубина чтения: *full (2 стр.)*
 
 ## О чём
 Осцилляции тока при совместном электроосаждении Cu и Sn (0.6 M H2SO4 + катионное ПАВ) порождают нанометровые чередующиеся слои металл / сплав.

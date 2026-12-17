@@ -4,7 +4,7 @@ title: "Application of an integrated CFD model to the metallic nanoparticle prod
 year: 2013
 venue: "EUCASS (5th)"
 doi: ""
-pdf: "Inbox/refDoc/ISP/p653.pdf"
+pdf: "Inbox/refDoc/plasma-cvd/p653.pdf"
 topics: [plasma-cvd, reactor-modeling]
 relevance: 3
 read: "abstract"
@@ -13,7 +13,7 @@ read: "abstract"
 
 **Lopes, Proulx, Gouriet, Rambaud** · 2013 · EUCASS (5th)
 
-PDF: [p653.pdf](../../Inbox/refDoc/ISP/p653.pdf) · Релевантность: ★★★☆☆ · Глубина чтения: *abstract*
+PDF: [p653.pdf](../../Inbox/refDoc/plasma-cvd/p653.pdf) · Релевантность: ★★★☆☆ · Глубина чтения: *abstract*
 
 ## О чём
 Связанная модель ICP-реактора: течение плазмы + Максвелл (векторный потенциал) + траектории частиц + уравнение популяционного баланса (метод моментов) + диффузия.

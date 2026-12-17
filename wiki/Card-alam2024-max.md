@@ -2,7 +2,7 @@
 
 **Alam, Chowdhury, Khandaker, Hossain, Islam, Islam, Hasan** · 2024 · RSC Advances 14, 26995 · [DOI](https://doi.org/10.1039/d4ra03714f)
 
-PDF: [Advancements-in-MAX-phase-materials-structure-properties-and-novel-applications.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/Advancements-in-MAX-phase-materials-structure-properties-and-novel-applications.pdf) · Релевантность: ★★☆☆☆ · Глубина чтения: *abstract*
+PDF: [Advancements-in-MAX-phase-materials-structure-properties-and-novel-applications.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/max-phases/Advancements-in-MAX-phase-materials-structure-properties-and-novel-applications.pdf) · Релевантность: ★★☆☆☆ · Глубина чтения: *abstract*
 
 ## О чём
 Обзор структур MAX (single-metal, i-MAX, o-MAX), свойств (механика, тепло, электро, самозалечивание, коррозия), синтеза и применений.

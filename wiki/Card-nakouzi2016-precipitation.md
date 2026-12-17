@@ -2,7 +2,7 @@
 
 **Nakouzi, Steinbock** · 2016 · Science Advances 2, e1601144 · [DOI](https://doi.org/10.1126/sciadv.1601144)
 
-PDF: [nakouzi2016.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/oscillation%20reaction/nakouzi2016.pdf) · Релевантность: ★★★☆☆ · Глубина чтения: *abstract*
+PDF: [nakouzi2016.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/oscillations/nakouzi2016.pdf) · Релевантность: ★★★☆☆ · Глубина чтения: *abstract*
 
 ## О чём
 Четыре класса осаждения вдали от равновесия: химические сады, биоморфы, полосы Лизеганга, фронты; структуры остаются навсегда (в отличие от диссипативных).

@@ -1,173 +1,98 @@
 {
- "lim2022-synthesis": {
-  "pdf": "Inbox/refDoc/08_Lim_FundamentalsofMXenesynthesisreview.pdf",
-  "pages": 15,
-  "chars": 137745
- },
- "allegre1981-oscillatory-zoning": {
-  "pdf": "Inbox/refDoc/10.1038294223a0.pdf",
-  "pages": 7,
-  "chars": 124
- },
  "nakouzi2016-copy": {
-  "pdf": "Inbox/refDoc/1601144.pdf",
+  "pdf": "Inbox/refDoc/_duplicates/1601144.pdf",
   "pages": 14,
   "chars": 124923
- },
- "magnuson2017-bonding": {
-  "pdf": "Inbox/refDoc/1612.04398v1.pdf",
-  "pages": 46,
-  "chars": 184942
- },
- "torii2024-si": {
-  "pdf": "Inbox/refDoc/41598_2024_63722_MOESM1_ESM.pdf",
-  "pages": 4,
-  "chars": 2635
- },
- "li2020-lewis": {
-  "pdf": "Inbox/refDoc/A general Lewis acidic etching route for preparing.pdf",
-  "pages": 8,
-  "chars": 64789
- },
- "kruger2024-moltensalt": {
-  "pdf": "Inbox/refDoc/ADVS-11-2307106.pdf",
-  "pages": 30,
-  "chars": 172656
- },
- "alam2024-max": {
-  "pdf": "Inbox/refDoc/Advancements-in-MAX-phase-materials-structure-properties-and-novel-applications.pdf",
-  "pages": 48,
-  "chars": 275110
- },
- "barsoum-amersci": {
-  "pdf": "Inbox/refDoc/AmerSci.pdf",
-  "pages": 11,
-  "chars": 64029
- },
- "downes2024-protocol": {
-  "pdf": "Inbox/refDoc/Comprehensive-synthesis-of-Ti3C2Tx-from-MAX-phase-to-MXene.pdf",
-  "pages": 35,
-  "chars": 128585
- },
- "magnuson2017-published": {
-  "pdf": "Inbox/refDoc/Critical review Chemical bonding and electronic-structure in MAX phases as viewed by X-ray spectroscopy and density functional theory.pdf",
-  "pages": 24,
-  "chars": 225579
- },
- "wang2023-arxiv": {
-  "pdf": "Inbox/refDoc/Direct synthesis and chemical vapor deposition of 2D carbide and nitride MXenes2212.08922v2.pdf",
-  "pages": 16,
-  "chars": 33606
- },
- "liu2023-acn": {
-  "pdf": "Inbox/refDoc/Electrochemical characterization of Ti3C2T MXene prepared.pdf",
-  "pages": 8,
-  "chars": 43361
- },
- "budroni2024-geo": {
-  "pdf": "Inbox/refDoc/Exploring-Gas-Evolution-Oscillators-Mechanisms-and-Applications.pdf",
-  "pages": 9,
-  "chars": 65072
- },
- "zhou2021-max-to-mxene": {
-  "pdf": "Inbox/refDoc/From structural ceramics to 2D materials with multi-applications A review on the development from MAX phases to MXenes.pdf",
-  "pages": 50,
-  "chars": 243787
- },
- "rd2016-proceedings": {
-  "pdf": "Inbox/refDoc/ISP/978-3-319-62870-7.pdf",
-  "pages": 716,
-  "chars": 1685975
- },
- "zang2020-capacitance": {
-  "pdf": "Inbox/refDoc/ISP/Enhancing Capacitance Performance of Ti3C2Txzang2020.pdf",
-  "pages": 25,
-  "chars": 174660
- },
- "xu2017-epd": {
-  "pdf": "Inbox/refDoc/ISP/MXene electrode film for supercapacitor produced by electrophoretic deposition method xu2017.pdf",
-  "pages": 43,
-  "chars": 58152
- },
- "otgonbayar2023-supercap": {
-  "pdf": "Inbox/refDoc/ISP/Recent Advances in Two-Dimensional MXene nanomaterials-13-00919O.pdf",
-  "pages": 40,
-  "chars": 332809
- },
- "kallem2023-membranes": {
-  "pdf": "Inbox/refDoc/ISP/Zwitterion-Grafted 2D MXene (Ti3C2TX) Nanocomposite Membranes an2c04722.pdf",
-  "pages": 16,
-  "chars": 96388
- },
- "lopes-icp-cfd": {
-  "pdf": "Inbox/refDoc/ISP/p653.pdf",
-  "pages": 13,
-  "chars": 52156
- },
- "wang2015-rgo-epd": {
-  "pdf": "Inbox/refDoc/ISP/графена оксидwang2015.pdf",
-  "pages": 25,
-  "chars": 49186
- },
- "liu2023-insitu": {
-  "pdf": "Inbox/refDoc/In Situ Synthesis of MXene with Tunable Morphology by.pdf",
-  "pages": 11,
-  "chars": 59570
- },
- "magnuson2017-review-copy": {
-  "pdf": "Inbox/refDoc/MAX-phase_review.pdf",
-  "pages": 24,
-  "chars": 225197
- },
- "torii2024-zoning": {
-  "pdf": "Inbox/refDoc/Oscillatory-zoning-of-minerals-as-a-fingerprint-of-impurity-mediated-growth.pdf",
-  "pages": 9,
-  "chars": 57575
- },
- "shao2023-max-nanofibers": {
-  "pdf": "Inbox/refDoc/SPARK/ADVS-10-2205509.pdf",
-  "pages": 10,
-  "chars": 50763
- },
- "gentile2025-naion": {
-  "pdf": "Inbox/refDoc/SPARK/ae4c02777.pdf",
-  "pages": 11,
-  "chars": 78038
- },
- "kayan2025-sps": {
-  "pdf": "Inbox/refDoc/SPARK/s42114-025-01370-6.pdf",
-  "pages": 23,
-  "chars": 129833
- },
- "wozniak2021-max-tailoring": {
-  "pdf": "Inbox/refDoc/SPARK/wozniak2021.pdf",
-  "pages": 14,
-  "chars": 67233
- },
- "ngozichukwu2025-v2ntx": {
-  "pdf": "Inbox/refDoc/Vanadium Nitride MXenenn5c14516.pdf",
-  "pages": 12,
-  "chars": 77774
  },
  "lu2019-arxiv": {
   "pdf": "Inbox/refDoc/_duplicates/1901.05212v1.pdf",
   "pages": 24,
   "chars": 27074
  },
+ "magnuson2017-published": {
+  "pdf": "Inbox/refDoc/_duplicates/Critical review Chemical bonding and electronic-structure in MAX phases as viewed by X-ray spectroscopy and density functional theory.pdf",
+  "pages": 24,
+  "chars": 225839
+ },
  "budroni2024-geo-copy": {
   "pdf": "Inbox/refDoc/_duplicates/Exploring Gas Evolution Oscillators -  Mechanisms and ApplicationsCPHC-26-e202400841.pdf",
   "pages": 9,
   "chars": 61349
  },
+ "magnuson2017-review-copy": {
+  "pdf": "Inbox/refDoc/_duplicates/MAX-phase_review.pdf",
+  "pages": 24,
+  "chars": 225457
+ },
  "yue2024-copy": {
   "pdf": "Inbox/refDoc/_duplicates/One-step-gas-phase-syntheses-of-few-layered-single-phase-Ti2NCl2-and-Ti2CCl2-MXenes-with.pdf",
   "pages": 10,
-  "chars": 61667
+  "chars": 61685
+ },
+ "li2020-copy": {
+  "pdf": "Inbox/refDoc/_duplicates/li2020.pdf",
+  "pages": 8,
+  "chars": 64966
  },
  "lu2019-accepted": {
   "pdf": "Inbox/refDoc/_duplicates/lu2019.pdf",
   "pages": 23,
-  "chars": 94987
+  "chars": 94898
+ },
+ "zang2020-capacitance": {
+  "pdf": "Inbox/refDoc/applications/Enhancing Capacitance Performance of Ti3C2Txzang2020.pdf",
+  "pages": 25,
+  "chars": 177425
+ },
+ "ahmed2025-mxene-apps": {
+  "pdf": "Inbox/refDoc/applications/Exploring the potential of MXenes in advancedRA-015-D5RA04498G.pdf",
+  "pages": 53,
+  "chars": 321681
+ },
+ "xu2017-epd": {
+  "pdf": "Inbox/refDoc/applications/MXene electrode film for supercapacitor produced by electrophoretic deposition method xu2017.pdf",
+  "pages": 43,
+  "chars": 58152
+ },
+ "alagarsamy2025-biomed": {
+  "pdf": "Inbox/refDoc/applications/MXenes as emerging materials to repair electroactive tissues and organsmain.pdf",
+  "pages": 27,
+  "chars": 239940
+ },
+ "wei2026-ammonia-composting": {
+  "pdf": "Inbox/refDoc/applications/Physics-informed and event-aware forecasting of ammonia emissions in aerobic chicken2611.18614v1.pdf",
+  "pages": 70,
+  "chars": 161056
+ },
+ "otgonbayar2023-supercap": {
+  "pdf": "Inbox/refDoc/applications/Recent Advances in Two-Dimensional MXene nanomaterials-13-00919O.pdf",
+  "pages": 40,
+  "chars": 324144
+ },
+ "xing2016-sn-zno-sensor": {
+  "pdf": "Inbox/refDoc/applications/Sn掺杂ZnO薄膜的室温气敏性能及其气敏机理aps.65.097302.pdf",
+  "pages": 8,
+  "chars": 36234
+ },
+ "kallem2023-membranes": {
+  "pdf": "Inbox/refDoc/applications/Zwitterion-Grafted 2D MXene (Ti3C2TX) Nanocomposite Membranes an2c04722.pdf",
+  "pages": 16,
+  "chars": 96378
+ },
+ "gentile2025-naion": {
+  "pdf": "Inbox/refDoc/applications/ae4c02777.pdf",
+  "pages": 11,
+  "chars": 78031
+ },
+ "lu2022-biosensing": {
+  "pdf": "Inbox/refDoc/applications/biosensors-12-00820.pdf",
+  "pages": 28,
+  "chars": 271699
+ },
+ "wang2015-rgo-epd": {
+  "pdf": "Inbox/refDoc/applications/графена оксидwang2015.pdf",
+  "pages": 25,
+  "chars": 49186
  },
  "sobolev2026-halide-perovskite": {
   "pdf": "Inbox/refDoc/cl-terminations/2610.12771v1.pdf",
@@ -182,127 +107,202 @@
  "ojeda2000-rough-interfaces": {
   "pdf": "Inbox/refDoc/cvd-growth-models/Dynamics of rough interfaces in Chemical Vapor Deposition0003155v1.pdf",
   "pages": 6,
-  "chars": 35736
+  "chars": 35968
  },
  "walgraef2013-self-assembly-cvd": {
   "pdf": "Inbox/refDoc/cvd-growth-models/Self-Assembled Nanostructure Formation in Chemical Vapor Deposition1307.5744v1.pdf",
   "pages": 17,
-  "chars": 81841
+  "chars": 81452
  },
- "li2020-copy": {
-  "pdf": "Inbox/refDoc/li2020.pdf",
+ "magnuson2017-bonding": {
+  "pdf": "Inbox/refDoc/max-phases/1612.04398v1.pdf",
+  "pages": 46,
+  "chars": 183909
+ },
+ "alam2024-max": {
+  "pdf": "Inbox/refDoc/max-phases/Advancements-in-MAX-phase-materials-structure-properties-and-novel-applications.pdf",
+  "pages": 48,
+  "chars": 275109
+ },
+ "barsoum-amersci": {
+  "pdf": "Inbox/refDoc/max-phases/AmerSci.pdf",
+  "pages": 11,
+  "chars": 63981
+ },
+ "kayan2025-sps": {
+  "pdf": "Inbox/refDoc/max-phases/s42114-025-01370-6.pdf",
+  "pages": 23,
+  "chars": 132351
+ },
+ "lim2022-synthesis": {
+  "pdf": "Inbox/refDoc/mxene-synthesis/08_Lim_FundamentalsofMXenesynthesisreview.pdf",
+  "pages": 15,
+  "chars": 141404
+ },
+ "li2020-lewis": {
+  "pdf": "Inbox/refDoc/mxene-synthesis/A general Lewis acidic etching route for preparing.pdf",
   "pages": 8,
-  "chars": 64789
+  "chars": 64966
  },
- "murakami2026-si-delay": {
-  "pdf": "Inbox/refDoc/main.pdf",
-  "pages": 18,
-  "chars": 116834
+ "shao2023-max-nanofibers": {
+  "pdf": "Inbox/refDoc/mxene-synthesis/ADVS-10-2205509.pdf",
+  "pages": 10,
+  "chars": 50763
+ },
+ "kruger2024-moltensalt": {
+  "pdf": "Inbox/refDoc/mxene-synthesis/ADVS-11-2307106.pdf",
+  "pages": 30,
+  "chars": 172656
+ },
+ "downes2024-protocol": {
+  "pdf": "Inbox/refDoc/mxene-synthesis/Comprehensive-synthesis-of-Ti3C2Tx-from-MAX-phase-to-MXene.pdf",
+  "pages": 35,
+  "chars": 129169
+ },
+ "liu2023-acn": {
+  "pdf": "Inbox/refDoc/mxene-synthesis/Electrochemical characterization of Ti3C2T MXene prepared.pdf",
+  "pages": 8,
+  "chars": 43361
+ },
+ "zhou2021-max-to-mxene": {
+  "pdf": "Inbox/refDoc/mxene-synthesis/From structural ceramics to 2D materials with multi-applications A review on the development from MAX phases to MXenes.pdf",
+  "pages": 50,
+  "chars": 243787
+ },
+ "liu2023-insitu": {
+  "pdf": "Inbox/refDoc/mxene-synthesis/In Situ Synthesis of MXene with Tunable Morphology by.pdf",
+  "pages": 11,
+  "chars": 59570
+ },
+ "wozniak2021-max-tailoring": {
+  "pdf": "Inbox/refDoc/mxene-synthesis/wozniak2021.pdf",
+  "pages": 14,
+  "chars": 67233
+ },
+ "wang2023-arxiv": {
+  "pdf": "Inbox/refDoc/nitride-mxene/Direct synthesis and chemical vapor deposition of 2D carbide and nitride MXenes2212.08922v2.pdf",
+  "pages": 16,
+  "chars": 33606
  },
  "jin2022-nitridene": {
-  "pdf": "Inbox/refDoc/nitride-2d/MXene Analogue - A 2D Nitridene Solid Solution for High‐Rate HydrogenANIE-61-0.pdf",
+  "pdf": "Inbox/refDoc/nitride-mxene/MXene Analogue - A 2D Nitridene Solid Solution for High‐Rate HydrogenANIE-61-0.pdf",
   "pages": 9,
   "chars": 46055
  },
+ "ngozichukwu2025-v2ntx": {
+  "pdf": "Inbox/refDoc/nitride-mxene/Vanadium Nitride MXenenn5c14516.pdf",
+  "pages": 12,
+  "chars": 77773
+ },
  "ngozichukwu2025-si": {
-  "pdf": "Inbox/refDoc/nn5c14516_si_001.pdf",
+  "pdf": "Inbox/refDoc/nitride-mxene/nn5c14516_si_001.pdf",
   "pages": 13,
   "chars": 6431
  },
- "ahmed2025-mxene-apps": {
-  "pdf": "Inbox/refDoc/offtopic/Exploring the potential of MXenes in advancedRA-015-D5RA04498G.pdf",
-  "pages": 53,
-  "chars": 321451
+ "yue2024-gasphase": {
+  "pdf": "Inbox/refDoc/nitride-mxene/s41467-024-54815-9.pdf",
+  "pages": 10,
+  "chars": 61685
  },
- "alagarsamy2025-biomed": {
-  "pdf": "Inbox/refDoc/offtopic/MXenes as emerging materials to repair electroactive tissues and organsmain.pdf",
-  "pages": 27,
-  "chars": 239940
+ "wang2023-si": {
+  "pdf": "Inbox/refDoc/nitride-mxene/science.add9204_sm.pdf",
+  "pages": 57,
+  "chars": 58484
  },
- "wei2026-ammonia-composting": {
-  "pdf": "Inbox/refDoc/offtopic/Physics-informed and event-aware forecasting of ammonia emissions in aerobic chicken2611.18614v1.pdf",
-  "pages": 70,
-  "chars": 161056
+ "allegre1981-oscillatory-zoning": {
+  "pdf": "Inbox/refDoc/oscillations/10.1038294223a0.pdf",
+  "pages": 7,
+  "chars": 124
  },
- "xing2016-sn-zno-sensor": {
-  "pdf": "Inbox/refDoc/offtopic/Sn掺杂ZnO薄膜的室温气敏性能及其气敏机理aps.65.097302.pdf",
-  "pages": 8,
-  "chars": 35941
- },
- "lu2022-biosensing": {
-  "pdf": "Inbox/refDoc/offtopic/biosensors-12-00820.pdf",
-  "pages": 28,
-  "chars": 277463
+ "torii2024-si": {
+  "pdf": "Inbox/refDoc/oscillations/41598_2024_63722_MOESM1_ESM.pdf",
+  "pages": 4,
+  "chars": 2651
  },
  "bofill2023-field": {
-  "pdf": "Inbox/refDoc/oscillation reaction/A-catastrophe-theory-based-model-for-optimal-control-of-chemical-reactions-by-means-of-oriented.pdf",
+  "pdf": "Inbox/refDoc/oscillations/A-catastrophe-theory-based-model-for-optimal-control-of-chemical-reactions-by-means-of-oriented.pdf",
   "pages": 15,
-  "chars": 81339
+  "chars": 82033
  },
  "wu2024-bogdanov-takens": {
-  "pdf": "Inbox/refDoc/oscillation reaction/Bogdanov-Takens-bifurcation-of-an-enzyme-catalyzed-reaction-model.pdf",
+  "pdf": "Inbox/refDoc/oscillations/Bogdanov-Takens-bifurcation-of-an-enzyme-catalyzed-reaction-model.pdf",
   "pages": 16,
-  "chars": 81904
+  "chars": 82153
+ },
+ "budroni2024-geo": {
+  "pdf": "Inbox/refDoc/oscillations/Exploring-Gas-Evolution-Oscillators-Mechanisms-and-Applications.pdf",
+  "pages": 9,
+  "chars": 65072
  },
  "tao2023-chemotaxis": {
-  "pdf": "Inbox/refDoc/oscillation reaction/Global-Boundedness-of-Solutions-to-a-Quasilinear-Chemotaxis-System-with-Nonlocal-Nonlinear.pdf",
+  "pdf": "Inbox/refDoc/oscillations/Global-Boundedness-of-Solutions-to-a-Quasilinear-Chemotaxis-System-with-Nonlocal-Nonlinear.pdf",
   "pages": 21,
-  "chars": 66406
+  "chars": 66526
  },
  "sun2024-brusselator": {
-  "pdf": "Inbox/refDoc/oscillation reaction/Hopf-bifurcation-and-periodic-solutions-in-a-coupled-Brusselator-model-of-chemical-reactions.pdf",
+  "pdf": "Inbox/refDoc/oscillations/Hopf-bifurcation-and-periodic-solutions-in-a-coupled-Brusselator-model-of-chemical-reactions.pdf",
   "pages": 30,
-  "chars": 89781
+  "chars": 89698
  },
  "gesvandtnerova2026-aimd": {
-  "pdf": "Inbox/refDoc/oscillation reaction/Linear-versus-branched-products-How-dynamical-effects-influence-the-transformations-of-isobutanol.pdf",
+  "pdf": "Inbox/refDoc/oscillations/Linear-versus-branched-products-How-dynamical-effects-influence-the-transformations-of-isobutanol.pdf",
   "pages": 11,
-  "chars": 80009
+  "chars": 80059
  },
  "akpado2023-chaos": {
-  "pdf": "Inbox/refDoc/oscillation reaction/Nonlinear-dynamics-adaptive-control-and-synchronization-of-a-system-modeled-by-a-chemical.pdf",
+  "pdf": "Inbox/refDoc/oscillations/Nonlinear-dynamics-adaptive-control-and-synchronization-of-a-system-modeled-by-a-chemical.pdf",
   "pages": 19,
-  "chars": 117384
+  "chars": 118787
  },
  "pitliya1986-oscillations": {
-  "pdf": "Inbox/refDoc/oscillation reaction/Oscillations-in-Chemical-Systems.pdf",
+  "pdf": "Inbox/refDoc/oscillations/Oscillations-in-Chemical-Systems.pdf",
   "pages": 5,
   "chars": 10074
  },
+ "torii2024-zoning": {
+  "pdf": "Inbox/refDoc/oscillations/Oscillatory-zoning-of-minerals-as-a-fingerprint-of-impurity-mediated-growth.pdf",
+  "pages": 9,
+  "chars": 57748
+ },
  "cash-bdf-encyclopedia": {
-  "pdf": "Inbox/refDoc/oscillation reaction/adamatzky2015.pdf",
+  "pdf": "Inbox/refDoc/oscillations/adamatzky2015.pdf",
   "pages": 72,
-  "chars": 402499
+  "chars": 402829
  },
  "budroni2020-hofmeister": {
-  "pdf": "Inbox/refDoc/oscillation reaction/budroni2020.pdf",
+  "pdf": "Inbox/refDoc/oscillations/budroni2020.pdf",
   "pages": 34,
-  "chars": 86837
+  "chars": 86972
  },
  "cassani2021-bz": {
-  "pdf": "Inbox/refDoc/oscillation reaction/cassani2021.pdf",
+  "pdf": "Inbox/refDoc/oscillations/cassani2021.pdf",
   "pages": 36,
-  "chars": 99246
+  "chars": 99668
+ },
+ "murakami2026-si-delay": {
+  "pdf": "Inbox/refDoc/oscillations/main.pdf",
+  "pages": 18,
+  "chars": 116843
  },
  "nakouzi2016-precipitation": {
-  "pdf": "Inbox/refDoc/oscillation reaction/nakouzi2016.pdf",
+  "pdf": "Inbox/refDoc/oscillations/nakouzi2016.pdf",
   "pages": 15,
   "chars": 130082
  },
  "prater1967-irreversible": {
-  "pdf": "Inbox/refDoc/oscillation reaction/prater1967.pdf",
+  "pdf": "Inbox/refDoc/oscillations/prater1967.pdf",
   "pages": 21,
-  "chars": 93048
+  "chars": 93081
  },
  "sakai2002-oscillation-ld": {
-  "pdf": "Inbox/refDoc/oscillation reaction/sakai2002.pdf",
+  "pdf": "Inbox/refDoc/oscillations/sakai2002.pdf",
   "pages": 3,
   "chars": 11844
  },
  "schneider2026-nitrogenase": {
-  "pdf": "Inbox/refDoc/oscillation reaction/Нитррогеназаs41589-026-02179-0.pdf",
+  "pdf": "Inbox/refDoc/oscillations/Нитррогеназаs41589-026-02179-0.pdf",
   "pages": 20,
-  "chars": 85034
+  "chars": 85120
  },
  "us6846769-v-imido": {
   "pdf": "Inbox/refDoc/patents/6846769.pdf",
@@ -334,15 +334,15 @@
   "pages": 13,
   "chars": 0
  },
- "yue2024-gasphase": {
-  "pdf": "Inbox/refDoc/s41467-024-54815-9.pdf",
-  "pages": 10,
-  "chars": 61667
+ "rd2016-proceedings": {
+  "pdf": "Inbox/refDoc/plasma-cvd/978-3-319-62870-7.pdf",
+  "pages": 716,
+  "chars": 1686608
  },
- "wang2023-si": {
-  "pdf": "Inbox/refDoc/science.add9204_sm.pdf",
-  "pages": 57,
-  "chars": 58484
+ "lopes-icp-cfd": {
+  "pdf": "Inbox/refDoc/plasma-cvd/p653.pdf",
+  "pages": 13,
+  "chars": 52230
  },
  "ohare1999-vsi2": {
   "pdf": "Inbox/refDoc/thermochem/10.1006@jcht.1999.0579.pdf",
@@ -357,7 +357,7 @@
  "caffrey2018-mixed-terminations": {
   "pdf": "Inbox/refDoc/v-based/1807.01596v1.pdf",
   "pages": 13,
-  "chars": 74641
+  "chars": 74656
  },
  "deng2024-vcl3-ferroelectric": {
   "pdf": "Inbox/refDoc/v-based/2404.13513v2.pdf",
@@ -377,7 +377,7 @@
  "champagne2018-v2c": {
   "pdf": "Inbox/refDoc/v-based/Electronic and vibrational properties of V2C-based MXenes1710.07062v2.pdf",
   "pages": 26,
-  "chars": 61220
+  "chars": 61256
  },
  "aissani2021-vn-films": {
   "pdf": "Inbox/refDoc/v-based/M_s10853-021-06393-0.pdf",
@@ -387,7 +387,7 @@
  "simonenko2022-ti2-xvxc": {
   "pdf": "Inbox/refDoc/v-based/S0036023622050187.pdf",
   "pages": 11,
-  "chars": 49297
+  "chars": 49413
  },
  "zhang2022-v2ctx-composites": {
   "pdf": "Inbox/refDoc/v-based/The-multiple-synthesis-of-layered-V2CTx-MXene-composites-with-enhanced-electrochemical-properties.pdf",

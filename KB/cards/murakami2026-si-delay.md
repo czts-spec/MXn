@@ -4,7 +4,7 @@ title: "Time delay as the origin of oscillations in anodic Si electrodissolution
 year: 2026
 venue: "iScience 29, 114959"
 doi: "10.1016/j.isci.2026.114959"
-pdf: "Inbox/refDoc/main.pdf"
+pdf: "Inbox/refDoc/oscillations/main.pdf"
 topics: [oscillations, state-machine, delayed-feedback]
 relevance: 5
 read: "targeted"
@@ -13,7 +13,7 @@ read: "targeted"
 
 **Murakami, Krischer** · 2026 · iScience 29, 114959 · [DOI](https://doi.org/10.1016/j.isci.2026.114959)
 
-PDF: [main.pdf](../../Inbox/refDoc/main.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
+PDF: [main.pdf](../../Inbox/refDoc/oscillations/main.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
 
 ## О чём
 Физико-химическая модель на динамике оксида: запаздывание между образованием оксида и травлением даёт автоколебания; Хопф-бифуркация при достаточном запаздывании подтверждена линейным анализом.

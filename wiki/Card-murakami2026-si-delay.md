@@ -2,7 +2,7 @@
 
 **Murakami, Krischer** · 2026 · iScience 29, 114959 · [DOI](https://doi.org/10.1016/j.isci.2026.114959)
 
-PDF: [main.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/main.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
+PDF: [main.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/oscillations/main.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
 
 ## О чём
 Физико-химическая модель на динамике оксида: запаздывание между образованием оксида и травлением даёт автоколебания; Хопф-бифуркация при достаточном запаздывании подтверждена линейным анализом.

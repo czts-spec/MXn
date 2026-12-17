@@ -2,7 +2,7 @@
 
 **Ngozichukwu et al.** · 2025 · ACS Nano SI · [DOI](https://doi.org/10.1021/acsnano.5c14516)
 
-PDF: [nn5c14516_si_001.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/nn5c14516_si_001.pdf) · Релевантность: ★★★☆☆ · Глубина чтения: *skim*
+PDF: [nn5c14516_si_001.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/nitride-mxene/nn5c14516_si_001.pdf) · Релевантность: ★★★☆☆ · Глубина чтения: *skim*
 
 ## О чём
 12 стр. дополнительных данных (рисунки/таблицы XRD, Table S1 с параметрами решётки и долями фаз — по ссылке из основного текста).

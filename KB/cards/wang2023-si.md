@@ -4,7 +4,7 @@ title: "Supplementary Materials: Direct synthesis and CVD of 2D carbide and nitr
 year: 2023
 venue: "Science 379, 1242 — SI (56 стр.)"
 doi: "10.1126/science.add9204"
-pdf: "Inbox/refDoc/science.add9204_sm.pdf"
+pdf: "Inbox/refDoc/nitride-mxene/science.add9204_sm.pdf"
 topics: [nitride-mxene, cvd-bottom-up]
 relevance: 5
 read: "targeted"
@@ -13,7 +13,7 @@ read: "targeted"
 
 **Wang et al.** · 2023 · Science 379, 1242 — SI (56 стр.) · [DOI](https://doi.org/10.1126/science.add9204)
 
-PDF: [science.add9204_sm.pdf](../../Inbox/refDoc/science.add9204_sm.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
+PDF: [science.add9204_sm.pdf](../../Inbox/refDoc/nitride-mxene/science.add9204_sm.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
 
 ## О чём
 Методы и рисунки S1–S34, таблицы S1–S5: условия CVD, Ритвельд, электрохимия.

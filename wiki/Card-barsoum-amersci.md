@@ -2,7 +2,7 @@
 
 **Barsoum, El-Raghy** · 2001 · American Scientist (популярная статья)
 
-PDF: [AmerSci.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/AmerSci.pdf) · Релевантность: ★★☆☆☆ · Глубина чтения: *abstract*
+PDF: [AmerSci.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/max-phases/AmerSci.pdf) · Релевантность: ★★☆☆☆ · Глубина чтения: *abstract*
 
 ## О чём
 Популярное введение: «тройные керамики» — машинируемые, жаростойкие, лёгкие; история открытия Ti3SiC2 и родственных фаз.

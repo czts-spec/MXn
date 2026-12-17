@@ -4,7 +4,7 @@ title: "Hofmeister effect in self-organised chemical systems"
 year: 2020
 venue: "J. Phys. Chem. C"
 doi: "10.1021/acs.jpcc.0c06956"
-pdf: "Inbox/refDoc/oscillation reaction/budroni2020.pdf"
+pdf: "Inbox/refDoc/oscillations/budroni2020.pdf"
 topics: [oscillations, self-organization]
 relevance: 2
 read: "abstract"
@@ -13,7 +13,7 @@ read: "abstract"
 
 **Budroni, Rossi, Wodlei, Marchettini, Lo Nostro, Rustici** · 2020 · J. Phys. Chem. C · [DOI](https://doi.org/10.1021/acs.jpcc.0c06956)
 
-PDF: [budroni2020.pdf](../../Inbox/refDoc/oscillation%20reaction/budroni2020.pdf) · Релевантность: ★★☆☆☆ · Глубина чтения: *abstract*
+PDF: [budroni2020.pdf](../../Inbox/refDoc/oscillations/budroni2020.pdf) · Релевантность: ★★☆☆☆ · Глубина чтения: *abstract*
 
 ## О чём
 Влияние специфики ионов (ряды Гофмейстера) на самоорганизующиеся химические системы.

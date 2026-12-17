@@ -2,7 +2,7 @@
 
 **Torii, Miura** · 2024 · Scientific Reports (2024) · [DOI](https://doi.org/10.1038/s41598-024-63722-4)
 
-PDF: [Oscillatory-zoning-of-minerals-as-a-fingerprint-of-impurity-mediated-growth.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/Oscillatory-zoning-of-minerals-as-a-fingerprint-of-impurity-mediated-growth.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
+PDF: [Oscillatory-zoning-of-minerals-as-a-fingerprint-of-impurity-mediated-growth.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/oscillations/Oscillatory-zoning-of-minerals-as-a-fingerprint-of-impurity-mediated-growth.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
 
 ## О чём
 Кинетическая модель осцилляторной зональности: адсорбированные примеси «пришпиливают» ступени роста (pinning), а адсорбция/десорбция примесей на поверхности даёт обратную связь на скорость роста.

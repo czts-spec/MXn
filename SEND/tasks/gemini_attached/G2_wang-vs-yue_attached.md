@@ -1,5 +1,5 @@
 # GEMINI (вложения) · G2 · закрывает G-02
-Вложения: Inbox/refDoc/Direct synthesis and chemical vapor deposition of 2D carbide and nitride MXenes2212.08922v2.pdf (Wang et al., arXiv-версия) и Inbox/refDoc/s41467-024-54815-9.pdf (Yue et al., Nat. Commun. 2024).
+Вложения: Inbox/refDoc/nitride-mxene/Direct synthesis and chemical vapor deposition of 2D carbide and nitride MXenes2212.08922v2.pdf (Wang et al., arXiv-версия) и Inbox/refDoc/nitride-mxene/s41467-024-54815-9.pdf (Yue et al., Nat. Commun. 2024).
 
 ```
 Контекст (1 абзац): проект — рост плёнки V–N MXene (V2N-типа, Cl/O/F-терминированной) снизу вверх на подложке из газовой фазы; аналог — CVD Ti2NCl2 из Ti-фольги + TiCl4 + N2 (Wang, Talapin, Science 2023).

@@ -4,7 +4,7 @@ title: "The MAX Phases: Unique New Carbide and Nitride Materials"
 year: 2001
 venue: "American Scientist (популярная статья)"
 doi: ""
-pdf: "Inbox/refDoc/AmerSci.pdf"
+pdf: "Inbox/refDoc/max-phases/AmerSci.pdf"
 topics: [max-phases]
 relevance: 2
 read: "abstract"
@@ -13,7 +13,7 @@ read: "abstract"
 
 **Barsoum, El-Raghy** · 2001 · American Scientist (популярная статья)
 
-PDF: [AmerSci.pdf](../../Inbox/refDoc/AmerSci.pdf) · Релевантность: ★★☆☆☆ · Глубина чтения: *abstract*
+PDF: [AmerSci.pdf](../../Inbox/refDoc/max-phases/AmerSci.pdf) · Релевантность: ★★☆☆☆ · Глубина чтения: *abstract*
 
 ## О чём
 Популярное введение: «тройные керамики» — машинируемые, жаростойкие, лёгкие; история открытия Ti3SiC2 и родственных фаз.

@@ -2,7 +2,7 @@
 
 **Schneider, Martin del Campo, Zhang, Dean, Einsle** · 2026 · Nature Chemical Biology · [DOI](https://doi.org/10.1038/s41589-026-02179-0)
 
-PDF: [Нитррогеназаs41589-026-02179-0.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/oscillation%20reaction/Нитррогеназаs41589-026-02179-0.pdf) · Релевантность: ★★☆☆☆ · Глубина чтения: *abstract*
+PDF: [Нитррогеназаs41589-026-02179-0.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/oscillations/Нитррогеназаs41589-026-02179-0.pdf) · Релевантность: ★★☆☆☆ · Глубина чтения: *abstract*
 
 ## О чём
 Крио-ЭМ NifEN–NifX: перенос предшественника NifB-co к матуразе и сборка FeMo-кофактора (замена апикального Fe на Mo, присоединение гомоцитрата).

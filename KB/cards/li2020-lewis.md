@@ -4,7 +4,7 @@ title: "A general Lewis acidic etching route for preparing MXenes with enhanced 
 year: 2020
 venue: "Nature Materials"
 doi: "10.1038/s41563-020-0657-0"
-pdf: "Inbox/refDoc/A general Lewis acidic etching route for preparing.pdf"
+pdf: "Inbox/refDoc/mxene-synthesis/A general Lewis acidic etching route for preparing.pdf"
 topics: [molten-salt, mxene-synthesis]
 relevance: 5
 read: "targeted"
@@ -13,7 +13,7 @@ read: "targeted"
 
 **Li, Shao, Lin, Lu, …, Simon, Huang** · 2020 · Nature Materials · [DOI](https://doi.org/10.1038/s41563-020-0657-0)
 
-PDF: [A general Lewis acidic etching route for preparing.pdf](../../Inbox/refDoc/A%20general%20Lewis%20acidic%20etching%20route%20for%20preparing.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
+PDF: [A general Lewis acidic etching route for preparing.pdf](../../Inbox/refDoc/mxene-synthesis/A%20general%20Lewis%20acidic%20etching%20route%20for%20preparing.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
 
 ## О чём
 Редокс-контролируемое травление A-слоя в Lewis-кислотных расплавах (ZnCl2, CuCl2 и др.); MXene из MAX с A = Si, Zn, Ga; Cl-терминированный Ti3C2Cl2.

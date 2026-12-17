@@ -4,7 +4,7 @@ title: "Recent Advances in Two-Dimensional MXene for Supercapacitor Applications
 year: 2023
 venue: "Nanomaterials 13, 919"
 doi: "10.3390/nano13050919"
-pdf: "Inbox/refDoc/ISP/Recent Advances in Two-Dimensional MXene nanomaterials-13-00919O.pdf"
+pdf: "Inbox/refDoc/applications/Recent Advances in Two-Dimensional MXene nanomaterials-13-00919O.pdf"
 topics: [energy-applications]
 relevance: 1
 read: "abstract"
@@ -13,7 +13,7 @@ read: "abstract"
 
 **Otgonbayar, Yang, Kim, Oh** · 2023 · Nanomaterials 13, 919 · [DOI](https://doi.org/10.3390/nano13050919)
 
-PDF: [Recent Advances in Two-Dimensional MXene nanomaterials-13-00919O.pdf](../../Inbox/refDoc/ISP/Recent%20Advances%20in%20Two-Dimensional%20MXene%20nanomaterials-13-00919O.pdf) · Релевантность: ★☆☆☆☆ · Глубина чтения: *abstract*
+PDF: [Recent Advances in Two-Dimensional MXene nanomaterials-13-00919O.pdf](../../Inbox/refDoc/applications/Recent%20Advances%20in%20Two-Dimensional%20MXene%20nanomaterials-13-00919O.pdf) · Релевантность: ★☆☆☆☆ · Глубина чтения: *abstract*
 
 ## О чём
 Обзор MXene для суперконденсаторов.

@@ -2,7 +2,7 @@
 
 **Gešvandtnerová, Chizallet, Badawi, Bučko** · 2026 · J. Catalysis 453, 116501 · [DOI](https://doi.org/10.1016/j.jcat.2025.116501)
 
-PDF: [Linear-versus-branched-products-How-dynamical-effects-influence-the-transformations-of-isobutanol.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/oscillation%20reaction/Linear-versus-branched-products-How-dynamical-effects-influence-the-transformations-of-isobutanol.pdf) · Релевантность: ★★☆☆☆ · Глубина чтения: *abstract*
+PDF: [Linear-versus-branched-products-How-dynamical-effects-influence-the-transformations-of-isobutanol.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/oscillations/Linear-versus-branched-products-How-dynamical-effects-influence-the-transformations-of-isobutanol.pdf) · Релевантность: ★★☆☆☆ · Глубина чтения: *abstract*
 
 ## О чём
 AIMD-расчёты изомеризации и дегидратации изобутанола на кислотных цеолитах; динамические эффекты меняют селективность.

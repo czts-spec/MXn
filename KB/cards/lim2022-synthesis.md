@@ -4,7 +4,7 @@ title: "Fundamentals of MXene synthesis"
 year: 2022
 venue: "Nature Synthesis"
 doi: "10.1038/s44160-022-00104-6"
-pdf: "Inbox/refDoc/08_Lim_FundamentalsofMXenesynthesisreview.pdf"
+pdf: "Inbox/refDoc/mxene-synthesis/08_Lim_FundamentalsofMXenesynthesisreview.pdf"
 topics: [mxene-synthesis, nitride-mxene, molten-salt]
 relevance: 5
 read: "targeted"
@@ -13,7 +13,7 @@ read: "targeted"
 
 **Lim, Shekhirev, Wyatt, Anasori, Gogotsi, Seh** · 2022 · Nature Synthesis · [DOI](https://doi.org/10.1038/s44160-022-00104-6)
 
-PDF: [08_Lim_FundamentalsofMXenesynthesisreview.pdf](../../Inbox/refDoc/08_Lim_FundamentalsofMXenesynthesisreview.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
+PDF: [08_Lim_FundamentalsofMXenesynthesisreview.pdf](../../Inbox/refDoc/mxene-synthesis/08_Lim_FundamentalsofMXenesynthesisreview.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
 
 ## О чём
 Обзор механизмов синтеза MXene: прекурсоры (MAX и не-MAX), травление–эксфолиация, интеркаляция–деламинация, in situ/ex situ и расчётные данные; сводка успешных и неуспешных протоколов.

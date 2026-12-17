@@ -2,7 +2,7 @@
 
 **Lopes, Proulx, Gouriet, Rambaud** · 2013 · EUCASS (5th)
 
-PDF: [p653.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/ISP/p653.pdf) · Релевантность: ★★★☆☆ · Глубина чтения: *abstract*
+PDF: [p653.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/plasma-cvd/p653.pdf) · Релевантность: ★★★☆☆ · Глубина чтения: *abstract*
 
 ## О чём
 Связанная модель ICP-реактора: течение плазмы + Максвелл (векторный потенциал) + траектории частиц + уравнение популяционного баланса (метод моментов) + диффузия.

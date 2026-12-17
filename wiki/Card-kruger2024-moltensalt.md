@@ -2,7 +2,7 @@
 
 **Kruger, García, Primo** · 2024 · Advanced Science · [DOI](https://doi.org/10.1002/advs.202307106)
 
-PDF: [ADVS-11-2307106.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/ADVS-11-2307106.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
+PDF: [ADVS-11-2307106.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/mxene-synthesis/ADVS-11-2307106.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
 
 ## О чём
 Обзор травления MAX в расплавах солей (Lewis-кислоты и фториды): химия, терминации (Cl, Br, I, O), применения. Отдельный раздел 2.2 — нитридные MXene из расплавов.

@@ -2,7 +2,7 @@
 
 **Lim, Shekhirev, Wyatt, Anasori, Gogotsi, Seh** · 2022 · Nature Synthesis · [DOI](https://doi.org/10.1038/s44160-022-00104-6)
 
-PDF: [08_Lim_FundamentalsofMXenesynthesisreview.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/08_Lim_FundamentalsofMXenesynthesisreview.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
+PDF: [08_Lim_FundamentalsofMXenesynthesisreview.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/mxene-synthesis/08_Lim_FundamentalsofMXenesynthesisreview.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
 
 ## О чём
 Обзор механизмов синтеза MXene: прекурсоры (MAX и не-MAX), травление–эксфолиация, интеркаляция–деламинация, in situ/ex situ и расчётные данные; сводка успешных и неуспешных протоколов.

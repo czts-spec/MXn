@@ -2,7 +2,7 @@
 
 **Magnuson, Mattesini** · 2017 · Thin Solid Films 621, 108–130 · [DOI](https://doi.org/10.1016/j.tsf.2016.11.005)
 
-PDF: [1612.04398v1.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/1612.04398v1.pdf) · Релевантность: ★★★★☆ · Глубина чтения: *abstract+skim*
+PDF: [1612.04398v1.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/max-phases/1612.04398v1.pdf) · Релевантность: ★★★★☆ · Глубина чтения: *abstract+skim*
 
 ## О чём
 Критический обзор связи M–X и M–A в MAX (карбиды и нитриды) по рентгеновской спектроскопии и DFT: проводимость, упругость, магнетизм в сравнении с бинарными MX.

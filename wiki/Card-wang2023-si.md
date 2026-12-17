@@ -2,7 +2,7 @@
 
 **Wang et al.** · 2023 · Science 379, 1242 — SI (56 стр.) · [DOI](https://doi.org/10.1126/science.add9204)
 
-PDF: [science.add9204_sm.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/science.add9204_sm.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
+PDF: [science.add9204_sm.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/nitride-mxene/science.add9204_sm.pdf) · Релевантность: ★★★★★ · Глубина чтения: *targeted*
 
 ## О чём
 Методы и рисунки S1–S34, таблицы S1–S5: условия CVD, Ритвельд, электрохимия.

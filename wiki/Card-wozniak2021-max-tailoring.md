@@ -2,7 +2,7 @@
 
 **Wozniak, Jastrzębska, Olszyna** · 2021 · Materials Technology 37(11), 1639–1650 · [DOI](https://doi.org/10.1080/10667857.2021.1968102)
 
-PDF: [wozniak2021.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/SPARK/wozniak2021.pdf) · Релевантность: ★★★☆☆ · Глубина чтения: *targeted*
+PDF: [wozniak2021.pdf](https://github.com/czts-spec/MXn/blob/main/Inbox/refDoc/mxene-synthesis/wozniak2021.pdf) · Релевантность: ★★★☆☆ · Глубина чтения: *targeted*
 
 ## О чём
 Как подбор состава, чистоты и морфологии MAX влияет на последующий MXene; вызовы и возможности.
